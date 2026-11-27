@@ -1,10 +1,13 @@
 ---
 # A keyed scene: it happens by itself when its event fires.
 name: The warren wakes
+tags: [warren, alarm]
+priority: urgent
 when: global-tracker-full alarm   # when the Alarm counter reaches its most
 interrupt: yes             # at once, not "at the next good moment"
-enter:
-  - { place: [2 goblin], near: party }
+on:
+  node-entered:
+    - { place: [2 goblin], near: party }
 choices:
   - fight: showdown
   - run for the door: { if: "strongbox", goto: escape, else: captured }

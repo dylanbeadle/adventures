@@ -1,8 +1,15 @@
 ---
 name: Showdown
-choices:
-  - the boss falls: { if: "not alive Goblin Boss", goto: victory }
-  - the heroes fall: { if: "not alive party", goto: captured }
+tags: [warren, combat]
+outcomes:
+  - the boss falls:
+      if: "not alive Goblin Boss"
+      once: true
+      goto: victory
+  - the heroes fall:
+      if: "not alive party"
+      once: true
+      goto: captured
 ---
 The boss leaps from the throne, cleaver high, and shrieks for help.
 
