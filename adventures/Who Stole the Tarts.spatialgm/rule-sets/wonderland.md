@@ -2,12 +2,12 @@
 name: Wonderland
 health: Composure          # what health is called: how much nonsense a hero can bear
 conditions:                # the order matters
-  - Muddled: { icon: questionmark.circle, skips-turn: yes }
+  - Muddled: { icon: questionmark.circle, skips-turn: true }
   - Small: { icon: arrow.down.right.and.arrow.up.left, attacked: worse, speed: half }
   - Tall: { icon: arrow.up.left.and.arrow.down.right, attacks: better, tasks: -2 }
   - Sneezing: { icon: wind, tasks: -2 }
   - Sentenced: { icon: exclamationmark.triangle.fill }
-  - Asleep: { icon: zzz, skips-turn: yes, attacked: better, ends-when-hurt: yes }
+  - Asleep: { icon: zzz, skips-turn: true, attacked: better, ends-when-hurt: true }
 at-zero-health: Muddled
 movement: { speed: 30 }    # feet in a turn for a creature whose file says nothing
 plate: [kind, knack]
@@ -33,8 +33,8 @@ tasks:
     roll: d20 + @attribute
     vs: difficulty
     rows:
-      natural 20: Curiouser and curiouser — it works, and something more besides.
-      natural 1: It all comes out different — it fails, and something odd happens.
+      natural 20: "Curiouser and curiouser — it works, and something more besides."
+      natural 1: "It all comes out different — it fails, and something odd happens."
       difficulty+: It works.
       else: It doesn't work.
   attack:
@@ -42,7 +42,7 @@ tasks:
     vs: guard
     rows:
       natural 20: { text: A splendid stroke — double the damage dice., hit: double }
-      difficulty+: { text: A hit., hit: yes }
+      difficulty+: { text: A hit., hit: "yes" }
       else: A miss.
 combat:
   attack: attack

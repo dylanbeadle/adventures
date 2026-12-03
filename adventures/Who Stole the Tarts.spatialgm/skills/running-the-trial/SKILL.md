@@ -1,6 +1,6 @@
 ---
 name: running-the-trial
-description: For the GM — how to run the court (chapters XI–XII): witnesses, Rule Forty-two, the verses, Verdict and Allies, and which ending follows. Use when the trial begins.
+description: "For the GM — how to run the court (chapters XI–XII): witnesses, Rule Forty-two, the verses, Verdict and Allies, and which ending follows. Use when the trial begins."
 license: CC-BY-4.0
 ---
 

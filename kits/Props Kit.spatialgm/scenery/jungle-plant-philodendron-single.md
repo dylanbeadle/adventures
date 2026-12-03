@@ -1,5 +1,5 @@
 ---
-name: Jungle plant, Philodendron single
+name: "Jungle plant, Philodendron single"
 model: "media/props/Nature/Jungle plant, Philodendron single.usd"
 footprint: 1x1
 kind: prop

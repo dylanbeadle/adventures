@@ -1,5 +1,5 @@
 ---
-name: Golem, Flesh
+name: "Golem, Flesh"
 model: "media/creatures/Constructs/Golem, Flesh.usd"
 overhang: true
 same-as: talespire:fbbcac23-a5a6-4ffe-8500-0734a87b9f5c

@@ -52,6 +52,28 @@ def included(rel: Path) -> bool:
     return not any(part in IGNORED_PARTS or part.endswith(".icloud") or part.startswith("._") for part in rel.parts)
 
 
+def strip_comment(line: str) -> str:
+    """The line without a ` # comment`; a `#` inside quotes (`name: "Rock #1"`) is text, not a comment."""
+    quote, i = None, 0
+    while i < len(line):
+        c = line[i]
+        if quote == '"':
+            if c == "\\":
+                i += 2          # an escaped character (\" or \\)
+                continue
+            if c == '"':
+                quote = None
+        elif quote == "'":
+            if c == "'":        # '' inside single quotes closes and reopens, which is the same text
+                quote = None
+        elif c in "\"'" and (i == 0 or line[i - 1] in " \t[{,:"):
+            quote = c
+        elif c == "#" and (i == 0 or line[i - 1] in " \t"):
+            return line[:i].rstrip()
+        i += 1
+    return line
+
+
 def front_matter(path: Path) -> dict:
     """The simple `key: value` lines of a Markdown file's front matter (comments removed, lists as strings)."""
     meta = {}
@@ -61,10 +83,15 @@ def front_matter(path: Path) -> dict:
     for line in text.split("\n")[1:]:
         if line.strip() == "---":
             break
-        line = re.sub(r"\s+#.*$", "", line)
+        line = strip_comment(line)
         if ":" in line and not line.startswith((" ", "\t")):
             key, value = line.split(":", 1)
-            meta[key.strip()] = value.strip().strip('"').strip("'")
+            value = value.strip()
+            if len(value) >= 2 and value[0] == value[-1] == '"':
+                value = re.sub(r'\\(["\\])', r"\1", value[1:-1])  # format 3: \" and \\ escapes
+            else:
+                value = value.strip("'")
+            meta[key.strip()] = value
     return meta
 
 

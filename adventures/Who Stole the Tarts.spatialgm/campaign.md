@@ -1,7 +1,7 @@
 ---
-format: 2
+format: 3
 name: Who Stole the Tarts?
-summary: A mystery in Wonderland for one to four players. The Knave of Hearts is on trial for the Queen's tarts, the White Rabbit has no evidence, and his watch is running.
+summary: "A mystery in Wonderland for one to four players. The Knave of Hearts is on trial for the Queen's tarts, the White Rabbit has no evidence, and his watch is running."
 uses-rule-set: wonderland
 first-encounter: the-long-hall
 first-node: down-the-rabbit-hole
@@ -38,7 +38,7 @@ lists:
   clues: { name: Clues }
   threads: { name: Threads }
   record: { name: The court record }
-on:
+on-event:
   creature-down: [{ if: "not alive party and not visited the-court-opens", goto: a-curious-dream }]
   room-entered The Clearing: [{ mood: table }]
   room-entered Pool of Tears: [{ soundscape: pool }]
@@ -47,7 +47,7 @@ avoid: [real executions, cruelty to animals shown in detail]
 license: CC-BY-4.0
 author: Book to Campaign (Spatial GM)
 source: https://www.gutenberg.org/ebooks/11
-attribution: Adapted from Alice's Adventures in Wonderland by Lewis Carroll (1865), public domain. Words in quotation marks that match the book are Carroll's; the rest is the adaptation's.
+attribution: "Adapted from Alice's Adventures in Wonderland by Lewis Carroll (1865), public domain. Words in quotation marks that match the book are Carroll's; the rest is the adaptation's."
 ---
 **Who Stole the Tarts?** — the Knave of Hearts is to be tried for stealing the Queen's tarts, and
 the White Rabbit, Herald of the court, has no evidence at all. Alice and three friends from the

@@ -8,8 +8,8 @@ choices:
           - { give: golden-key, to: party }
           - remove: key-on-the-table
         else: too-big-too-small
-  - drink from the DRINK ME bottle: { once: yes, goto: long-hall-drink-from-the-drink-me-bottle }
-  - eat the EAT ME cake: { once: yes, goto: long-hall-eat-the-eat-me-cake }
+  - drink from the DRINK ME bottle: { once: true, goto: long-hall-drink-from-the-drink-me-bottle }
+  - eat the EAT ME cake: { once: true, goto: long-hall-eat-the-eat-me-cake }
   - look behind the curtain: little-door
   - listen to a pattering of feet: the-rabbit-returns
 tasks:
@@ -19,7 +19,7 @@ tasks:
           text: All locked. But on the second time round you come upon a low curtain you hadn’t noticed before.
           reveal: Curtain Nook
         fail:
-          text: All locked. You walk sadly down the middle, and find the curtain on the second time round, but it took a long time.
+          text: "All locked. You walk sadly down the middle, and find the curtain on the second time round, but it took a long time."
           then:
             - reveal: Curtain Nook
             - { adjust: late, by: 1 }

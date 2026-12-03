@@ -1,5 +1,5 @@
 ---
-name: Table, flipped 2
+name: "Table, flipped 2"
 model: "media/props/Furniture/Table, flipped.usd"
 footprint: 1x1
 kind: prop

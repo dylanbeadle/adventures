@@ -1,5 +1,5 @@
 ---
-name: Table With Chairs, Food and Drinks
+name: "Table With Chairs, Food and Drinks"
 model: "media/props/Furniture/Table With Chairs, Food and Drinks.usd"
 footprint: 2x2
 kind: prop

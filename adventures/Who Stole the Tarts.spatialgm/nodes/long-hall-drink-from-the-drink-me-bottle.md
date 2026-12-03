@@ -1,7 +1,7 @@
 ---
 name: Drink from the DRINK ME bottle
 enter:
-  - { condition: Tall, to: party, off: yes }
+  - { condition: Tall, to: party, clear: true }
   - { condition: Small, to: party }
   - remove: drink-me-bottle
 choices:

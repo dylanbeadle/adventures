@@ -1,5 +1,5 @@
 ---
-name: Coil, Electromagnet Off
+name: "Coil, Electromagnet Off"
 model: "media/props/Crafting/Coil, Electromagnet Off.usd"
 footprint: 1x1
 kind: prop

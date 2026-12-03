@@ -8,7 +8,7 @@ attributes: { curiosity: 1, manners: 1, nonsense: 1, pluck: 1 }
 mind:
   kind: animal
   wants: To sleep.
-  plays: Talks in its sleep, slowly; tells stories about treacle-wells; gets very cross if interrupted ("If you can't be civil, you'd better finish the story for yourself").
+  plays: "Talks in its sleep, slowly; tells stories about treacle-wells; gets very cross if interrupted (\"If you can't be civil, you'd better finish the story for yourself\")."
 ---
 A Dormouse asleep between the Hatter and the March Hare, who are using it as a cushion.
 

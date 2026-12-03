@@ -1,7 +1,7 @@
 ---
 name: The Dodo moves that the meeting adjourn for a Caucus-race
 enter:
-  - { adjust: long_words, by: -1, on: The Dodo }
+  - { adjust: long_words, by: -1, target: The Dodo }
   - { adjust: temper, by: -1 }
   - combat: end
 choices:

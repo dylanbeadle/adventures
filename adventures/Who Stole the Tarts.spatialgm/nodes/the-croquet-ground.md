@@ -10,7 +10,7 @@ enter:
       - { move: The White Rabbit, to: N12 }
       - { move: The Knave of Hearts, to: B3 }
       - { give: flamingo, to: party }
-on:
+on-event:
   round-start:
     - if: "temper >= 3 and temper < 5"
       then:
@@ -34,12 +34,12 @@ tasks:
   - sneak off to the locked hut:
         test: { attribute: pluck, difficulty: 12 }
         pass:
-          text: While the Queen is shouting at someone else, you slip across to the hut and lift the bar.
+          text: "While the Queen is shouting at someone else, you slip across to the hut and lift the bar."
           then:
             - { door: U9, to: open }
           goto: the-duchess
         fail:
-          text: A soldier who was an arch a moment ago stands up and sees you. You get there anyway, but the Queen saw.
+          text: "A soldier who was an arch a moment ago stands up and sees you. You get there anyway, but the Queen saw."
           then:
             - { door: U9, to: open }
             - { adjust: temper, by: 1 }
@@ -48,26 +48,26 @@ tasks:
         if: "temper >= 3"
         test: { attribute: pluck, difficulty: 12 }
         pass:
-          text: You slip between them like a card between two others, and they forget which of you they were holding.
+          text: "You slip between them like a card between two others, and they forget which of you they were holding."
           combat: end
         fail:
-          text: They hold on, and march you a step nearer the Queen.
+          text: "They hold on, and march you a step nearer the Queen."
           adjust: temper
           by: 1
-  - let the Queen win, nicely:
-        once: yes
+  - "let the Queen win, nicely":
+        once: true
         test: { attribute: manners, difficulty: 12 }
         pass:
-          text: She’s so extremely... likely to win, that it’s hardly worth while finishing the game. The Queen smiles and passes on.
+          text: "She’s so extremely... likely to win, that it’s hardly worth while finishing the game. The Queen smiles and passes on."
           adjust: temper
           by: -1
         fail: { text: You beat her hedgehog through an arch. Everyone sees., adjust: temper, by: 1 }
   - watch the Knave by the pavilion:
         if: "not holding verses"
-        once: yes
+        once: true
         test: { attribute: curiosity, difficulty: 12 }
         pass:
-          text: The Knave stands apart, turning a folded paper over and over. When the Queen shouts, he drops it in the grass, and you are there first.
+          text: "The Knave stands apart, turning a folded paper over and over. When the Queen shouts, he drops it in the grass, and you are there first."
           then:
             - { give: verses, to: party }
             - handout: the-verses
@@ -75,7 +75,7 @@ tasks:
 outcomes:
   - the soldiers close in:
         if: "temper >= 3"
-        once: yes
+        once: true
         then:
           - { place: [2 card-soldier], near: party }
           - combat: start

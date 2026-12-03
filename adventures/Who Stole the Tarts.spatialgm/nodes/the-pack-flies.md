@@ -25,11 +25,11 @@ enter:
     then:
       - { place: [2 card-soldier], near: party }
   - combat: start
-on:
+on-event:
   combat-end:
     - goto: wake-on-the-bank
 outcomes:
-  - the heroes are overwhelmed: { if: "not alive party", once: yes, goto: wake-on-the-bank }
+  - the heroes are overwhelmed: { if: "not alive party", once: true, goto: wake-on-the-bank }
 ---
 “Off with their heads!” The Knave’s, and yours. Nobody stops her. The soldiers come for you, and then
 the whole pack rises up into the air and comes flying down upon you.

@@ -1,5 +1,5 @@
 ---
-name: Roots, Wall 2
+name: "Roots, Wall 2"
 model: "media/props/Nature/Roots, Wall__662bc1d4.usd"
 footprint: 1x1
 kind: prop

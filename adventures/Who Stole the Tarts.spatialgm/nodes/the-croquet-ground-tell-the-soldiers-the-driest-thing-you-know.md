@@ -1,7 +1,7 @@
 ---
 name: Tell the soldiers the driest thing you know
 enter:
-  - { adjust: history, by: -1, on: The Mouse }
+  - { adjust: history, by: -1, target: The Mouse }
   - combat: end
 choices:
   - back: the-croquet-ground

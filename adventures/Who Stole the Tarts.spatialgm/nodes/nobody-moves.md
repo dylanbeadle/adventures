@@ -1,6 +1,6 @@
 ---
 name: Nobody moved
-end: yes
+end: true
 enter:
   - cutscene: waking
 ---

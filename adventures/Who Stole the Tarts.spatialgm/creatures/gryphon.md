@@ -8,7 +8,7 @@ attributes: { curiosity: 1, manners: 1, nonsense: 1, pluck: 1 }
 mind:
   kind: unique
   wants: Fun.
-  plays: Lazy, cheerful, ungrammatical: "It's all her fancy, that: they never executes nobody, you know. Come on!" Hurries everyone ("Come on!").
+  plays: "Lazy, cheerful, ungrammatical: \"It's all her fancy, that: they never executes nobody, you know. Come on!\" Hurries everyone (\"Come on!\")."
 ---
 A Gryphon, asleep in the sun.
 

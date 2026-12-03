@@ -7,7 +7,7 @@ tags: [creature]
 attributes: { curiosity: 1, manners: 1, nonsense: 1, pluck: 1 }
 mind:
   kind: other
-  wants: To be left alone with its hookah, and to be asked the right question.
+  wants: "To be left alone with its hookah, and to be asked the right question."
   plays: Languid and contradictory; very short remarks. Asks "Who are YOU?" and "Explain yourself!" Says "Keep your temper."
 ---
 A large blue caterpillar, exactly three inches high, on top of a mushroom, quietly smoking a long hookah.

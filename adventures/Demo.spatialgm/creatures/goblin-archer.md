@@ -6,6 +6,6 @@ color: orange
 attributes: { dex: 3 }                   # attributes merge by id: str and wits come from the goblin
 tactics: { keep: 4 }
 actions:                     # so do rolls: the goblin's Stab stays, and it gains a Shoot
-  Shoot: d20 + dex → d6 range 30/120
+  Shoot: { attack: d20 + dex, damage: d6, range: 30/120 }
 ---
 Stays at the back and shoots from the dark. Hides again after every shot.

@@ -8,6 +8,6 @@ tags: [dragon, boss]
 overhang: true                # the built-in mini grows wings
 attributes: { str: 4, dex: 1, wits: 2, armour: 14 }
 actions:
-  Breath: 3d6 range 30 area: cone 6 save: test dex vs 13
+  Breath: { damage: 3d6, range: 30, area: cone 6, save: test dex vs 13 }
 ---
 Young, vain and very dangerous. Breathes fire in a long line, then flies out of reach to watch.

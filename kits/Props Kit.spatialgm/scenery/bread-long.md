@@ -1,5 +1,5 @@
 ---
-name: Bread, long
+name: "Bread, long"
 model: "media/props/Food & Drink/Bread, long.usd"
 footprint: 1x1
 kind: prop

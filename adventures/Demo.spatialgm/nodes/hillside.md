@@ -6,7 +6,9 @@ choices:
   - walk straight in: { adjust: alarm, by: 1, goto: guard-post }
 tasks:                     # rolled by the player (or the engine): rows say where each result leads
   - sneak up to the north door:
-      roll: test, attribute: dex, difficulty: 12
+      roll: test
+      attribute: dex
+      difficulty: 12
       rows:
         difficulty+: guard-post
         else: { text: A loose stone clatters down the slope., adjust: alarm, by: 1, goto: guard-post }

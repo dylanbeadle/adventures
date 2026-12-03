@@ -9,18 +9,18 @@ rooms:
   Larder: { area: X6-AD13, doors: [X10 west closed] }
   The Bough: { area: A1-G10, player-name: A Branch Overhead }
 cast:
-  - alice at N25, if alice-plays
-  - dodo at O25, if dodo-plays
-  - bill-the-lizard at P25, if bill-plays
-  - mouse at Q25, if mouse-plays
+  - "alice at N25, if alice-plays"
+  - "dodo at O25, if dodo-plays"
+  - "bill-the-lizard at P25, if bill-plays"
+  - "mouse at Q25, if mouse-plays"
   - frog-footman at O21
-  - duchess at O12, hidden, if not visited pig-and-pepper
-  - cook at K9, hidden
-  - baby at P12, hidden, if not visited pig-and-pepper
-  - cheshire-cat at L7, hidden
+  - "duchess at O12, hidden, if not visited pig-and-pepper"
+  - "cook at K9, hidden"
+  - "baby at P12, hidden, if not visited pig-and-pepper"
+  - "cheshire-cat at L7, hidden"
 scenery:
-  - tart-tin-on-the-shelf at AB9, if not tin-taken
-  - cooks-list-on-the-nail at Y12, if not list-taken
+  - "tart-tin-on-the-shelf at AB9, if not tin-taken"
+  - "cooks-list-on-the-nail at Y12, if not list-taken"
   - hearth at K6
   - cauldron at K8
   - broken-crockery at R10

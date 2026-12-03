@@ -1,5 +1,5 @@
 ---
-name: Alchemy, distillery base
+name: "Alchemy, distillery base"
 model: "media/props/Crafting/Alchemy, distillery base.usd"
 footprint: 1x1
 kind: prop

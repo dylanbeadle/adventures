@@ -1,7 +1,7 @@
 ---
-name: Sentence first, verdict afterwards!
+name: "Sentence first, verdict afterwards!"
 enter:
-  - { condition: Small, to: party, off: yes }
+  - { condition: Small, to: party, clear: true }
   - { condition: Tall, to: party }
 choices:
   - say Stuff and nonsense! The idea of having the sentence first!:

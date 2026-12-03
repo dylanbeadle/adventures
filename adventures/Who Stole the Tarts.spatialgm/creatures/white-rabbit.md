@@ -7,8 +7,8 @@ tags: [person, court]
 attributes: { curiosity: 1, manners: 1, nonsense: 1, pluck: 1 }
 mind:
   kind: npc
-  wants: Get through the trial with his head on, by having some evidence, any evidence, to read out.
-  plays: Always hurrying and always late; mutters "Oh my ears and whiskers!" Orders the heroes about, calls one of them Mary Ann, and is terrified of the Queen and the Duchess.
+  wants: "Get through the trial with his head on, by having some evidence, any evidence, to read out."
+  plays: "Always hurrying and always late; mutters \"Oh my ears and whiskers!\" Orders the heroes about, calls one of them Mary Ann, and is terrified of the Queen and the Duchess."
 ---
 A White Rabbit with pink eyes, a waistcoat, a watch and, today, a Herald's trumpet. "Oh dear! Oh dear! I shall be late!"
 

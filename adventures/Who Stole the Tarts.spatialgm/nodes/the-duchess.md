@@ -10,10 +10,10 @@ choices:
   - back to the croquet: the-croquet-ground
 tasks:
   - ask why she boxed the Queen’s ears:
-        once: yes
+        once: true
         test: { attribute: manners, difficulty: 16 }
         pass:
-          text: She came to my kitchen, my dear, and said my Cook’s tarts were better than her own, then had her Knave carry hers off to be peppered! And then said she never said so. So I boxed her ears. And the moral of that is, Be what you would seem to be.
+          text: "She came to my kitchen, my dear, and said my Cook’s tarts were better than her own, then had her Knave carry hers off to be peppered! And then said she never said so. So I boxed her ears. And the moral of that is, Be what you would seem to be."
           then:
             - if: "not duchess-friend"
               then:
@@ -26,17 +26,17 @@ tasks:
                       list: clues
                       entry: The Duchess says the Queen called the Cook’s peppered tarts better than her own
         fail:
-          text: Tut, tut, child! Everything’s got a moral, if only you can find it, she says, digging her sharp little chin into your shoulder; and the moral of that is, Be what you would seem to be. Some Queens aren’t. Ask the King.
+          text: "Tut, tut, child! Everything’s got a moral, if only you can find it, she says, digging her sharp little chin into your shoulder; and the moral of that is, Be what you would seem to be. Some Queens aren’t. Ask the King."
           then:
             - add:
                   list: threads
                   entry: The Duchess hints the Queen isn’t what she seems; ask the King
   - remind her you kept the baby safe:
         if: "baby-saved"
-        once: yes
+        once: true
         test: { attribute: manners, difficulty: 8 }
         pass:
-          text: You dear old thing! You took that baby off my hands, and the moral of that is, one good turn deserves another. And she tells you everything about the box on the ears.
+          text: "You dear old thing! You took that baby off my hands, and the moral of that is, one good turn deserves another. And she tells you everything about the box on the ears."
           then:
             - if: "not duchess-friend"
               then:
@@ -49,7 +49,7 @@ tasks:
                       list: clues
                       entry: The Duchess says the Queen called the Cook’s peppered tarts better than her own
         fail:
-          text: She tells you everything, and three morals besides, and four more after that.
+          text: "She tells you everything, and three morals besides, and four more after that."
           then:
             - if: "not duchess-friend"
               then:
@@ -66,7 +66,7 @@ tasks:
         if: "holding cooks-list and holding verses"
         test: { attribute: curiosity, difficulty: 8 }
         pass:
-          text: That’s Cook’s hand, says the Duchess. She writes everything in rhyme, the shopping, the pepper, the lot. And the moral of that is, never let your cook write poetry.
+          text: "That’s Cook’s hand, says the Duchess. She writes everything in rhyme, the shopping, the pepper, the lot. And the moral of that is, never let your cook write poetry."
           then:
             - if: "not hand"
               then:
@@ -75,7 +75,7 @@ tasks:
                       list: clues
                       entry: The Duchess knows the verses are in the Cook’s hand
         fail:
-          text: Cook’s, of course, says the Duchess, once she has found her spectacles and the moral of spectacles. Look at the pepper on it.
+          text: "Cook’s, of course, says the Duchess, once she has found her spectacles and the moral of spectacles. Look at the pepper on it."
           then:
             - if: "not hand"
               then:

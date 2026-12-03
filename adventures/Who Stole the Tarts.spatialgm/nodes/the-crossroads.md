@@ -10,7 +10,7 @@ choices:
   - to the little house in the clearing: the-footman
   - to the Hatter and the March Hare: the-tea-party
   - back into the wood: the-wood
-  - to the trial, now: the-court-opens
+  - "to the trial, now": the-court-opens
 ---
 A large cat sits on a bough a few yards off, grinning from ear to ear. It looks good-natured; still,
 it has very long claws and a great many teeth.

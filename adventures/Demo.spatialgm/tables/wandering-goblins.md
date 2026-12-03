@@ -2,10 +2,10 @@
 name: Wandering goblins
 roll: 2d6
 rows:
-  2-4: A goblin stumbles on the heroes → { place: [goblin], near: party }
-  5-9: Nothing comes. Somewhere, a pot clatters.
-  10-11: Two goblins argue about dinner nearby → { adjust: alarm, by: 1 }
-  12: The archer is on patrol → { place: [goblin-archer], near: party, hidden: true }
+  2-4: { text: A goblin stumbles on the heroes, then: { place: [goblin], near: party } }
+  5-9: "Nothing comes. Somewhere, a pot clatters."
+  10-11: { text: Two goblins argue about dinner nearby, then: { adjust: alarm, by: 1 } }
+  12: { text: The archer is on patrol, then: { place: [goblin-archer], near: party, hidden: true } }
 license: CC0-1.0
 author: Spatial GM
 ---

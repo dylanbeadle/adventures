@@ -1,6 +1,6 @@
 ---
 name: A curious dream
-end: yes
+end: true
 enter:
   - cutscene: waking-early
 ---

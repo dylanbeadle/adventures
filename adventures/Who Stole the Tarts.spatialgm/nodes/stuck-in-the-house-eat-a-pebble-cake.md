@@ -1,7 +1,7 @@
 ---
 name: Eat a pebble-cake
 enter:
-  - { condition: Tall, to: party, off: yes }
+  - { condition: Tall, to: party, clear: true }
 choices:
   - go on: the-wood
 ---

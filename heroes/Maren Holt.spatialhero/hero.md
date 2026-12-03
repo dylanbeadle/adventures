@@ -1,4 +1,5 @@
 ---
+format: 3
 name: Maren Holt
 id: 5a1e7ab1-0000-4000-8000-000000000101
 summary: "Human fighter, level 1: sword and shield, Second Wind. Fantasy rule set."

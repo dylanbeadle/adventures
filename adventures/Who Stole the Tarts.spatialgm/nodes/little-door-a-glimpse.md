@@ -5,7 +5,7 @@ enter:
   - { adjust: late, by: -1 }
   - add:
         list: threads
-        entry: Through the little door: a card in hearts carrying a covered dish along a garden path, towards a house with a chimney full of smoke
+        entry: "Through the little door: a card in hearts carrying a covered dish along a garden path, towards a house with a chimney full of smoke"
 choices:
   - a pattering of feet in the distance: the-rabbit-returns
 ---

@@ -2,7 +2,7 @@
 name: Appeal to the King
 enter:
   - combat: end
-  - { condition: Sentenced, to: party, off: yes }
+  - { condition: Sentenced, to: party, clear: true }
   - { set: temper, to: 2 }
   - { adjust: late, by: 1 }
 choices:

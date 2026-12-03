@@ -1,30 +1,30 @@
 ---
 name: The Queen’s witness
 choices:
-  - the Mouse objects, at length, with history:
+  - "the Mouse objects, at length, with history":
         if: "the-mouse.tracker.history >= 1"
-        once: yes
+        once: true
         then:
-          - { adjust: history, by: -1, on: The Mouse }
+          - { adjust: history, by: -1, target: The Mouse }
           - { adjust: temper, by: -1 }
         goto: alice-is-called
-  - say who you are, and that’s that:
+  - "say who you are, and that’s that":
         if: "holding who-i-am"
-        once: yes
+        once: true
         then:
           - { adjust: temper, by: -1 }
         goto: alice-is-called
 tasks:
   - rebut the Executioner:
-        once: yes
+        once: true
         test: { attribute: nonsense, difficulty: 12 }
         pass:
-          text: Stuff and nonsense! The Executioner, who only knows about cutting off heads, can’t find one to cut, and sits down. The Queen bites her lip.
+          text: "Stuff and nonsense! The Executioner, who only knows about cutting off heads, can’t find one to cut, and sits down. The Queen bites her lip."
           adjust: temper
           by: -1
           goto: alice-is-called
         fail:
-          text: The jury, who believe whoever spoke last, rub out what they wrote about the Knave, and write HEADS instead. It will have to be proved again.
+          text: "The jury, who believe whoever spoke last, rub out what they wrote about the Knave, and write HEADS instead. It will have to be proved again."
           then:
             - { adjust: temper, by: 1 }
             - if: "has record carried"

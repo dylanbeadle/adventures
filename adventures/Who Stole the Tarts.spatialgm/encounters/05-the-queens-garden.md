@@ -12,24 +12,24 @@ rooms:
   The Prison: { area: U6-AD11, doors: [U9 west locked], player-name: A Locked Hut }
   The Sea-Shore: { area: U12-AD19, doors: [X19 south], player-name: Down to the Sea }
 cast:
-  - alice at N28, if alice-plays
-  - dodo at O28, if dodo-plays
-  - bill-the-lizard at P28, if bill-plays
-  - mouse at Q28, if mouse-plays
-  - gardener at F22, hidden, as Two
-  - gardener at G22, hidden, as Five
-  - gardener at H22, hidden, as Seven
-  - white-rabbit at M3, hidden
-  - queen-of-hearts at O3, hidden
-  - king-of-hearts at P3, hidden
-  - knave-of-hearts at Q3, hidden
-  - executioner at L3, hidden
-  - 4 card-soldier in Croquet-Ground, hidden, gm
-  - card-soldier, reserve
-  - card-soldier, reserve
-  - duchess at Y8, hidden
-  - gryphon at W15, hidden
-  - mock-turtle at AA16, hidden
+  - "alice at N28, if alice-plays"
+  - "dodo at O28, if dodo-plays"
+  - "bill-the-lizard at P28, if bill-plays"
+  - "mouse at Q28, if mouse-plays"
+  - "gardener at F22, hidden, as Two"
+  - "gardener at G22, hidden, as Five"
+  - "gardener at H22, hidden, as Seven"
+  - "white-rabbit at M3, hidden"
+  - "queen-of-hearts at O3, hidden"
+  - "king-of-hearts at P3, hidden"
+  - "knave-of-hearts at Q3, hidden"
+  - "executioner at L3, hidden"
+  - "4 card-soldier in Croquet-Ground, hidden, gm"
+  - "card-soldier, reserve"
+  - "card-soldier, reserve"
+  - "duchess at Y8, hidden"
+  - "gryphon at W15, hidden"
+  - "mock-turtle at AA16, hidden"
 items:
   - 3 flamingo in Croquet-Ground
 scenery:

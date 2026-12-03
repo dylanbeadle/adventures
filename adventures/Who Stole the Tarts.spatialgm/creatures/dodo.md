@@ -6,7 +6,7 @@ side: player 2
 tags: [hero, bird]
 attributes: { curiosity: 0, manners: 1, nonsense: 3, pluck: 1, kind: Bird, knack: Long words }
 actions:
-  Peck: d20 + pluck → d4
+  Peck: { attack: d20 + pluck, damage: d4 }
 ---
 A grave old bird who moves that meetings adjourn "for the immediate adoption of more energetic
 remedies". Believes the best way to explain a thing is to do it.

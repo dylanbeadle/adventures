@@ -1,5 +1,5 @@
 ---
-name: Spider, Giant
+name: "Spider, Giant"
 model: "media/creatures/Beast/Spider, Giant.usd"
 overhang: true
 same-as: talespire:e43b9f74-465b-4d6e-bb22-c8074fee2869

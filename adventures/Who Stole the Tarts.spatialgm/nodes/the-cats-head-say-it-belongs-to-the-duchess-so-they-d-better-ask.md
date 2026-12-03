@@ -1,5 +1,5 @@
 ---
-name: Say it belongs to the Duchess, so they’d better ask HER
+name: "Say it belongs to the Duchess, so they’d better ask HER"
 enter:
   - { door: U9, to: open }
 choices:

@@ -6,7 +6,7 @@ enter:
       - { set: hand, to: 1 }
       - add:
             list: clues
-            entry: The Mock Turtle, who learned Reeling and Writhing, knows the Cook’s cramped hand
+            entry: "The Mock Turtle, who learned Reeling and Writhing, knows the Cook’s cramped hand"
   - if: "hand and not has record hand"
     then:
       - add: { list: record, entry: hand }

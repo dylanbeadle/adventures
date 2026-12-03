@@ -1,5 +1,5 @@
 ---
-name: Snapper, Giant
+name: "Snapper, Giant"
 model: "media/creatures/Beast/Snapper, Giant.usd"
 size: large
 same-as: talespire:3dd48e33-73ef-4e9b-aa61-c7edb454f5e4

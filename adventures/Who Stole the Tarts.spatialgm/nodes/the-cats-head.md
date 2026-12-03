@@ -5,14 +5,14 @@ enter:
     then:
       - { place: [cheshire-cat], near: party }
 choices:
-  - say it belongs to the Duchess, so they’d better ask HER:
+  - "say it belongs to the Duchess, so they’d better ask HER":
         goto: the-cats-head-say-it-belongs-to-the-duchess-so-they-d-better-ask
   - back to the game: the-croquet-ground
 tasks:
   - settle the argument about the Cat’s head:
         test: { attribute: nonsense, difficulty: 12 }
         pass:
-          text: You can’t cut off a head unless there’s a body to cut it off from, you say; and then the King’s side, and then the Queen’s, until nobody knows. The Cat’s head fades away, grinning. The King, quite relieved, whispers that his dear sent her own tarts back to the kitchen and ate the Cook’s, every one, and he can’t think why. Better than her own! Don’t tell her I said so.
+          text: "You can’t cut off a head unless there’s a body to cut it off from, you say; and then the King’s side, and then the Queen’s, until nobody knows. The Cat’s head fades away, grinning. The King, quite relieved, whispers that his dear sent her own tarts back to the kitchen and ate the Cook’s, every one, and he can’t think why. Better than her own! Don’t tell her I said so."
           then:
             - if: "not cat-friend"
               then:
@@ -25,7 +25,7 @@ tasks:
                       list: clues
                       entry: The King saw the Queen send her own tarts back and eat the Cook’s
         fail:
-          text: The executioner, the King and the Queen all talk at once. The Queen says everybody will be executed, all round.
+          text: "The executioner, the King and the Queen all talk at once. The Queen says everybody will be executed, all round."
           adjust: temper
           by: 1
 ---

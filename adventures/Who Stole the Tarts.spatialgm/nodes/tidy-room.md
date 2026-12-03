@@ -9,14 +9,14 @@ choices:
   - drink from the unlabelled bottle:
         goto: stuck-in-the-house
         then:
-          - { condition: Small, to: party, off: yes }
+          - { condition: Small, to: party, clear: true }
           - { condition: Tall, to: party }
   - out of the door and into the wood: the-wood
 tasks:
   - search the Herald’s desk:
         test: { attribute: curiosity, difficulty: 12 }
         pass:
-          text: Under the gloves, the Herald’s notes. Read them.
+          text: "Under the gloves, the Herald’s notes. Read them."
           then:
             - handout: heralds-notes
             - { give: heralds-notes, to: party }

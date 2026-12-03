@@ -3,7 +3,7 @@ name: The garden
 encounter: the-queens-garden
 room: Garden Gate
 enter:
-  - { condition: Small, to: party, off: yes }
+  - { condition: Small, to: party, clear: true }
   - if: "not visited the-rabbit-returns"
     then:
       - handout: royal-summons

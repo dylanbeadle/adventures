@@ -7,8 +7,8 @@ tags: [card, court]
 attributes: { curiosity: 1, manners: 1, nonsense: 1, pluck: 1 }
 mind:
   kind: unique
-  wants: Peace and quiet, and for the trial to be over.
-  plays: Timid, pompous, easily confused; says "Consider your verdict" far too early; invents rules; pardons people quietly when the Queen isn't looking.
+  wants: "Peace and quiet, and for the trial to be over."
+  plays: "Timid, pompous, easily confused; says \"Consider your verdict\" far too early; invents rules; pardons people quietly when the Queen isn't looking."
 ---
 The King of Hearts, wearing his crown over his judge's wig.
 

@@ -13,7 +13,7 @@ choices:
   - pick up the fan and the gloves:
         then:
           - { give: fan, to: party }
-  - fan yourself, it’s very hot:
+  - "fan yourself, it’s very hot":
         goto: the-rabbit-returns-fan-yourself-it-s-very-hot
   - follow him into the dark: pool-of-tears
 ---

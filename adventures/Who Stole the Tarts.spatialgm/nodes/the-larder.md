@@ -3,7 +3,7 @@ name: The larder
 room: Larder
 choices:
   - take the tart-tin:
-        once: yes
+        once: true
         then:
           - { give: tart-tin, to: party }
           - remove: tart-tin-on-the-shelf
@@ -13,9 +13,9 @@ choices:
               - { set: carried, to: 1 }
               - add:
                     list: clues
-                    entry: A tart-tin with the Queen’s hearts crest in the Duchess’s larder, crusted with pepper
+                    entry: "A tart-tin with the Queen’s hearts crest in the Duchess’s larder, crusted with pepper"
   - take the Cook’s list:
-        once: yes
+        once: true
         then:
           - { give: cooks-list, to: party }
           - remove: cooks-list-on-the-nail

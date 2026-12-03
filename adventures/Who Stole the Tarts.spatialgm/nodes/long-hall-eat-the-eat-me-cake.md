@@ -1,7 +1,7 @@
 ---
 name: Eat the EAT ME cake
 enter:
-  - { condition: Small, to: party, off: yes }
+  - { condition: Small, to: party, clear: true }
   - { condition: Tall, to: party }
 choices:
   - back: long-hall

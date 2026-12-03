@@ -1,7 +1,7 @@
 ---
 name: Bill brings a pebble-cake down the chimney
 enter:
-  - { adjust: ladder, by: -1, on: Bill the Lizard }
+  - { adjust: ladder, by: -1, target: Bill the Lizard }
 choices:
   - back: stuck-in-the-house
 ---

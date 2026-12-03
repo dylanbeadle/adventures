@@ -4,12 +4,12 @@
 name: Event focus (the warren)
 roll: d10
 rows:
-  1-2: A goblin patrol passes nearby → { adjust: alarm, by: 1 }
-  3-4: The boss shouts for someone → { draw: warren-noises }
-  5-6: Someone acts → { pick: characters }
+  1-2: { text: A goblin patrol passes nearby, then: { adjust: alarm, by: 1 } }
+  3-4: { text: The boss shouts for someone, then: { draw: warren-noises } }
+  5-6: { text: Someone acts, then: { pick: characters } }
   7-8: Something new → @action @subject
-  9: A torch sputters → { adjust: torches, by: -1 }
-  10: A thread moves → { pick: threads }
+  9: { text: A torch sputters, then: { adjust: torches, by: -1 } }
+  10: { text: A thread moves, then: { pick: threads } }
 license: CC0-1.0
 author: Spatial GM
 ---

@@ -3,7 +3,7 @@ name: The baby
 enter:
   - if: "not visited pig-and-pepper"
     then:
-      - { condition: Sneezing, to: party, off: yes }
+      - { condition: Sneezing, to: party, clear: true }
       - reveal: The Bough
       - { move: The Cheshire Cat, to: C5 }
 choices:

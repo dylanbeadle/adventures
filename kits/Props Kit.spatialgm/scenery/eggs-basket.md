@@ -1,5 +1,5 @@
 ---
-name: Eggs, Basket
+name: "Eggs, Basket"
 model: "media/props/Food & Drink/Eggs, Basket.usd"
 footprint: 1x1
 kind: prop

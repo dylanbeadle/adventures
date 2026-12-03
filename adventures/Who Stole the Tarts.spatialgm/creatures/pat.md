@@ -8,7 +8,7 @@ attributes: { curiosity: 1, manners: 1, nonsense: 1, pluck: 1 }
 mind:
   kind: npc
   wants: Do what the master says without going near anything frightening.
-  plays: Says "Sure, yer honour" and "Digging for apples"; doesn't like it, at all, at all.
+  plays: "Says \"Sure, yer honour\" and \"Digging for apples\"; doesn't like it, at all, at all."
 ---
 The White Rabbit's gardener, digging in the cucumber-frames.
 

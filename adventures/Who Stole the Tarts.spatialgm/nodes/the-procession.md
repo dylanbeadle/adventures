@@ -13,20 +13,20 @@ enter:
 choices:
   - hide the gardeners in the flower-pot: { goto: the-procession-hide-the-gardeners-in-the-flower-pot }
   - let the soldiers take the gardeners: { goto: the-procession-let-the-soldiers-take-the-gardeners }
-  - say yes, you can play croquet: the-croquet-ground
+  - "say yes, you can play croquet": the-croquet-ground
 tasks:
   - answer the Queen politely:
         test: { attribute: manners, difficulty: 12 }
         pass:
-          text: My name is Alice, so please your Majesty. And under your breath: Why, they’re only a pack of cards, after all.
+          text: "My name is Alice, so please your Majesty. And under your breath: Why, they’re only a pack of cards, after all."
         fail:
-          text: How should I know? It’s no business of MINE. The Queen turns crimson with fury. Off with her head! Off... Nonsense! says someone, and the Queen is silent, for now.
+          text: "How should I know? It’s no business of MINE. The Queen turns crimson with fury. Off with her head! Off... Nonsense! says someone, and the Queen is silent, for now."
           adjust: temper
           by: 1
   - watch the Knave as he passes:
         test: { attribute: curiosity, difficulty: 12 }
         pass:
-          text: When the Queen shouts, the Knave starts, and a folded paper slips from his sleeve into the grass. Nobody else sees.
+          text: "When the Queen shouts, the Knave starts, and a folded paper slips from his sleeve into the grass. Nobody else sees."
           then:
             - { give: verses, to: party }
             - handout: the-verses

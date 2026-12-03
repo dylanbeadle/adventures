@@ -9,7 +9,7 @@ enter:
         then:
           - { adjust: late, by: 1 }
 choices:
-  - sit down anyway, there’s PLENTY of room:
+  - "sit down anyway, there’s PLENTY of room":
         then:
           - roll: move-one-place
           - { move: The Hatter, to: K14 }
@@ -20,26 +20,26 @@ choices:
   - back the way you came: the-crossroads
 tasks:
   - why is a raven like a writing-desk:
-        once: yes
+        once: true
         test: { attribute: nonsense, difficulty: 16 }
         pass:
-          text: You haven’t the slightest idea, and say so. Nor I, says the Hatter, delighted that you haven’t either. Time, who was listening, likes a guest who doesn’t waste him on riddles that have no answers, and lets you have a minute back.
+          text: "You haven’t the slightest idea, and say so. Nor I, says the Hatter, delighted that you haven’t either. Time, who was listening, likes a guest who doesn’t waste him on riddles that have no answers, and lets you have a minute back."
           adjust: late
           by: -1
         fail:
-          text: Have you guessed the riddle yet? No, I give it up. Nor I. Time goes by, and nobody minds but the White Rabbit.
+          text: "Have you guessed the riddle yet? No, I give it up. Nor I. Time goes by, and nobody minds but the White Rabbit."
           adjust: late
           by: 1
   - make peace with Time:
-        once: yes
+        once: true
         test: { attribute: manners, difficulty: 12 }
         pass:
-          text: If you only kept on good terms with him, he’d do almost anything you liked with the clock. You whisper a hint to Time, politely, and round goes the clock in a twinkling.
+          text: "If you only kept on good terms with him, he’d do almost anything you liked with the clock. You whisper a hint to Time, politely, and round goes the clock in a twinkling."
           then:
             - { set: time-friend, to: 1 }
             - { adjust: late, by: -2 }
         fail:
-          text: You beat him, says the Hatter darkly. He won’t stand beating. It is still six o’clock.
+          text: "You beat him, says the Hatter darkly. He won’t stand beating. It is still six o’clock."
 ---
 A table set out under a tree in front of the house, and the March Hare and the Hatter having tea at
 it, a Dormouse fast asleep between them. They’re all crowded together at one corner. “No room! No

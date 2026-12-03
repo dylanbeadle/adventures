@@ -25,11 +25,11 @@ enter:
     then:
       - { place: [2 card-soldier], near: party }
   - combat: start
-on:
+on-event:
   combat-end:
     - goto: the-knave-goes-free
 outcomes:
-  - the heroes are overwhelmed: { if: "not alive party", once: yes, goto: the-knave-goes-free }
+  - the heroes are overwhelmed: { if: "not alive party", once: true, goto: the-knave-goes-free }
 ---
 The soldiers move. The whole pack rises into the air and comes flying down upon you, clubs and
 diamonds and hearts, and you beat them off, half in fright and half in anger.

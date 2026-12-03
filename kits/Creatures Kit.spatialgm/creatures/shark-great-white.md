@@ -1,5 +1,5 @@
 ---
-name: Shark, Great White
+name: "Shark, Great White"
 model: "media/creatures/Beast/Shark, Great White.usd"
 size: large
 same-as: talespire:ac0de4cc-c084-4720-9902-623249d17c91

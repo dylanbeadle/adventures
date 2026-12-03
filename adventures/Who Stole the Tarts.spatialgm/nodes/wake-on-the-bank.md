@@ -1,6 +1,6 @@
 ---
 name: Waking
-end: yes
+end: true
 enter:
   - cutscene: waking
 ---

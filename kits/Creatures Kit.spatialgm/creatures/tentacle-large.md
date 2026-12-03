@@ -1,5 +1,5 @@
 ---
-name: Tentacle, Large
+name: "Tentacle, Large"
 model: "media/creatures/Monstrous/Tentacle, Large.usd"
 size: large
 same-as: talespire:9dfd67c9-3e74-4079-9c8e-b81d680acc5a

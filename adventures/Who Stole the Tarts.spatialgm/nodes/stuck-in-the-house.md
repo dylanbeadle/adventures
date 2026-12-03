@@ -9,9 +9,9 @@ tasks:
   - Bill goes down the chimney:
         test: { attribute: pluck, difficulty: 12 }
         pass:
-          text: Bill scrambles down the chimney and finds a giant foot, and a giant friend. He climbs out again with a pebble-cake for everyone.
+          text: "Bill scrambles down the chimney and finds a giant foot, and a giant friend. He climbs out again with a pebble-cake for everyone."
         fail:
-          text: Something comes at Bill like a Jack-in-the-box, and up he goes like a sky-rocket! There goes Bill!
+          text: "Something comes at Bill like a Jack-in-the-box, and up he goes like a sky-rocket! There goes Bill!"
           damage: 1
           to: party
 ---

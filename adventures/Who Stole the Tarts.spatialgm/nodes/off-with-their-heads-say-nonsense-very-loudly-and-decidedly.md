@@ -1,5 +1,5 @@
 ---
-name: Say Nonsense, very loudly and decidedly
+name: "Say Nonsense, very loudly and decidedly"
 enter:
   - combat: end
   - { set: temper, to: 2 }

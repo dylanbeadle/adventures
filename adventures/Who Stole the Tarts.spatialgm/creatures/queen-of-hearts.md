@@ -8,7 +8,7 @@ attributes: { curiosity: 0, manners: 0, nonsense: 2, pluck: 2, guard: 12 }
 mind:
   kind: unique
   wants: To keep her secret — that she liked the Cook's peppered tarts best — and to have the Knave's head so nobody asks.
-  plays: Shrieks "Off with his head!" about once a minute; crimson with fury at the smallest thing; smiles at flattery; silenced, for a moment, by a firm "Nonsense!"
+  plays: "Shrieks \"Off with his head!\" about once a minute; crimson with fury at the smallest thing; smiles at flattery; silenced, for a moment, by a firm \"Nonsense!\""
 ---
 The Queen of Hearts.
 

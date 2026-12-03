@@ -1,6 +1,6 @@
 ---
 name: size-in-wonderland
-description: How size works with the Wonderland rule set — Small, Tall, what changes them, and what each lets a hero do. Use whenever a hero eats, drinks, fans themselves or nibbles the mushroom.
+description: "How size works with the Wonderland rule set — Small, Tall, what changes them, and what each lets a hero do. Use whenever a hero eats, drinks, fans themselves or nibbles the mushroom."
 license: CC-BY-4.0
 ---
 

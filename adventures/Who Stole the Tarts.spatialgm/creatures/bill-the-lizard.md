@@ -6,7 +6,7 @@ side: player 3
 tags: [hero]
 attributes: { curiosity: 2, manners: 1, nonsense: 0, pluck: 3, kind: Lizard, knack: Ladders }
 actions:
-  Tail: d20 + pluck → d4
+  Tail: { attack: d20 + pluck, damage: d4 }
 ---
 The White Rabbit's handyman, on whom they put everything: ladders, roofs, chimneys. Has been up a
 chimney "like a sky-rocket" and come down again. Has also been summoned to sit on the jury today,

@@ -8,9 +8,9 @@ choices:
           - { door: AD18, to: open }
         goto: the-garden-gate
         else: too-big-too-small
-  - look through, key in hand and Small:
+  - "look through, key in hand and Small":
         if: "holding golden-key and party.condition.small and not visited the-rabbits-errand"
-        once: yes
+        once: true
         goto: little-door-a-glimpse
   - back to the glass table: long-hall
 ---

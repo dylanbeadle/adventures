@@ -6,10 +6,10 @@ experience: XP              # what experience is called (the GM's XP control sho
 conditions:                # the order matters: up to 32, each "Name: icon" (an SF Symbol)
   - Down: arrow.down.to.line
   - Poisoned: { icon: drop.fill, attacks: worse }
-  - Stunned: { icon: sparkles, skips-turn: yes, attacked: better }
+  - Stunned: { icon: sparkles, skips-turn: true, attacked: better }
   - Blessed: { icon: sun.max.fill, tasks: +1, attacks: +1 }
   - Concentrating: brain.head.profile
-  - Asleep: { icon: zzz, skips-turn: yes, attacked: better, ends-when-hurt: yes }
+  - Asleep: { icon: zzz, skips-turn: true, attacked: better, ends-when-hurt: true }
 movement: { speed: 40 }   # feet in a turn for a creature whose file says nothing (5 ft to a square)
 plate: [ancestry, class, level]   # the attributes a hero's name plate shows, in order
 trackers:                  # what heroes spend, by id (each "id: Name" or "id: { name, icon }"); their maxima are in the hero's file
@@ -38,8 +38,8 @@ tasks:                     # rolls that add a creature's attributes; the GM give
     roll: d20 + @attribute # @attribute: the attribute the GM names ("a Dexterity test")
     vs: difficulty
     rows:
-      natural 20: A triumph — it works, and something more.
-      natural 1: A disaster — it fails, and something goes wrong.
+      natural 20: "A triumph — it works, and something more."
+      natural 1: "A disaster — it fails, and something goes wrong."
       difficulty+: Success.
       else: Failure.
   attack:
@@ -47,7 +47,7 @@ tasks:                     # rolls that add a creature's attributes; the GM give
     vs: armour
     rows:
       natural 20: { text: Critical hit — double the damage dice., hit: double }
-      difficulty+: { text: Hit., hit: yes }
+      difficulty+: { text: Hit., hit: "yes" }
       else: Miss.
   death-save:
     roll: d20

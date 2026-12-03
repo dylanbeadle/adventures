@@ -1,7 +1,7 @@
 ---
-name: Fan yourself, it’s very hot
+name: "Fan yourself, it’s very hot"
 enter:
-  - { condition: Tall, to: party, off: yes }
+  - { condition: Tall, to: party, clear: true }
   - { condition: Small, to: party }
 choices:
   - back: the-rabbit-returns

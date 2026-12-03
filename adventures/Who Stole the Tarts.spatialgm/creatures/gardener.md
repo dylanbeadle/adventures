@@ -7,8 +7,8 @@ tags: [card]
 attributes: { curiosity: 1, manners: 1, nonsense: 1, pluck: 1 }
 mind:
   kind: npc
-  wants: To keep their heads, and the blame on someone else.
-  plays: Quarrelsome ("Always lay the blame on others!"), humble to the Queen, grateful to anyone who saves them. They're cards: they lie flat to look like any other card, slip under doors, and stack into a ladder.
+  wants: "To keep their heads, and the blame on someone else."
+  plays: "Quarrelsome (\"Always lay the blame on others!\"), humble to the Queen, grateful to anyone who saves them. They're cards: they lie flat to look like any other card, slip under doors, and stack into a ladder."
 ---
 A gardener — an oblong, flat playing card with hands and feet at the corners, a paintbrush and a pot of red paint.
 

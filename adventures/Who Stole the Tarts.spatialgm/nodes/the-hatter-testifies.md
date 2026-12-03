@@ -10,7 +10,7 @@ choices:
 outcomes:
   - the Hatter tells what he saw:
         if: "hatter-ready"
-        once: yes
+        once: true
         then:
           - if: "not returned"
             then:
@@ -20,14 +20,14 @@ outcomes:
             then:
               - add: { list: record, entry: returned }
               - { adjust: verdict, by: 1 }
-  - Time is on the Hatter’s side: { if: "hatter-ready and time-friend and motive and not has record motive", once: yes, goto: the-hatter-testifies-time-is-on-the-hatter-s-side }
+  - Time is on the Hatter’s side: { if: "hatter-ready and time-friend and motive and not has record motive", once: true, goto: the-hatter-testifies-time-is-on-the-hatter-s-side }
 tasks:
   - prompt the Hatter from the gallery:
         if: "not hatter-ready"
-        once: yes
+        once: true
         test: { attribute: manners, difficulty: 16 }
         pass:
-          text: And the Knave went by our table, the Hatter blurts, out with a dish and back with it! The jury write down DISH.
+          text: "And the Knave went by our table, the Hatter blurts, out with a dish and back with it! The jury write down DISH."
           then:
             - if: "not returned"
               then:
@@ -38,7 +38,7 @@ tasks:
                 - add: { list: record, entry: returned }
                 - { adjust: verdict, by: 1 }
         fail:
-          text: I’m a poor man, your Majesty, the Hatter begins. You’re a very poor speaker, says the King, and the Hatter hurries out without his shoes.
+          text: "I’m a poor man, your Majesty, the Hatter begins. You’re a very poor speaker, says the King, and the Hatter hurries out without his shoes."
 ---
 The first witness is the Hatter, with a teacup in one hand and a piece of bread-and-butter in the
 other. “I beg pardon, your Majesty, for bringing these in.” The Queen puts on her spectacles and

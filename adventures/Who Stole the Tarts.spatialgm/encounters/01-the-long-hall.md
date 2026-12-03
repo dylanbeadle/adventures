@@ -10,15 +10,15 @@ rooms:
   Pool of Tears: { area: C6-AB13, player-name: A Salt Sea }
   The Bank: { area: C1-AB5, doors: [N5 south], player-name: The Shore }
 cast:
-  - alice at N27, if alice-plays
-  - dodo at O27, if dodo-plays
-  - bill-the-lizard at P27, if bill-plays
-  - mouse at Q27, if mouse-plays
-  - lory at H9, hidden
-  - duck at V9, hidden
+  - "alice at N27, if alice-plays"
+  - "dodo at O27, if dodo-plays"
+  - "bill-the-lizard at P27, if bill-plays"
+  - "mouse at Q27, if mouse-plays"
+  - "lory at H9, hidden"
+  - "duck at V9, hidden"
 scenery:
-  - key-on-the-table at O19, height 0.75
-  - drink-me-bottle at N19, height 0.75
+  - "key-on-the-table at O19, height 0.75"
+  - "drink-me-bottle at N19, height 0.75"
   - sticks-and-leaves at O29
   - glass-table at O19
   - glass-box at P21

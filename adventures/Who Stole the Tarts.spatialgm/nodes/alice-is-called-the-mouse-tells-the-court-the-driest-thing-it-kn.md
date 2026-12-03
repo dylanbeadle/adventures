@@ -1,7 +1,7 @@
 ---
 name: The Mouse tells the court the driest thing it knows
 enter:
-  - { adjust: history, by: -1, on: The Mouse }
+  - { adjust: history, by: -1, target: The Mouse }
   - { adjust: temper, by: -1 }
   - if: "returned and not has record returned"
     then:

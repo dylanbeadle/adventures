@@ -7,8 +7,8 @@ tags: [person, court]
 attributes: { curiosity: 1, manners: 1, nonsense: 1, pluck: 1 }
 mind:
   kind: unique
-  wants: In the kitchen: to be left alone with her baby and her pepper. In the garden: to keep her head, and to find the moral of everything.
-  plays: In the kitchen: hoarse, rude and violent ("chop off her head!"). Out of the pepper: affectionate, digs her sharp chin into your shoulder, and finds a moral in everything ("and the moral of that is—").
+  wants: "In the kitchen: to be left alone with her baby and her pepper. In the garden: to keep her head, and to find the moral of everything."
+  plays: "In the kitchen: hoarse, rude and violent (\"chop off her head!\"). Out of the pepper: affectionate, digs her sharp chin into your shoulder, and finds a moral in everything (\"and the moral of that is—\")."
 ---
 The Duchess, very ugly, on a three-legged stool in a smoky kitchen, nursing a sneezing baby.
 

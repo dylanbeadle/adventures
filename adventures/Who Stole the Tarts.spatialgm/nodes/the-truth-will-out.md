@@ -3,19 +3,19 @@ name: The truth will out
 enter:
   - if: "not visited the-truth-will-out"
     then:
-      - { condition: Sentenced, to: The Knave of Hearts, off: yes }
-      - { condition: Sentenced, to: party, off: yes }
+      - { condition: Sentenced, to: The Knave of Hearts, clear: true }
+      - { condition: Sentenced, to: party, clear: true }
 outcomes:
-  - the tarts came back: { if: "has record returned", once: yes, goto: the-truth-will-out-the-tarts-came-back }
-  - the Knave carried them: { if: "has record carried", once: yes, goto: the-truth-will-out-the-knave-carried-them }
-  - the Cook wrote the verses: { if: "has record hand", once: yes, goto: the-truth-will-out-the-cook-wrote-the-verses }
-  - she liked them best: { if: "has record motive", once: yes, goto: the-truth-will-out-she-liked-them-best }
+  - the tarts came back: { if: "has record returned", once: true, goto: the-truth-will-out-the-tarts-came-back }
+  - the Knave carried them: { if: "has record carried", once: true, goto: the-truth-will-out-the-knave-carried-them }
+  - the Cook wrote the verses: { if: "has record hand", once: true, goto: the-truth-will-out-the-cook-wrote-the-verses }
+  - she liked them best: { if: "has record motive", once: true, goto: the-truth-will-out-she-liked-them-best }
 tasks:
   - whisper to the Knave:
-        once: yes
+        once: true
         test: { attribute: manners, difficulty: 12 }
         pass:
-          text: I can’t swim, he says, which is no answer; but he looks at the Queen, and then at the gallery, and nods. Somebody at the back stands up.
+          text: "I can’t swim, he says, which is no answer; but he looks at the Queen, and then at the gallery, and nods. Somebody at the back stands up."
           adjust: allies
           by: 1
         fail: { text: He bows and smiles and says nothing. He looks like any other card. }

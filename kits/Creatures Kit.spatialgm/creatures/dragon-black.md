@@ -1,5 +1,5 @@
 ---
-name: Dragon, Black
+name: "Dragon, Black"
 model: "media/creatures/Monstrous/Dragon, Black.usd"
 size: huge
 same-as: talespire:4d0a542a-62a3-4c6a-8795-115c4fdfddbe

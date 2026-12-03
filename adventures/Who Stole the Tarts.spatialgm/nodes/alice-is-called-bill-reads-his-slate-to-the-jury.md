@@ -1,7 +1,7 @@
 ---
 name: Bill reads his slate to the jury
 enter:
-  - { adjust: ladder, by: -1, on: Bill the Lizard }
+  - { adjust: ladder, by: -1, target: Bill the Lizard }
   - if: "returned and not has record returned"
     then:
       - add: { list: record, entry: returned }

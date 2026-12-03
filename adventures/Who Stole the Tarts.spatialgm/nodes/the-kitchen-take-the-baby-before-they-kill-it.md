@@ -1,5 +1,5 @@
 ---
-name: Take the baby, before they kill it
+name: "Take the baby, before they kill it"
 enter:
   - remove: duchess
 choices:

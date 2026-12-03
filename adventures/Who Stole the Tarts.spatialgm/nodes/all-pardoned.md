@@ -1,6 +1,6 @@
 ---
 name: You are all pardoned
-end: yes
+end: true
 enter:
   - cutscene: waking
 ---

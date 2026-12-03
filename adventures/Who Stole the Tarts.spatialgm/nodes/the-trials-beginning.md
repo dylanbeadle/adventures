@@ -2,7 +2,7 @@
 name: The trial’s beginning!
 when: global-tracker-full late
 if: "not visited the-court-opens"
-interrupt: yes
+interrupt: true
 choices:
   - come on!: the-court-opens
 ---

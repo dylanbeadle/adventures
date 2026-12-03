@@ -10,11 +10,11 @@ rooms:                     # area: two corner squares; doors: squares on the roo
   Storeroom: { area: V13-AD21, doors: [V17 closed] }
   Boss Lair: { area: G1-X12, doors: [Q12 closed] }
 cast:                      # creature at square, then options: hidden, reserve (off the board), as Name
-  - goblin at N17, hidden, conditions [asleep], attributes {str: 1}   # a little stronger than its file says, and asleep at its post
-  - goblin-boss at Q5, hidden
-  - goblin-archer, hidden, reserve
-  - wolf, hidden, reserve
-  - young-dragon, hidden, reserve
+  - "goblin at N17, hidden, conditions [asleep], attributes {str: 1}"   # a little stronger than its file says, and asleep at its post
+  - "goblin-boss at Q5, hidden"
+  - "goblin-archer, hidden, reserve"
+  - "wolf, hidden, reserve"
+  - "young-dragon, hidden, reserve"
 scenery:                   # props inside a room appear when the room is revealed
   - rubble at T29
   - rubble at K29

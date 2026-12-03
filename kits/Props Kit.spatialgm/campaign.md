@@ -1,5 +1,5 @@
 ---
-format: 2
+format: 3
 name: Props Kit
 id: a27048a2-0de4-53fe-9179-736941cab57b
 author: 3DAssets

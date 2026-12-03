@@ -6,7 +6,9 @@ choices:
   - back to the guard post: guard-post
 tasks:
   - force the lock:
-      roll: test, attribute: str, difficulty: 14
+      roll: test
+      attribute: str
+      difficulty: 14
       rows:
         difficulty+: strongbox
         else: { text: The lock holds and clangs like a bell., adjust: alarm, by: 2 }

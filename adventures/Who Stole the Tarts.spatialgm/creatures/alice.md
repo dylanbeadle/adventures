@@ -6,7 +6,7 @@ side: player 1
 tags: [hero]
 attributes: { curiosity: 3, manners: 2, nonsense: 1, pluck: 0, kind: Girl, knack: Curiosity }
 actions:
-  Flamingo: d20 + pluck → d4
+  Flamingo: { attack: d20 + pluck, damage: d4 }
 ---
 A girl who followed a White Rabbit "never once considering how in the world she was to get
 out again". Curious about everything, polite to everyone (mostly), and full of lessons that come out

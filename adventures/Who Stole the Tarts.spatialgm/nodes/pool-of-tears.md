@@ -10,12 +10,12 @@ enter:
 choices:
   - swim to the shore: caucus-race
 tasks:
-  - speak to the creatures politely, and don’t mention cats:
+  - "speak to the creatures politely, and don’t mention cats":
         test: { attribute: manners, difficulty: 12 }
         pass:
-          text: The Duck and the Lory paddle over. Let us all get to the shore, they say, and then we’ll get dry.
+          text: "The Duck and the Lory paddle over. Let us all get to the shore, they say, and then we’ll get dry."
         fail:
-          text: Somebody mentions Dinah. There is a remarkable commotion, and everyone swims for the shore at once.
+          text: "Somebody mentions Dinah. There is a remarkable commotion, and everyone swims for the shore at once."
           damage: 1
           to: party
 ---

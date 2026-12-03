@@ -1,7 +1,7 @@
 ---
 name: Ask the Gryphon to see about a sentence
 enter:
-  - { condition: Sentenced, to: party, off: yes }
+  - { condition: Sentenced, to: party, clear: true }
   - { adjust: late, by: 1 }
 choices:
   - back: the-sea-shore

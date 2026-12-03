@@ -7,7 +7,7 @@ tasks:
   - help the Hatter rehearse his evidence:
         test: { attribute: manners, difficulty: 12 }
         pass:
-          text: I’m a poor man, your Majesty, he rehearses, and I hadn’t but just begun my tea, not above a week or so, and the Knave went twinkling by with a dish, out and back, and the tarts, the concert, she whispered to the Duchess the peppered ones were the best she ever had, the twinkling of the tea, and then she said she never said so. Again, more slowly. He’ll say it in court.
+          text: "I’m a poor man, your Majesty, he rehearses, and I hadn’t but just begun my tea, not above a week or so, and the Knave went twinkling by with a dish, out and back, and the tarts, the concert, she whispered to the Duchess the peppered ones were the best she ever had, the twinkling of the tea, and then she said she never said so. Again, more slowly. He’ll say it in court."
           then:
             - if: "not hatter-ready"
               then:
@@ -22,23 +22,23 @@ tasks:
                 - { set: returned, to: 1 }
                 - add: { list: clues, entry: The Hatter saw the Knave carry the dish out and back }
         fail:
-          text: I’m a poor man, the Hatter begins, and bites a piece out of his teacup. Try again, but Time is passing.
+          text: "I’m a poor man, the Hatter begins, and bites a piece out of his teacup. Try again, but Time is passing."
           adjust: late
           by: 1
           then:
             - add: { list: threads, entry: The Hatter could still be helped to rehearse }
   - listen to the Dormouse talking in its sleep:
-        once: yes
+        once: true
         test: { attribute: curiosity, difficulty: 8 }
         pass:
-          text: A dish went by, it murmurs, with a cloth on, and came back again, pepper, I sneezed into the treacle. Then Twinkle, twinkle, twinkle, twinkle, until they pinch it.
+          text: "A dish went by, it murmurs, with a cloth on, and came back again, pepper, I sneezed into the treacle. Then Twinkle, twinkle, twinkle, twinkle, until they pinch it."
           then:
             - if: "not returned"
               then:
                 - { set: returned, to: 1 }
                 - add: { list: clues, entry: The Dormouse says the dish went by under a cloth and came back peppery }
         fail:
-          text: Once upon a time there were three little sisters, and they lived at the bottom of a well, a treacle-well. It is still telling it when you stop listening.
+          text: "Once upon a time there were three little sisters, and they lived at the bottom of a well, a treacle-well. It is still telling it when you stop listening."
           adjust: late
           by: 1
 ---

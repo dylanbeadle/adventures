@@ -8,7 +8,7 @@ attributes: { curiosity: 1, manners: 1, nonsense: 1, pluck: 1 }
 mind:
   kind: unique
   wants: To keep his head without betraying the Queen.
-  plays: Bows and smiles; says very little; when pressed, "I didn't write it, and they can't prove I did."
+  plays: "Bows and smiles; says very little; when pressed, \"I didn't write it, and they can't prove I did.\""
 ---
 The Knave of Hearts, made entirely of cardboard.
 

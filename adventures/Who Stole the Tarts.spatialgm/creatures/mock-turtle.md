@@ -7,8 +7,8 @@ tags: [creature]
 attributes: { curiosity: 1, manners: 1, nonsense: 1, pluck: 1 }
 mind:
   kind: npc
-  wants: To tell his history, and to be asked about it.
-  plays: Deep, hollow, sobbing; sings very slowly; insists "I mean what I say."
+  wants: "To tell his history, and to be asked about it."
+  plays: "Deep, hollow, sobbing; sings very slowly; insists \"I mean what I say.\""
 ---
 The Mock Turtle, sad and lonely on a little ledge of rock — the thing Mock Turtle Soup is made from.
 

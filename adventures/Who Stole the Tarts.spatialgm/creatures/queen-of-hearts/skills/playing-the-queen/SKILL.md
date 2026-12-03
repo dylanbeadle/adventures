@@ -1,6 +1,6 @@
 ---
 name: playing-the-queen
-description: How the Queen of Hearts plays — her temper, what calms her, her secret, and the one thing that silences her. Use whenever the Queen speaks or acts.
+description: "How the Queen of Hearts plays — her temper, what calms her, her secret, and the one thing that silences her. Use whenever the Queen speaks or acts."
 license: CC-BY-4.0
 ---
 

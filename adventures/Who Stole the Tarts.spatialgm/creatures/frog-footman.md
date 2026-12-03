@@ -7,7 +7,7 @@ tags: [person]
 attributes: { curiosity: 1, manners: 1, nonsense: 1, pluck: 1 }
 mind:
   kind: npc
-  wants: To sit by the door till tomorrow, or next day, maybe.
+  wants: "To sit by the door till tomorrow, or next day, maybe."
   plays: Stares at the sky; answers the question after the one you asked; untroubled by flying plates.
 ---
 A footman in livery with a round face and large eyes like a frog's, sitting outside the Duchess's door.

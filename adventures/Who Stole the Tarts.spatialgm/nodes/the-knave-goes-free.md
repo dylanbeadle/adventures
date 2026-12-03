@@ -1,6 +1,6 @@
 ---
 name: The Knave goes free
-end: yes
+end: true
 enter:
   - cutscene: waking
 ---

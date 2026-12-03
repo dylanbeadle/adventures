@@ -1,5 +1,5 @@
 ---
-name: Consider your verdict, says the King
+name: "Consider your verdict, says the King"
 choices:
   - go on: the-hatter-testifies
 ---

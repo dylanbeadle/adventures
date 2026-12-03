@@ -1,7 +1,7 @@
 ---
 name: Tell them the driest thing you know
 enter:
-  - { adjust: history, by: -1, on: The Mouse }
+  - { adjust: history, by: -1, target: The Mouse }
   - { heal: 2, to: party }
   - add: { list: threads, entry: The Lory once looked through the keyhole of the little door and saw a covered dish go by }
 choices:

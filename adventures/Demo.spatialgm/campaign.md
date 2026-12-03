@@ -1,6 +1,6 @@
 ---
 # The campaign's settings. Every other file lives in a folder next to this one.
-format: 2
+format: 3
 name: Demo Campaign
 id: 5a1e7ab1-0000-4000-8000-000000000001   # written by the app; leave it alone
 uses-rule-set: fantasy            # which file in rule-sets/ the table starts with
@@ -23,7 +23,7 @@ global-trackers:           # numbers the story keeps (start, min-value, max-valu
   strongbox: { name: Strongbox found, max-value: 1 }
 lists:
   clues: { name: Clues }
-on:                        # when this happens: a ## section below to follow, or effects to run
+on-event:                        # when this happens: a ## section below to follow, or effects to run
   round-start: [{ adjust: torches, by: -1, every: 10 }]
   global-tracker-empty torches: Darkness
   party-down: [{ goto: captured }]

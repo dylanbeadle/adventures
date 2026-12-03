@@ -10,18 +10,18 @@ rooms:
   The Hare House: { area: H1-W9, doors: [O9 south closed], player-name: A House with Ears }
   Tree with a Door: { area: Y1-AD9, doors: [AB9 south closed to the-long-hall-again] }
 cast:
-  - alice at N24, if alice-plays
-  - dodo at O24, if dodo-plays
-  - bill-the-lizard at P24, if bill-plays
-  - mouse at Q24, if mouse-plays
-  - march-hare at H14, hidden
-  - dormouse at I14, hidden, conditions [Asleep]
-  - hatter at J14, hidden
+  - "alice at N24, if alice-plays"
+  - "dodo at O24, if dodo-plays"
+  - "bill-the-lizard at P24, if bill-plays"
+  - "mouse at Q24, if mouse-plays"
+  - "march-hare at H14, hidden"
+  - "dormouse at I14, hidden, conditions [Asleep]"
+  - "hatter at J14, hidden"
 scenery:
-  - tea-table at H15, size 8x1
-  - tea-table at P15, size 2x1
+  - "tea-table at H15, size 8x1"
+  - "tea-table at P15, size 2x1"
   - arm-chair at R15
-  - teapot at I15, height 0.75
+  - "teapot at I15, height 0.75"
 ---
 A table set out under a tree in front of the March Hare's house, laid for a great many more than
 three; and three crowded together at one corner of it.

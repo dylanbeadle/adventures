@@ -2,8 +2,8 @@
 name: The Dodo moves that the sentence be adjourned
 enter:
   - combat: end
-  - { adjust: long_words, by: -1, on: The Dodo }
-  - { condition: Sentenced, to: party, off: yes }
+  - { adjust: long_words, by: -1, target: The Dodo }
+  - { condition: Sentenced, to: party, clear: true }
   - { set: temper, to: 2 }
 choices:
   - go on: the-croquet-ground

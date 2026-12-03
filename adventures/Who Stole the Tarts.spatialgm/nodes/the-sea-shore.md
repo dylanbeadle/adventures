@@ -22,7 +22,7 @@ tasks:
         if: "not gryphon-ride"
         test: { attribute: pluck, difficulty: 12 }
         pass:
-          text: Advance twice, set to partners, change lobsters, throw them as far out to sea as you can! Will you, won’t you, will you, won’t you, will you join the dance? The Gryphon is delighted: he’ll fly you to the trial, and stand up for you there.
+          text: "Advance twice, set to partners, change lobsters, throw them as far out to sea as you can! Will you, won’t you, will you, won’t you, will you join the dance? The Gryphon is delighted: he’ll fly you to the trial, and stand up for you there."
           then:
             - if: "not gryphon-ride"
               then:
@@ -37,7 +37,7 @@ tasks:
         if: "holding cooks-list and holding verses"
         test: { attribute: nonsense, difficulty: 8 }
         pass:
-          text: Mystery, ancient and modern, with Seaography, he says, sobbing; and Writhing. The same hand. Look at the loops. Look at the pepper.
+          text: "Mystery, ancient and modern, with Seaography, he says, sobbing; and Writhing. The same hand. Look at the loops. Look at the pepper."
           then:
             - if: "not hand"
               then:
@@ -46,7 +46,7 @@ tasks:
                       list: clues
                       entry: The Mock Turtle says the verses and the Cook’s list are in the same hand
         fail:
-          text: I could tell you, he sobs, but it would take ten hours the first day, nine the next. Ask again, more slowly.
+          text: "I could tell you, he sobs, but it would take ten hours the first day, nine the next. Ask again, more slowly."
           adjust: late
           by: 1
 ---

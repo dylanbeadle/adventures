@@ -7,7 +7,7 @@ size: small
 tags: [hero]
 attributes: { curiosity: 2, manners: 3, nonsense: 1, pluck: 0, kind: Mouse, knack: Dry history }
 actions:
-  Nip: d20 + pluck → d4
+  Nip: { attack: d20 + pluck, damage: d4 }
 ---
 "A person of authority", easily offended (never mention cats, or dogs). Knows a great deal of
 history and tells it at length.

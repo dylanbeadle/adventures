@@ -31,6 +31,7 @@ keyed by what went in, so only what changed is cooked. Packs publish those in pl
 import hashlib
 import html
 import json
+import re
 import zlib
 import os
 import shutil
@@ -154,6 +155,23 @@ def use_cooked(pack, cooked: dict):
                 pack.sources[str(Path(path).with_suffix(".cooked") / file.relative_to(folder))] = file
 
 
+def yaml_quote(text) -> str:
+    """A YAML double-quoted scalar (format 3 front matter): backslash and double quote escaped."""
+    return '"' + str(text).replace("\\", "\\\\").replace('"', '\\"') + '"'
+
+
+_PLAIN_OK = re.compile(r"^[A-Za-z0-9][A-Za-z0-9 ._'()/+&-]*$")
+
+
+def yaml_text(text) -> str:
+    """Front-matter text for a format-3 file: plain when that is safe YAML (no comma, colon, ` #`, indicator or
+    yes/no/on/off word), else double-quoted."""
+    s = str(text)
+    plain = (_PLAIN_OK.match(s) and not s.endswith(":") and " #" not in s and s.lower() not in
+             {"yes", "no", "on", "off", "true", "false", "null", "y", "n"} and not s.replace(".", "", 1).isdigit())
+    return s if plain else yaml_quote(s)
+
+
 def piece_contents(pieces):
     return [{"name": p.name, "kind": "creature" if p.file.startswith("creatures/") else "scenery",
              "thumb": f"thumbs/{p.thumb}.jpg", "tags": p.tags} for p in pieces]
@@ -164,13 +182,14 @@ def group_markdown(group) -> str:
     noun = catalogue.KIT_KINDS[kit.name][0].lower()
     names = ", ".join(p.name for p in group.pieces)
     count = len(group.pieces)
+    summary = f"{count} {group.name.lower()} {noun if count != 1 else noun.rstrip('s')} from the {kit.name}."
     return f"""---
-format: 2
-name: {group.title}
+format: 3
+name: {yaml_text(group.title)}
 id: {group.id}
 author: 3DAssets
 cover: cover.jpg
-summary: "{count} {group.name.lower()} {noun if count != 1 else noun.rstrip('s')} from the {kit.name}."
+summary: {yaml_quote(summary)}
 ---
 # {group.title}
 
@@ -220,12 +239,12 @@ def core_pack(kits, generated: Path, cooked: dict):
     n_props = len(chosen) - n_tiles
     (made / "campaign.md").write_text(
         f"""---
-format: 2
-name: {spec['name']}
+format: 3
+name: {yaml_text(spec['name'])}
 id: {pack_id}
-author: {spec.get('author', '3DAssets')}
+author: {yaml_text(spec.get('author', '3DAssets'))}
 cover: cover.jpg
-summary: "{spec.get('summary', '')}"
+summary: {yaml_quote(spec.get('summary', ''))}
 ---
 # {spec['name']}
 

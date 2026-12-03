@@ -1,7 +1,7 @@
 ---
 name: The Gryphon speaks for a sentenced hero
 enter:
-  - { condition: Sentenced, to: party, off: yes }
+  - { condition: Sentenced, to: party, clear: true }
 choices:
   - back: the-court-opens
 ---

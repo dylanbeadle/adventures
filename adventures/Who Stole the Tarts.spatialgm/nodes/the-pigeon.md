@@ -11,14 +11,14 @@ choices:
   - creep up the tree while you’re Small: { if: "party.condition.small", goto: the-pigeon-creep-up-the-tree-while-you-re-small }
   - stretch your long neck up to the nest: { if: "party.condition.tall", goto: the-pigeon-stretch-your-long-neck-up-to-the-nest }
   - Bill climbs up with his ladder: { if: "bill-the-lizard.tracker.ladder >= 1", goto: the-pigeon-bill-climbs-up-with-his-ladder }
-  - climb down again, back into the wood: the-wood
+  - "climb down again, back into the wood": the-wood
 tasks:
   - convince her you’re not a serpent:
         if: "not party.condition.small"
-        once: yes
+        once: true
         test: { attribute: manners, difficulty: 12 }
         pass:
-          text: A likely story! she shrieks. Serpents always say that. I see everything from up here, and I saw the Knave of Hearts creep along that path on a summer day with a covered dish, to the little house in the clearing, and back again an hour later, which is just what a serpent would do! Be off!
+          text: "A likely story! she shrieks. Serpents always say that. I see everything from up here, and I saw the Knave of Hearts creep along that path on a summer day with a covered dish, to the little house in the clearing, and back again an hour later, which is just what a serpent would do! Be off!"
           then:
             - if: "not carried"
               then:
@@ -27,7 +27,7 @@ tasks:
                       list: clues
                       entry: The Pigeon saw the Knave carry a covered dish to the Duchess’s house and back
         fail:
-          text: Serpent, I say again! She beats you about the face with her wings until you climb down, shrieking that the Frog-Footman lets every serpent in.
+          text: "Serpent, I say again! She beats you about the face with her wings until you climb down, shrieking that the Frog-Footman lets every serpent in."
           damage: 1
           to: party
           then:

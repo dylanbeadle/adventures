@@ -12,9 +12,9 @@ tasks:
   - ask Pat what he’s seen:
         test: { attribute: manners, difficulty: 8 }
         pass:
-          text: Sure, yer honour, the Knave come by this way on a summer day wid a dish under a cloth, going toward the Duchess’s, I never saw what come after. Ask the Pigeon; she sees everything, at all, at all.
+          text: "Sure, yer honour, the Knave come by this way on a summer day wid a dish under a cloth, going toward the Duchess’s, I never saw what come after. Ask the Pigeon; she sees everything, at all, at all."
         fail:
-          text: Digging for apples, yer honour! And I don’t like it, yer honour, at all, at all. Pat won’t say more.
+          text: "Digging for apples, yer honour! And I don’t like it, yer honour, at all, at all. Pat won’t say more."
 ---
 A neat little house, with a bright brass plate on the door: W. RABBIT. In the garden, between the
 cucumber-frames, someone is digging. “Digging for apples, yer honour!”

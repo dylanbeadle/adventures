@@ -1,6 +1,6 @@
 ---
 name: running-the-tarts
-description: For the GM — the secret of the tarts, the four facts and where each is found, and the Late and Temper clocks. Use from the first scene until the trial.
+description: "For the GM — the secret of the tarts, the four facts and where each is found, and the Late and Temper clocks. Use from the first scene until the trial."
 license: CC-BY-4.0
 ---
 

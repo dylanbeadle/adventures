@@ -1,7 +1,7 @@
 ---
 name: Offer her a comfit
 enter:
-  - { adjust: comfits, by: -1, on: Alice }
+  - { adjust: comfits, by: -1, target: Alice }
   - if: "not duchess-friend"
     then:
       - { set: duchess-friend, to: 1 }

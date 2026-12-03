@@ -11,35 +11,35 @@ rooms:
   Jury Box: { area: A10-D20, doors: [D15 east], revealed: true }
   Witness Box: { area: AA10-AD16, doors: [AA13 west] }
 cast:
-  - alice at M27, if alice-plays
-  - dodo at N27, if dodo-plays
-  - mouse at P27, if mouse-plays
-  - bill-the-lizard at B12, if bill-plays
+  - "alice at M27, if alice-plays"
+  - "dodo at N27, if dodo-plays"
+  - "mouse at P27, if mouse-plays"
+  - "bill-the-lizard at B12, if bill-plays"
   - king-of-hearts at O5
   - queen-of-hearts at P5
   - white-rabbit at L8
   - executioner at T8
-  - knave-of-hearts at O13, conditions [Sentenced]
-  - card-soldier at N13, gm
-  - card-soldier at P13, gm
+  - "knave-of-hearts at O13, conditions [Sentenced]"
+  - "card-soldier at N13, gm"
+  - "card-soldier at P13, gm"
   - 5 juror in Jury Box
-  - hatter at AB12, hidden
+  - "hatter at AB12, hidden"
   - march-hare at G27
   - dormouse at H27
-  - gardener at S27, as Two, if gardeners
-  - gardener at T27, as Five, if gardeners
-  - gardener at U27, as Seven, if gardeners
-  - duchess at W27, if duchess-friend
-  - cheshire-cat at Y11, if cat-friend
-  - gryphon at K27, if gryphon-ride
-  - mock-turtle at J27, if gryphon-ride
+  - "gardener at S27, as Two, if gardeners"
+  - "gardener at T27, as Five, if gardeners"
+  - "gardener at U27, as Seven, if gardeners"
+  - "duchess at W27, if duchess-friend"
+  - "cheshire-cat at Y11, if cat-friend"
+  - "gryphon at K27, if gryphon-ride"
+  - "mock-turtle at J27, if gryphon-ride"
 scenery:
   - throne at O3
   - throne at P3
   - tarts-table at O17
   - jury-bench at B11
 items:
-  - the-tarts at O17, height 0.75
+  - "the-tarts at O17, height 0.75"
 markers:
   - handout the-accusation at L7
   - handout rule-forty-two at O6

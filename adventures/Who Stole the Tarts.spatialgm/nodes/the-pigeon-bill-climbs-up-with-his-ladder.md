@@ -1,7 +1,7 @@
 ---
 name: Bill climbs up with his ladder
 enter:
-  - { adjust: ladder, by: -1, on: Bill the Lizard }
+  - { adjust: ladder, by: -1, target: Bill the Lizard }
   - if: "not carried"
     then:
       - { set: carried, to: 1 }

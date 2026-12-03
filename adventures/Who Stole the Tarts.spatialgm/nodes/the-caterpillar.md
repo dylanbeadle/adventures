@@ -2,7 +2,7 @@
 name: Advice from a Caterpillar
 room: Mushroom Glade
 choices:
-  - say you can’t explain yourself, because you’re not yourself:
+  - "say you can’t explain yourself, because you’re not yourself":
         goto: the-caterpillar-say-you-can-t-explain-yourself-because-you-re-no
   - take a piece from each side of the mushroom:
         then:
@@ -10,20 +10,20 @@ choices:
   - back into the wood: the-wood
 tasks:
   - answer “Who are YOU?” truly:
-        once: yes
+        once: true
         test: { attribute: manners, difficulty: 12 }
         pass:
-          text: The Caterpillar looks at you for a long time. Keep your temper, it says; and then, crawling away, One side will make you grow taller, and the other side will make you grow shorter.
+          text: "The Caterpillar looks at you for a long time. Keep your temper, it says; and then, crawling away, One side will make you grow taller, and the other side will make you grow shorter."
           give: who-i-am
           to: party
         fail:
           text: Explain yourself! You can’t. You! says the Caterpillar contemptuously. Who are YOU? But it lets you have the mushroom all the same.
           give: mushroom
           to: party
-  - recite “You are old, Father William”:
+  - "recite \"You are old, Father William\"":
         test: { attribute: nonsense, difficulty: 12 }
         pass:
-          text: That is not said right, says the Caterpillar. It is wrong from beginning to end, it says decidedly, and there is silence for some minutes. Then it lets you have the mushroom anyway.
+          text: "That is not said right, says the Caterpillar. It is wrong from beginning to end, it says decidedly, and there is silence for some minutes. Then it lets you have the mushroom anyway."
           give: mushroom
           to: party
         fail: { text: It comes out different. The Caterpillar puffs away without speaking for some minutes. }

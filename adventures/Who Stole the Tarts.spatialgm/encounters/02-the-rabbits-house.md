@@ -11,15 +11,15 @@ rooms:
   Mushroom Glade: { area: J1-U9, doors: [J5 west] }
   The Highest Tree: { area: V1-AD15, doors: [V5 west] }
 cast:
-  - alice at N27, if alice-plays
-  - dodo at O27, if dodo-plays
-  - bill-the-lizard at P27, if bill-plays
-  - mouse at Q27, if mouse-plays
-  - white-rabbit at T26, if not visited the-wood
-  - pat at R20, hidden
-  - puppy at E12, hidden
-  - caterpillar at P5, hidden
-  - pigeon at Z5, hidden
+  - "alice at N27, if alice-plays"
+  - "dodo at O27, if dodo-plays"
+  - "bill-the-lizard at P27, if bill-plays"
+  - "mouse at Q27, if mouse-plays"
+  - "white-rabbit at T26, if not visited the-wood"
+  - "pat at R20, hidden"
+  - "puppy at E12, hidden"
+  - "caterpillar at P5, hidden"
+  - "pigeon at Z5, hidden"
 scenery:
   - cucumber-frame at K18
   - cucumber-frame at L18

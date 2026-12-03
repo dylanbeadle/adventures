@@ -8,7 +8,7 @@ attributes: { curiosity: 1, manners: 1, nonsense: 1, pluck: 1 }
 mind:
   kind: unique
   wants: To be amused; to see how it all comes out.
-  plays: Grins; answers questions sideways ("That depends a good deal on where you want to get to"); vanishes, slowly, beginning with the tail and ending with the grin.
+  plays: "Grins; answers questions sideways (\"That depends a good deal on where you want to get to\"); vanishes, slowly, beginning with the tail and ending with the grin."
 ---
 A large cat grinning from ear to ear. Good-natured, but with very long claws and a great many teeth.
 

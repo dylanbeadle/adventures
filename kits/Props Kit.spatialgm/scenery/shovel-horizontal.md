@@ -1,5 +1,5 @@
 ---
-name: Shovel, Horizontal
+name: "Shovel, Horizontal"
 model: "media/props/Weapons/Shovel, Horizontal.usd"
 footprint: 1x1
 kind: prop

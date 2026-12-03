@@ -7,8 +7,8 @@ tags: [person]
 attributes: { curiosity: 1, manners: 1, nonsense: 1, pluck: 1 }
 mind:
   kind: unique
-  wants: To finish his tea, and to keep his head (the Queen has wanted it since the concert).
-  plays: Rude, quick, nervous; personal remarks ("Your hair wants cutting"); riddles with no answer; talks about Time as "HIM". In court: "I'm a poor man, your Majesty."
+  wants: "To finish his tea, and to keep his head (the Queen has wanted it since the concert)."
+  plays: "Rude, quick, nervous; personal remarks (\"Your hair wants cutting\"); riddles with no answer; talks about Time as \"HIM\". In court: \"I'm a poor man, your Majesty.\""
 ---
 The Hatter, at a long table laid for many, with a hat that isn't his (he keeps them to sell).
 

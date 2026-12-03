@@ -2,12 +2,12 @@
 name: Off with their heads!
 when: global-tracker-full temper
 if: "not visited the-court-opens"
-interrupt: yes
-once: no
+interrupt: true
+once: false
 enter:
   - { condition: Sentenced, to: party }
 choices:
-  - say Nonsense, very loudly and decidedly:
+  - "say Nonsense, very loudly and decidedly":
         goto: off-with-their-heads-say-nonsense-very-loudly-and-decidedly
   - the Dodo moves that the sentence be adjourned: { if: "the-dodo.tracker.long_words >= 1", goto: off-with-their-heads-the-dodo-moves-that-the-sentence-be-adjourn }
   - appeal to the King: { goto: off-with-their-heads-appeal-to-the-king }
