@@ -1,5 +1,5 @@
 ---
-name: Cauldron, Magic
+name: "Cauldron, Magic"
 model: "media/props/Containers/Cauldron, Magic.usd"
 footprint: 1x1
 kind: prop

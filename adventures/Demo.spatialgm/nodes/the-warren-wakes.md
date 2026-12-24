@@ -4,8 +4,8 @@ name: The warren wakes
 tags: [warren, alarm]
 priority: urgent
 when: global-tracker-full alarm   # when the Alarm counter reaches its most
-interrupt: yes             # at once, not "at the next good moment"
-on:
+interrupt: true             # at once, not "at the next good moment"
+on-event:
   node-entered:
     - { place: [2 goblin], near: party }
 choices:

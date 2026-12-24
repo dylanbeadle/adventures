@@ -1,5 +1,5 @@
 ---
-name: lantern, carry on 01
+name: "lantern, carry on 01"
 model: "media/props/Lights/lantern, carry on 01.usd"
 footprint: 1x1
 kind: prop

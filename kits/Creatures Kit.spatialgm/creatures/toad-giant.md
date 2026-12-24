@@ -1,5 +1,5 @@
 ---
-name: Toad, Giant
+name: "Toad, Giant"
 model: "media/creatures/Beast/Toad, Giant.usd"
 size: large
 same-as: talespire:2890b867-71a8-4fe9-9894-4f48fcea3f6b

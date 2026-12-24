@@ -14,21 +14,21 @@ tables:
     name: Answer
     roll: d6
     rows:
-      1-: No, and…
+      1-: "No, and…"
       2: No.
-      3: No, but…
-      4: Yes, but…
+      3: "No, but…"
+      4: "Yes, but…"
       5: Yes.
-      6+: Yes, and…
+      6+: "Yes, and…"
   event-focus:
     name: Event focus
     roll: d10
     rows:
-      1-3: A thread moves → { pick: threads }
-      4-6: Someone acts → { pick: characters }
+      1-3: { text: A thread moves, then: { pick: threads } }
+      4-6: { text: Someone acts, then: { pick: characters } }
       7-8: Something new → @action @subject
-      9: An ending comes closer → { adjust: chaos, by: 1 }
-      10: A thread resolves itself → { pick: threads }
+      9: { text: An ending comes closer, then: { adjust: chaos, by: 1 } }
+      10: { text: A thread resolves itself, then: { pick: threads } }
   action:
     name: Action
     roll: d10
@@ -37,7 +37,7 @@ tables:
     name: Subject
     roll: d10
     rows: { 1: a secret, 2: a stranger, 3: food, 4: the past, 5: a weapon, 6: the law, 7: a home, 8: a debt, 9: a map, 10: the dead }
-on:
+on-event:
   scene-start: Scene start
   scene-end: Scene end
 ---

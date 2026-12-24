@@ -1,5 +1,5 @@
 ---
-name: Alchemy, shelf 01
+name: "Alchemy, shelf 01"
 model: "media/props/Crafting/Alchemy, shelf 01.usd"
 footprint: 1x1
 kind: prop

@@ -1,5 +1,5 @@
 ---
-name: Crab, Giant
+name: "Crab, Giant"
 model: "media/creatures/Beast/Crab, Giant.usd"
 overhang: true
 same-as: talespire:57d85e12-b3f9-4370-8bcf-0a356522ffb7

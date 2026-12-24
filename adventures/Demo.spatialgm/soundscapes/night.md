@@ -1,6 +1,6 @@
 ---
 name: Night forest
 icon: moon.stars
-voice: night
+sound: media/sounds/night.synth
 ---
 Crickets and a soft breeze.

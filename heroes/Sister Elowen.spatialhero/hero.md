@@ -1,4 +1,5 @@
 ---
+format: 3
 name: Sister Elowen
 id: 5a1e7ab1-0000-4000-8000-000000000104
 summary: "Human cleric, level 1: mace and two prayers (Cure Wounds, Bless). Fantasy rule set."

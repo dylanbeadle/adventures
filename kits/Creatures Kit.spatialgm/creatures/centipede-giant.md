@@ -1,5 +1,5 @@
 ---
-name: Centipede, Giant
+name: "Centipede, Giant"
 model: "media/creatures/Beast/Centipede, Giant.usd"
 size: large
 overhang: true

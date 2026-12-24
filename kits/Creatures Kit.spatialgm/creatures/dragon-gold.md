@@ -1,5 +1,5 @@
 ---
-name: Dragon, Gold
+name: "Dragon, Gold"
 model: "media/creatures/Monstrous/Dragon, Gold.usd"
 size: huge
 same-as: talespire:48bd3eaa-dd0c-4a67-bb5e-0c22b32cac5c

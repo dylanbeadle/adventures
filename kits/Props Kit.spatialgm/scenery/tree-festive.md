@@ -1,5 +1,5 @@
 ---
-name: Tree, Festive
+name: "Tree, Festive"
 model: "media/props/Nature/Tree, Festive.usd"
 footprint: 2x2
 kind: prop

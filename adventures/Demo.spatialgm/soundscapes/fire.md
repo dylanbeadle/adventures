@@ -1,6 +1,6 @@
 ---
 name: Campfire
 icon: flame
-voice: fire
+sound: media/sounds/fire.synth
 ---
 A crackling fire.

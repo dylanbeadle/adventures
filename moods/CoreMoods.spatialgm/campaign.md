@@ -1,5 +1,5 @@
 ---
-format: 2
+format: 3
 kind: moods
 name: Core Moods
 id: 6b1f0c2e-0000-4000-8000-00000000a001

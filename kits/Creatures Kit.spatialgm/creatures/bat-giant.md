@@ -1,5 +1,5 @@
 ---
-name: Bat, Giant
+name: "Bat, Giant"
 model: "media/creatures/Beast/Bat, Giant.usd"
 size: large
 same-as: talespire:62fe21da-003b-4e3b-9b29-a690036b4ea2

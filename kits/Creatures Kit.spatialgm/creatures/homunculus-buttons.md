@@ -1,5 +1,5 @@
 ---
-name: Homunculus, Buttons
+name: "Homunculus, Buttons"
 model: "media/creatures/Constructs/Homunculus, Buttons.usd"
 size: small
 same-as: talespire:f47f7e86-bbf2-4995-a452-9a6eb76e9983

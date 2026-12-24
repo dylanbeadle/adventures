@@ -1,6 +1,6 @@
 ---
 name: Wind
 icon: wind
-voice: wind
+sound: media/sounds/wind.synth
 ---
 Gusts over open ground.

@@ -1,4 +1,5 @@
 ---
+format: 3
 name: Wick Underbough
 id: 5a1e7ab1-0000-4000-8000-000000000103
 summary: "Human thief, level 1: daggers to stab or throw, thieves' tools. Fantasy rule set."

@@ -1,5 +1,5 @@
 ---
-name: Canister, Pottery
+name: "Canister, Pottery"
 model: "media/props/Containers/Canister, Pottery.usd"
 footprint: 1x1
 kind: prop

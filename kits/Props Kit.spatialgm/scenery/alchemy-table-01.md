@@ -1,5 +1,5 @@
 ---
-name: Alchemy, table 01
+name: "Alchemy, table 01"
 model: "media/props/Crafting/Alchemy, table 01.usd"
 footprint: 2x1
 kind: prop

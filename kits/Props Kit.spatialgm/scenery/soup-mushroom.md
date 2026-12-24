@@ -1,5 +1,5 @@
 ---
-name: Soup, Mushroom
+name: "Soup, Mushroom"
 model: "media/props/Food & Drink/Soup, Mushroom.usd"
 footprint: 1x1
 kind: prop
