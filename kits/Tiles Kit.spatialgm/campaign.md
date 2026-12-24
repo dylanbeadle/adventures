@@ -1,5 +1,6 @@
 ---
 format: 2
+kind: tiles
 name: Tiles Kit
 id: 2c7517fa-63bd-5480-9302-65f434ef630c
 author: 3DAssets

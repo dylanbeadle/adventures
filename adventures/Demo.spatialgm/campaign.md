@@ -1,6 +1,7 @@
 ---
 # The campaign's settings. Every other file lives in a folder next to this one.
 format: 2
+kind: campaign
 name: Demo Campaign
 id: 5a1e7ab1-0000-4000-8000-000000000001   # written by the app; leave it alone
 uses-rule-set: fantasy            # which file in rule-sets/ the table starts with
