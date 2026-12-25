@@ -1,0 +1,31 @@
+{
+ "id": "5a1e7ab1-0000-4000-8000-000000000101",
+ "folder": "Maren Holt.spatialhero",
+ "files": [
+  {
+   "path": "cover.jpg",
+   "size": 31709,
+   "sha256": "f3397274847127660882f7a74b02688d447afbebfe739dd84bb84cbbfb55fdd0"
+  },
+  {
+   "path": "creatures/maren.md",
+   "size": 342,
+   "sha256": "3c1b45609a973e8961f711c315cac4053fdc8da5049d4f9a380f3281e3738566"
+  },
+  {
+   "path": "hero.md",
+   "size": 466,
+   "sha256": "aa72a568000c00b30566921021b61724572a5d1d543f6fa0bbf14df4b1fb8b80"
+  },
+  {
+   "path": "items/border-shield.md",
+   "size": 122,
+   "sha256": "a859158e6658598a67f52301838b75bc18476e1cd2b822369d83f58004502928"
+  },
+  {
+   "path": "media/maren.usdz",
+   "size": 3277815,
+   "sha256": "9141a9cdb5af39d29072d44d384619605a27812302a2477947832359dca6cb76"
+  }
+ ]
+}

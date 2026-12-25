@@ -1,0 +1,31 @@
+{
+ "id": "5a1e7ab1-0000-4000-8000-000000000103",
+ "folder": "Wick Underbough.spatialhero",
+ "files": [
+  {
+   "path": "cover.jpg",
+   "size": 27177,
+   "sha256": "d569800ff6b5ff2c1fa8909b91daeb187cc854cbb5ff448becc96feb3752109c"
+  },
+  {
+   "path": "creatures/wick.md",
+   "size": 450,
+   "sha256": "306ce69deab9faee96f7787f6681e1ec47d2359f47f6617e5b0848d4163032dc"
+  },
+  {
+   "path": "hero.md",
+   "size": 420,
+   "sha256": "c61cdc9bacaac002c717ee4c4c94163449d1175b2c4c0c1e4c0060d4da8048bd"
+  },
+  {
+   "path": "items/thieves-tools.md",
+   "size": 128,
+   "sha256": "8f88f01dd8fc67d4a4a95825a030c2c2ceaecec315a323f3492b920e1d82f208"
+  },
+  {
+   "path": "media/wick.usdz",
+   "size": 3618042,
+   "sha256": "688bbc61e1bc92c5c9295ab71a6a54b4a1111dfe12df37ed2a0c00cea8af1a03"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "5a1e7ab1-0000-4000-8000-000000000102",
+ "folder": "Ilyra Venn.spatialhero",
+ "files": [
+  {
+   "path": "cover.jpg",
+   "size": 33124,
+   "sha256": "f5b90fcc2323ae8ad0ff01d7ec0ca0fd80741e76a1e472909a14f957f0613c42"
+  },
+  {
+   "path": "creatures/ilyra.md",
+   "size": 421,
+   "sha256": "fb6027257148baac6c7651e93635559a57956b14541bd1073dcb93ee26d020e3"
+  },
+  {
+   "path": "hero.md",
+   "size": 388,
+   "sha256": "18d0d9fa0e50a3601bab42419b3984473ee39111211c1f2a619ec19c3b4c9ade"
+  },
+  {
+   "path": "items/spellbook.md",
+   "size": 151,
+   "sha256": "9870e499431ef55854f929c030a567b82577d88a60251f6faa7552e65df47d80"
+  },
+  {
+   "path": "media/ilyra.usdz",
+   "size": 6690001,
+   "sha256": "3d62077c4750bde5b8b3c2f820a3e326164fa916f34e051b8011a74c6cdb33d3"
+  }
+ ]
+}

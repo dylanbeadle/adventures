@@ -1,0 +1,61 @@
+{
+ "id": "6b1f0c2e-0000-4000-8000-00000000a001",
+ "folder": "CoreMoods.spatialgm",
+ "files": [
+  {
+   "path": "campaign.md",
+   "size": 344,
+   "sha256": "112f29050a4b982a47647cfd3abc1f5ea7a6f72164be9ce1e97ae56083094906"
+  },
+  {
+   "path": "media/moods/candlelight.reality",
+   "size": 4511,
+   "sha256": "a683e7df40926c572d534b1e1ea4291842b639d32e023c9dc5c39f722827723c"
+  },
+  {
+   "path": "media/moods/fog.reality",
+   "size": 152659,
+   "sha256": "e3c8892585ba2006ba6f71c2065bde3988d6387d4a381f84826ea48043301576"
+  },
+  {
+   "path": "media/moods/storm.reality",
+   "size": 4511,
+   "sha256": "abb1fc1f947ae63bad15e80fb578ba32d764316316a7baa9ce99628a1a2c647b"
+  },
+  {
+   "path": "media/moods/thunder.m4a",
+   "size": 38808,
+   "sha256": "17a4ba9c44c7d3d10c06eed0dc43148d41367622e2e36c1f85e6caa0f94a64a4"
+  },
+  {
+   "path": "moods/candlelight.js",
+   "size": 3145,
+   "sha256": "e475fd9c9fc2caeb498c098f1d662a13d2127922f359acc5d4abee9bffdc57f3"
+  },
+  {
+   "path": "moods/candlelight.md",
+   "size": 292,
+   "sha256": "f4a955ab159cec5358e4b565546946d9596f871a0b88df96f308b412134a7dc3"
+  },
+  {
+   "path": "moods/fog.js",
+   "size": 1792,
+   "sha256": "a62d86827770f08fed9bad76fc87fe2c7233c4620987e048e74fcee20c2e31a7"
+  },
+  {
+   "path": "moods/fog.md",
+   "size": 302,
+   "sha256": "183fd26264afc3490b09e006ebc49b8b63608eae539a8bb0ada311b0ba02d64a"
+  },
+  {
+   "path": "moods/storm.js",
+   "size": 2484,
+   "sha256": "fe0fcb00c12bbc1c742695c43a5be01a885db25336116ab4fa59a84d248ff8ba"
+  },
+  {
+   "path": "moods/storm.md",
+   "size": 348,
+   "sha256": "241784ee7e002678794564f5dde0ee4ec973fb4020b8847b52ec479635fde310"
+  }
+ ]
+}

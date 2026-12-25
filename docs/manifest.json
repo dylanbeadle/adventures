@@ -62,9 +62,9 @@
    "collection": "adventures",
    "name": "Demo Campaign",
    "folder": "Demo.spatialgm",
-   "hash": "437b076393b49df16489983e786c8c49a7c81ece9b842c1c05e70d3cadba3cad",
-   "files": "packs/437b076393b49df16489983e786c8c49a7c81ece9b842c1c05e70d3cadba3cad.json",
-   "bytes": 1380516,
+   "hash": "e2dc45b6bb0ea3c0cba8c78bf35247072171cae75a0af649faccdcec88ee4623",
+   "files": "packs/e2dc45b6bb0ea3c0cba8c78bf35247072171cae75a0af649faccdcec88ee4623.json",
+   "bytes": 1381296,
    "fileCount": 69,
    "summary": "A goblin warren ambush and the haunted ruins of Vell's Strongbox.",
    "author": "Spatial GM",
@@ -78,8 +78,8 @@
    "collection": "sounds",
    "name": "Core Sounds",
    "folder": "CoreSounds.spatialgm",
-   "hash": "ae9897a176d7cb04b12a38a979c6b700cc0945d1a73a275949ca85e60b21b38e",
-   "files": "packs/ae9897a176d7cb04b12a38a979c6b700cc0945d1a73a275949ca85e60b21b38e.json",
+   "hash": "2db89a9be568042c9fa56d0fbd0bd22da40b1f715d63c468ff6504d4c5dedecf",
+   "files": "packs/2db89a9be568042c9fa56d0fbd0bd22da40b1f715d63c468ff6504d4c5dedecf.json",
    "bytes": 7943436,
    "fileCount": 31,
    "author": "Spatial GM",
@@ -91,8 +91,8 @@
    "collection": "moods",
    "name": "Core Moods",
    "folder": "CoreMoods.spatialgm",
-   "hash": "936fee9c5795b431b2b98522ff131e176918e558e85b265d933f05510d94bac5",
-   "files": "packs/936fee9c5795b431b2b98522ff131e176918e558e85b265d933f05510d94bac5.json",
+   "hash": "45264b8fccb43169829e9042740cfea8d42e7c5d15e36a66f2eb3db74d681ebc",
+   "files": "packs/45264b8fccb43169829e9042740cfea8d42e7c5d15e36a66f2eb3db74d681ebc.json",
    "bytes": 209196,
    "fileCount": 11,
    "author": "Spatial GM",
@@ -104,9 +104,9 @@
    "collection": "kits",
    "name": "Core Tiles",
    "folder": "CoreTiles.spatialgm",
-   "hash": "5fcb9cc05f66b4723e2baffe2313f8f771cd610d3f867954f2bf93d181e9b160",
-   "files": "packs/5fcb9cc05f66b4723e2baffe2313f8f771cd610d3f867954f2bf93d181e9b160.json",
-   "bytes": 59764784,
+   "hash": "912279feb685c22da03a6214e5fe88c3890418c619f82d45a51f88b5773df7b7",
+   "files": "packs/912279feb685c22da03a6214e5fe88c3890418c619f82d45a51f88b5773df7b7.json",
+   "bytes": 59764834,
    "fileCount": 4261,
    "summary": "579 essential tiles, doors, water and props (197 tiles, 382 props) pruned by corpus usage for a ~10 MB starter kit.",
    "author": "3DAssets",
@@ -124,9 +124,9 @@
    "collection": "kits",
    "name": "Creatures Kit",
    "folder": "Creatures Kit.spatialgm",
-   "hash": "3ec54deed19ea59e979b38332d0779c07714a610b3288aa2d526d7af0f23b02a",
-   "files": "packs/3ec54deed19ea59e979b38332d0779c07714a610b3288aa2d526d7af0f23b02a.json",
-   "bytes": 315527124,
+   "hash": "fe41cfcaa9b5916946ab4ca66e87b22b55377142cddaa0f4877563b2cc8e440d",
+   "files": "packs/fe41cfcaa9b5916946ab4ca66e87b22b55377142cddaa0f4877563b2cc8e440d.json",
+   "bytes": 315527190,
    "fileCount": 6366,
    "summary": "318 miniatures in 22 families: beasts, monsters, undead, people of every folk, and some from the stars.",
    "author": "3DAssets",
@@ -142,9 +142,9 @@
    "collection": "creatures",
    "name": "Aberration Creatures",
    "folder": "Aberration Creatures.spatialgm",
-   "hash": "fbc73480fe1aece43a08aa315b3790f22cf5b031efd0fc6ff501dae5b38f87a9",
-   "files": "packs/fbc73480fe1aece43a08aa315b3790f22cf5b031efd0fc6ff501dae5b38f87a9.json",
-   "bytes": 3635369,
+   "hash": "b29d4ff0163e7aab4f2d3400d2c715acb5916c2a53b2444e9a4694c63f154ce2",
+   "files": "packs/b29d4ff0163e7aab4f2d3400d2c715acb5916c2a53b2444e9a4694c63f154ce2.json",
+   "bytes": 3635381,
    "fileCount": 108,
    "summary": "6 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -162,9 +162,9 @@
    "collection": "creatures",
    "name": "Beast Creatures",
    "folder": "Beast Creatures.spatialgm",
-   "hash": "26f7da486872812c7e2cb7ab0127db2b2718a1d0b0047a12697d468885ce19b2",
-   "files": "packs/26f7da486872812c7e2cb7ab0127db2b2718a1d0b0047a12697d468885ce19b2.json",
-   "bytes": 34530776,
+   "hash": "0c77fdaa86785937e72461eec0b6ec59a5b1c44b6df509a472d6e5b134638ec1",
+   "files": "packs/0c77fdaa86785937e72461eec0b6ec59a5b1c44b6df509a472d6e5b134638ec1.json",
+   "bytes": 34530820,
    "fileCount": 622,
    "summary": "46 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -182,9 +182,9 @@
    "collection": "creatures",
    "name": "Celestial Creatures",
    "folder": "Celestial Creatures.spatialgm",
-   "hash": "1cfeb53e43a683038251f192693e63ae92f58b8845e38d4468ede00f7f181704",
-   "files": "packs/1cfeb53e43a683038251f192693e63ae92f58b8845e38d4468ede00f7f181704.json",
-   "bytes": 5451016,
+   "hash": "a23b5f87f96528182e0224f0b2b8bc48df1729cbb082afb06d171c4f1a64fb7f",
+   "files": "packs/a23b5f87f96528182e0224f0b2b8bc48df1729cbb082afb06d171c4f1a64fb7f.json",
+   "bytes": 5451028,
    "fileCount": 65,
    "summary": "3 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -202,9 +202,9 @@
    "collection": "creatures",
    "name": "Constructs Creatures",
    "folder": "Constructs Creatures.spatialgm",
-   "hash": "6b737195458726c2c6a16ceca65057e93217ebcd6a2cdfef726bb1b9c334ab97",
-   "files": "packs/6b737195458726c2c6a16ceca65057e93217ebcd6a2cdfef726bb1b9c334ab97.json",
-   "bytes": 2792736,
+   "hash": "6f0ca58e099de7d4a47ad8ea64dddb5c7f683072dacbe8a33a82d0cb3dc4648a",
+   "files": "packs/6f0ca58e099de7d4a47ad8ea64dddb5c7f683072dacbe8a33a82d0cb3dc4648a.json",
+   "bytes": 2792752,
    "fileCount": 85,
    "summary": "5 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -222,9 +222,9 @@
    "collection": "creatures",
    "name": "Cyberpunk and Sci-fi Creatures",
    "folder": "Cyberpunk and Sci-fi Creatures.spatialgm",
-   "hash": "e58e299e8b1692baeceefbb46b90325dc66cebeb5485fd544abf819d543e2b00",
-   "files": "packs/e58e299e8b1692baeceefbb46b90325dc66cebeb5485fd544abf819d543e2b00.json",
-   "bytes": 20928651,
+   "hash": "71749cf98f947ef8b3d3e7b9b91917d9c7e347a59e4371d432ca3d43b366d48a",
+   "files": "packs/71749cf98f947ef8b3d3e7b9b91917d9c7e347a59e4371d432ca3d43b366d48a.json",
+   "bytes": 20928663,
    "fileCount": 638,
    "summary": "32 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -242,9 +242,9 @@
    "collection": "creatures",
    "name": "Demonic Creatures",
    "folder": "Demonic Creatures.spatialgm",
-   "hash": "8adc09149eb5609849129855e0abd3830d4a289f9d4eb38f0385eee6a2f94614",
-   "files": "packs/8adc09149eb5609849129855e0abd3830d4a289f9d4eb38f0385eee6a2f94614.json",
-   "bytes": 6331108,
+   "hash": "0fa193a616a438f79084803a93a7bb05b88a9d2af4960b92d6ef94ce81e45091",
+   "files": "packs/0fa193a616a438f79084803a93a7bb05b88a9d2af4960b92d6ef94ce81e45091.json",
+   "bytes": 6331120,
    "fileCount": 137,
    "summary": "9 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -262,9 +262,9 @@
    "collection": "creatures",
    "name": "Dragonfolk Creatures",
    "folder": "Dragonfolk Creatures.spatialgm",
-   "hash": "7faa41d527839325ac68568bdb804a31df171e4bb37004023fb2fa762bb4735c",
-   "files": "packs/7faa41d527839325ac68568bdb804a31df171e4bb37004023fb2fa762bb4735c.json",
-   "bytes": 4624564,
+   "hash": "2051ede96b3efc0e6b88bc797072db3bd3e5d446a6346c576cf780a0e5fc39ef",
+   "files": "packs/2051ede96b3efc0e6b88bc797072db3bd3e5d446a6346c576cf780a0e5fc39ef.json",
+   "bytes": 4624576,
    "fileCount": 92,
    "summary": "4 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -282,9 +282,9 @@
    "collection": "creatures",
    "name": "Dwarf Creatures",
    "folder": "Dwarf Creatures.spatialgm",
-   "hash": "6a40ab2eb5fd217b6da582c2a6f9ce317f1ebc7bf06c44976f3a1d0d910b08e1",
-   "files": "packs/6a40ab2eb5fd217b6da582c2a6f9ce317f1ebc7bf06c44976f3a1d0d910b08e1.json",
-   "bytes": 11545432,
+   "hash": "ad0a338f381e2f465d551231cd017333e163f51535a1897317e667ce5e311ba0",
+   "files": "packs/ad0a338f381e2f465d551231cd017333e163f51535a1897317e667ce5e311ba0.json",
+   "bytes": 11545444,
    "fileCount": 225,
    "summary": "9 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -302,9 +302,9 @@
    "collection": "creatures",
    "name": "Elementals Creatures",
    "folder": "Elementals Creatures.spatialgm",
-   "hash": "110cbab0dd6dc5ff2c602fa7675d5b9a705cd38e2730f893a8be1648753c0ef0",
-   "files": "packs/110cbab0dd6dc5ff2c602fa7675d5b9a705cd38e2730f893a8be1648753c0ef0.json",
-   "bytes": 2777328,
+   "hash": "67d79257dfb474369709aadb500e0f07ecfbac7c3b371a829a6b6f73a6ee08b6",
+   "files": "packs/67d79257dfb474369709aadb500e0f07ecfbac7c3b371a829a6b6f73a6ee08b6.json",
+   "bytes": 2777340,
    "fileCount": 104,
    "summary": "6 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -322,9 +322,9 @@
    "collection": "creatures",
    "name": "Elf Creatures",
    "folder": "Elf Creatures.spatialgm",
-   "hash": "57d35d9a751144119c09d7820e764667d5764393d485981d090d7bb1f8141437",
-   "files": "packs/57d35d9a751144119c09d7820e764667d5764393d485981d090d7bb1f8141437.json",
-   "bytes": 15496356,
+   "hash": "71c82d5084cfaf6cde1f374030de9c4e108c979b2f180eaa7cac3b8d001722e1",
+   "files": "packs/71c82d5084cfaf6cde1f374030de9c4e108c979b2f180eaa7cac3b8d001722e1.json",
+   "bytes": 15496368,
    "fileCount": 335,
    "summary": "13 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -342,9 +342,9 @@
    "collection": "creatures",
    "name": "Fey Creatures",
    "folder": "Fey Creatures.spatialgm",
-   "hash": "e5854b8a80520e6e122a5b0d89e7d222a3a2e6ac89f2d5bb171c37069412841a",
-   "files": "packs/e5854b8a80520e6e122a5b0d89e7d222a3a2e6ac89f2d5bb171c37069412841a.json",
-   "bytes": 7648169,
+   "hash": "83d39ec479aee8f2e04d2b3f60c56511e9166ca30c1335da2f4517840916e261",
+   "files": "packs/83d39ec479aee8f2e04d2b3f60c56511e9166ca30c1335da2f4517840916e261.json",
+   "bytes": 7648181,
    "fileCount": 160,
    "summary": "8 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -362,9 +362,9 @@
    "collection": "creatures",
    "name": "Giants Creatures",
    "folder": "Giants Creatures.spatialgm",
-   "hash": "a62a11985bacc8bd7672ebe5463d49aad60ff6eb579c29a2b58f8ccf65eb7e79",
-   "files": "packs/a62a11985bacc8bd7672ebe5463d49aad60ff6eb579c29a2b58f8ccf65eb7e79.json",
-   "bytes": 7944598,
+   "hash": "4d4736dc167a22548dbf43c870830b5a4b039bee1b206f5d518966372d090304",
+   "files": "packs/4d4736dc167a22548dbf43c870830b5a4b039bee1b206f5d518966372d090304.json",
+   "bytes": 7944612,
    "fileCount": 142,
    "summary": "6 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -382,9 +382,9 @@
    "collection": "creatures",
    "name": "Gnome Creatures",
    "folder": "Gnome Creatures.spatialgm",
-   "hash": "6375d5e73a086a2ff72cfe259cdca5a64d022ac35b698339993e9cd8cf7cd392",
-   "files": "packs/6375d5e73a086a2ff72cfe259cdca5a64d022ac35b698339993e9cd8cf7cd392.json",
-   "bytes": 7605926,
+   "hash": "187c56cd959a0f890a35959f37d72db2a3d77ac90d4c82543b6954215b99e331",
+   "files": "packs/187c56cd959a0f890a35959f37d72db2a3d77ac90d4c82543b6954215b99e331.json",
+   "bytes": 7605938,
    "fileCount": 144,
    "summary": "6 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -402,9 +402,9 @@
    "collection": "creatures",
    "name": "Goblin Creatures",
    "folder": "Goblin Creatures.spatialgm",
-   "hash": "64dde2e1bf8a13396d4324d0265f263e0cd5522605c38d14de7b98e49ed2cc45",
-   "files": "packs/64dde2e1bf8a13396d4324d0265f263e0cd5522605c38d14de7b98e49ed2cc45.json",
-   "bytes": 4625097,
+   "hash": "b2f75a2f45ed35d52b91798ffb47ea173e94a3513a0c703b5c2bad4dff403081",
+   "files": "packs/b2f75a2f45ed35d52b91798ffb47ea173e94a3513a0c703b5c2bad4dff403081.json",
+   "bytes": 4625109,
    "fileCount": 94,
    "summary": "4 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -422,9 +422,9 @@
    "collection": "creatures",
    "name": "Half-Demon Creatures",
    "folder": "Half-Demon Creatures.spatialgm",
-   "hash": "eb982057f30e3e97e0ad39352b6c72702cbb947d9eab14f7915a8acec3ef978f",
-   "files": "packs/eb982057f30e3e97e0ad39352b6c72702cbb947d9eab14f7915a8acec3ef978f.json",
-   "bytes": 10691750,
+   "hash": "54dd9b01a4e1be9181a239865c1cddc179c49fe589d35859a642e606ee50c7b1",
+   "files": "packs/54dd9b01a4e1be9181a239865c1cddc179c49fe589d35859a642e606ee50c7b1.json",
+   "bytes": 10691762,
    "fileCount": 193,
    "summary": "9 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -442,9 +442,9 @@
    "collection": "creatures",
    "name": "Half-Orc Creatures",
    "folder": "Half-Orc Creatures.spatialgm",
-   "hash": "f6fae61a8b236d0572152f8f9644f18dcc1cf5209b2759771831dac1639ce049",
-   "files": "packs/f6fae61a8b236d0572152f8f9644f18dcc1cf5209b2759771831dac1639ce049.json",
-   "bytes": 8649154,
+   "hash": "a049550840676aea7260bc7768e7ed9152c267d360303f0a5ecb4c924b62e7c3",
+   "files": "packs/a049550840676aea7260bc7768e7ed9152c267d360303f0a5ecb4c924b62e7c3.json",
+   "bytes": 8649166,
    "fileCount": 175,
    "summary": "7 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -462,9 +462,9 @@
    "collection": "creatures",
    "name": "Halfling Creatures",
    "folder": "Halfling Creatures.spatialgm",
-   "hash": "94156580af5c25683d15418b88de92c306041024e6aa1290fe35ae922b088860",
-   "files": "packs/94156580af5c25683d15418b88de92c306041024e6aa1290fe35ae922b088860.json",
-   "bytes": 10072915,
+   "hash": "3c5947ed90e2689709da8be58b9bad858a9919614763db880f26172e407c0c83",
+   "files": "packs/3c5947ed90e2689709da8be58b9bad858a9919614763db880f26172e407c0c83.json",
+   "bytes": 10072927,
    "fileCount": 194,
    "summary": "8 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -482,9 +482,9 @@
    "collection": "creatures",
    "name": "Human Creatures",
    "folder": "Human Creatures.spatialgm",
-   "hash": "46ec90b12a5fb919a267f83a32231e17428a31f0e78d9c2d21945f4e39a24db6",
-   "files": "packs/46ec90b12a5fb919a267f83a32231e17428a31f0e78d9c2d21945f4e39a24db6.json",
-   "bytes": 54626867,
+   "hash": "f8bd6113081ca3da02989243970dee8b1d795263fbb234a940f6a3b6acf819fb",
+   "files": "packs/f8bd6113081ca3da02989243970dee8b1d795263fbb234a940f6a3b6acf819fb.json",
+   "bytes": 54626885,
    "fileCount": 1036,
    "summary": "44 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -502,9 +502,9 @@
    "collection": "creatures",
    "name": "Humanoid Creatures",
    "folder": "Humanoid Creatures.spatialgm",
-   "hash": "ff892bdffd320377412571db9e9bc223b0a00ca386c57f78d049e376bd62fed5",
-   "files": "packs/ff892bdffd320377412571db9e9bc223b0a00ca386c57f78d049e376bd62fed5.json",
-   "bytes": 26308711,
+   "hash": "348f444baea6dca678a355705566806daec5d8aeec3034134632d35bbb06d71a",
+   "files": "packs/348f444baea6dca678a355705566806daec5d8aeec3034134632d35bbb06d71a.json",
+   "bytes": 26308723,
    "fileCount": 545,
    "summary": "25 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -522,9 +522,9 @@
    "collection": "creatures",
    "name": "Monstrous Creatures",
    "folder": "Monstrous Creatures.spatialgm",
-   "hash": "70f054ca768f9ecb07229b216a65327cc3a5e3b63b0b55895bbcb1db24c717a8",
-   "files": "packs/70f054ca768f9ecb07229b216a65327cc3a5e3b63b0b55895bbcb1db24c717a8.json",
-   "bytes": 45370799,
+   "hash": "0dea4aa3164226e42619a2478a63c4576baddb1da404a8fc655fb7449540a184",
+   "files": "packs/0dea4aa3164226e42619a2478a63c4576baddb1da404a8fc655fb7449540a184.json",
+   "bytes": 45370817,
    "fileCount": 839,
    "summary": "45 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -542,9 +542,9 @@
    "collection": "creatures",
    "name": "Orc Creatures",
    "folder": "Orc Creatures.spatialgm",
-   "hash": "7321005f100c555f3a527141ab9459fff0e889198614ff332c185af6e000eaa4",
-   "files": "packs/7321005f100c555f3a527141ab9459fff0e889198614ff332c185af6e000eaa4.json",
-   "bytes": 3556337,
+   "hash": "f78812dcd2e39884ae760f3a0841258d7305da18ec1af4bebee4320cd0d31b5f",
+   "files": "packs/f78812dcd2e39884ae760f3a0841258d7305da18ec1af4bebee4320cd0d31b5f.json",
+   "bytes": 3556349,
    "fileCount": 73,
    "summary": "3 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -562,9 +562,9 @@
    "collection": "creatures",
    "name": "Undead Creatures",
    "folder": "Undead Creatures.spatialgm",
-   "hash": "d4ad05407a6f2c72c66cf2663be306069015c4be2319398817a087495ef99d60",
-   "files": "packs/d4ad05407a6f2c72c66cf2663be306069015c4be2319398817a087495ef99d60.json",
-   "bytes": 20798267,
+   "hash": "c30ca1c933965e7655479eddc285f651a1ab105d51813e18f6e02fddb35e19c7",
+   "files": "packs/c30ca1c933965e7655479eddc285f651a1ab105d51813e18f6e02fddb35e19c7.json",
+   "bytes": 20798283,
    "fileCount": 402,
    "summary": "20 pieces from the Creatures Kit.",
    "author": "3DAssets",
@@ -582,9 +582,9 @@
    "collection": "kits",
    "name": "Props Kit",
    "folder": "Props Kit.spatialgm",
-   "hash": "89622632ffc562427dcb176ac4ef867ad4d0c153983c0f5510fa8da09197cfa4",
-   "files": "packs/89622632ffc562427dcb176ac4ef867ad4d0c153983c0f5510fa8da09197cfa4.json",
-   "bytes": 116413452,
+   "hash": "a6fae07b1623b3f55ca9e627acab805821f71d012765f4b981097200ed1e4c25",
+   "files": "packs/a6fae07b1623b3f55ca9e627acab805821f71d012765f4b981097200ed1e4c25.json",
+   "bytes": 116413524,
    "fileCount": 4326,
    "summary": "548 props in 13 kinds: furniture, containers, lights, food, weapons, fences and nature.",
    "author": "3DAssets",
@@ -600,9 +600,9 @@
    "collection": "props",
    "name": "Camping Props",
    "folder": "Camping Props.spatialgm",
-   "hash": "689e6d5148f065982d57d7f046b8aab7b04054d041d6afd74ee211f8b3071f0f",
-   "files": "packs/689e6d5148f065982d57d7f046b8aab7b04054d041d6afd74ee211f8b3071f0f.json",
-   "bytes": 2789472,
+   "hash": "5778bca0ea77493d18108a275de01cc4c1e5e06fb8d1b9233eda30a9acda5e13",
+   "files": "packs/5778bca0ea77493d18108a275de01cc4c1e5e06fb8d1b9233eda30a9acda5e13.json",
+   "bytes": 2789484,
    "fileCount": 178,
    "summary": "18 pieces from the Props Kit.",
    "author": "3DAssets",
@@ -620,9 +620,9 @@
    "collection": "props",
    "name": "Containers Props",
    "folder": "Containers Props.spatialgm",
-   "hash": "c48899ee8ca86e4cf3cad8511be712dd2ae3edb238ca47d67c8010cd72084ecd",
-   "files": "packs/c48899ee8ca86e4cf3cad8511be712dd2ae3edb238ca47d67c8010cd72084ecd.json",
-   "bytes": 7638364,
+   "hash": "6280784bdf524e9f022425bf85b653080c65da80b73d433215d5c7eec6b2dfd4",
+   "files": "packs/6280784bdf524e9f022425bf85b653080c65da80b73d433215d5c7eec6b2dfd4.json",
+   "bytes": 7638380,
    "fileCount": 427,
    "summary": "55 pieces from the Props Kit.",
    "author": "3DAssets",
@@ -640,9 +640,9 @@
    "collection": "props",
    "name": "Crafting Props",
    "folder": "Crafting Props.spatialgm",
-   "hash": "e8f015210d7c28e301aa0dd179728db51318193aca46c13c1d0e9fccb0767f27",
-   "files": "packs/e8f015210d7c28e301aa0dd179728db51318193aca46c13c1d0e9fccb0767f27.json",
-   "bytes": 2186832,
+   "hash": "e7a4464db28fc4c472501ab0dc359bcf381342fcce85d5a848958c58a9346278",
+   "files": "packs/e7a4464db28fc4c472501ab0dc359bcf381342fcce85d5a848958c58a9346278.json",
+   "bytes": 2186858,
    "fileCount": 120,
    "summary": "14 pieces from the Props Kit.",
    "author": "3DAssets",
@@ -660,9 +660,9 @@
    "collection": "props",
    "name": "Fences Props",
    "folder": "Fences Props.spatialgm",
-   "hash": "21a8185d1f73e6897427cfff917af28cb2e02a5d4d5b1378f0948a6d6a0483b1",
-   "files": "packs/21a8185d1f73e6897427cfff917af28cb2e02a5d4d5b1378f0948a6d6a0483b1.json",
-   "bytes": 6257780,
+   "hash": "7896704d966f4d2e91edeb51b4a5ee566bb2445400b968538d4aaffe9221cba2",
+   "files": "packs/7896704d966f4d2e91edeb51b4a5ee566bb2445400b968538d4aaffe9221cba2.json",
+   "bytes": 6257792,
    "fileCount": 185,
    "summary": "33 pieces from the Props Kit.",
    "author": "3DAssets",
@@ -680,9 +680,9 @@
    "collection": "props",
    "name": "Food & Drink Props",
    "folder": "Food & Drink Props.spatialgm",
-   "hash": "b3172063903c377d0bce024f4d1d36ddcd0a1313d99b7fd0dae1432cceb07cac",
-   "files": "packs/b3172063903c377d0bce024f4d1d36ddcd0a1313d99b7fd0dae1432cceb07cac.json",
-   "bytes": 7673179,
+   "hash": "6148d59ffb954f6fc7ba5086b637df8306f8984a6a32793de0db3779ea353477",
+   "files": "packs/6148d59ffb954f6fc7ba5086b637df8306f8984a6a32793de0db3779ea353477.json",
+   "bytes": 7673199,
    "fileCount": 333,
    "summary": "43 pieces from the Props Kit.",
    "author": "3DAssets",
@@ -700,9 +700,9 @@
    "collection": "props",
    "name": "Furniture Props",
    "folder": "Furniture Props.spatialgm",
-   "hash": "900da255983678fff146d5e8fc7f66cf4c489986808e35273a91aaba7d2cc8f4",
-   "files": "packs/900da255983678fff146d5e8fc7f66cf4c489986808e35273a91aaba7d2cc8f4.json",
-   "bytes": 9204991,
+   "hash": "c943469de40492f58f154a6dd00b24f48d2b9cab2f4f8a5a8521f702f7ff74d5",
+   "files": "packs/c943469de40492f58f154a6dd00b24f48d2b9cab2f4f8a5a8521f702f7ff74d5.json",
+   "bytes": 9205017,
    "fileCount": 600,
    "summary": "68 pieces from the Props Kit.",
    "author": "3DAssets",
@@ -720,9 +720,9 @@
    "collection": "props",
    "name": "Ladders Props",
    "folder": "Ladders Props.spatialgm",
-   "hash": "8e08b6a21ca931c1d4d11adb4657c2c58e88810dadea5e2aa6bf1dc6bc772407",
-   "files": "packs/8e08b6a21ca931c1d4d11adb4657c2c58e88810dadea5e2aa6bf1dc6bc772407.json",
-   "bytes": 1193395,
+   "hash": "eab2965aa5ec9e5ccbdcf97f724967c2fd468d2a83353936b548d86bbeafaaa7",
+   "files": "packs/eab2965aa5ec9e5ccbdcf97f724967c2fd468d2a83353936b548d86bbeafaaa7.json",
+   "bytes": 1193407,
    "fileCount": 51,
    "summary": "7 pieces from the Props Kit.",
    "author": "3DAssets",
@@ -740,9 +740,9 @@
    "collection": "props",
    "name": "Lights Props",
    "folder": "Lights Props.spatialgm",
-   "hash": "82f7178b6dc4a8c7be76ee01be05e95de0d90bc21a0f349f0129b8d1e5090cd1",
-   "files": "packs/82f7178b6dc4a8c7be76ee01be05e95de0d90bc21a0f349f0129b8d1e5090cd1.json",
-   "bytes": 3713807,
+   "hash": "790f9a81becd5b1c4350e9dc5917c7d56d9213688a0ae6706b076c9cfa6e7bc7",
+   "files": "packs/790f9a81becd5b1c4350e9dc5917c7d56d9213688a0ae6706b076c9cfa6e7bc7.json",
+   "bytes": 3713821,
    "fileCount": 277,
    "summary": "29 pieces from the Props Kit.",
    "author": "3DAssets",
@@ -760,9 +760,9 @@
    "collection": "props",
    "name": "Misc. Exterior Props",
    "folder": "Misc. Exterior Props.spatialgm",
-   "hash": "2a629b17998e6d8a8514bc04bc55773e3eccccc757826b55e32b8569f5abce98",
-   "files": "packs/2a629b17998e6d8a8514bc04bc55773e3eccccc757826b55e32b8569f5abce98.json",
-   "bytes": 4686657,
+   "hash": "d3a620692c9b9c7ce9a46d29c368e0bbdec97fe30b3b14b96f2a17a9101c5a83",
+   "files": "packs/d3a620692c9b9c7ce9a46d29c368e0bbdec97fe30b3b14b96f2a17a9101c5a83.json",
+   "bytes": 4686669,
    "fileCount": 191,
    "summary": "25 pieces from the Props Kit.",
    "author": "3DAssets",
@@ -780,9 +780,9 @@
    "collection": "props",
    "name": "Nature Props",
    "folder": "Nature Props.spatialgm",
-   "hash": "85d009b5d6afdc7a207d9432139fe886b1d5a9313eb163f307c46cff444f7f38",
-   "files": "packs/85d009b5d6afdc7a207d9432139fe886b1d5a9313eb163f307c46cff444f7f38.json",
-   "bytes": 63349404,
+   "hash": "b58313818942067296fdbbb31ce589cec5f477f96ea6951460011f6563451c04",
+   "files": "packs/b58313818942067296fdbbb31ce589cec5f477f96ea6951460011f6563451c04.json",
+   "bytes": 63349430,
    "fileCount": 1384,
    "summary": "194 pieces from the Props Kit.",
    "author": "3DAssets",
@@ -800,9 +800,9 @@
    "collection": "props",
    "name": "Signs Props",
    "folder": "Signs Props.spatialgm",
-   "hash": "bc40fc950f0d2a8d33588a69fef7f6f285bed6366941c2732027c625a7e0eb76",
-   "files": "packs/bc40fc950f0d2a8d33588a69fef7f6f285bed6366941c2732027c625a7e0eb76.json",
-   "bytes": 393084,
+   "hash": "b652c8b20716df7481c6bc38292af9fd2e567dfeb033f7c5aabe3e3b9ec8c631",
+   "files": "packs/b652c8b20716df7481c6bc38292af9fd2e567dfeb033f7c5aabe3e3b9ec8c631.json",
+   "bytes": 393096,
    "fileCount": 59,
    "summary": "7 pieces from the Props Kit.",
    "author": "3DAssets",
@@ -820,9 +820,9 @@
    "collection": "props",
    "name": "Traps & Treasure Props",
    "folder": "Traps & Treasure Props.spatialgm",
-   "hash": "91ecb576fcf557ab26aca7f06a70a175e89f34dcab12d02c8fc5e916aba83cf9",
-   "files": "packs/91ecb576fcf557ab26aca7f06a70a175e89f34dcab12d02c8fc5e916aba83cf9.json",
-   "bytes": 2236744,
+   "hash": "8df000a314f4a7f536335a8bbdfbd97dfb16cb0950f3eae69b7f48527e4451fc",
+   "files": "packs/8df000a314f4a7f536335a8bbdfbd97dfb16cb0950f3eae69b7f48527e4451fc.json",
+   "bytes": 2236756,
    "fileCount": 151,
    "summary": "19 pieces from the Props Kit.",
    "author": "3DAssets",
@@ -840,9 +840,9 @@
    "collection": "props",
    "name": "Weapons Props",
    "folder": "Weapons Props.spatialgm",
-   "hash": "f75189780683d4ddf7b95c35613cac938b2a9010109c73292a0cd34348d2c71f",
-   "files": "packs/f75189780683d4ddf7b95c35613cac938b2a9010109c73292a0cd34348d2c71f.json",
-   "bytes": 5414090,
+   "hash": "93c75ed70a409d450c7c631875bde316d3f136daebcba17b3d1d3b807b63f030",
+   "files": "packs/93c75ed70a409d450c7c631875bde316d3f136daebcba17b3d1d3b807b63f030.json",
+   "bytes": 5414106,
    "fileCount": 394,
    "summary": "36 pieces from the Props Kit.",
    "author": "3DAssets",
@@ -860,9 +860,9 @@
    "collection": "kits",
    "name": "Tiles Kit",
    "folder": "Tiles Kit.spatialgm",
-   "hash": "f0226a502278dd608b2ad3f9fdcc2dd0441390d0ecbbbb3d82170d455ca21799",
-   "files": "packs/f0226a502278dd608b2ad3f9fdcc2dd0441390d0ecbbbb3d82170d455ca21799.json",
-   "bytes": 45635091,
+   "hash": "825b53be9ee29555e7bc1d9b931ccb7434f08e1e48fb65a6ba8848b3ea116070",
+   "files": "packs/825b53be9ee29555e7bc1d9b931ccb7434f08e1e48fb65a6ba8848b3ea116070.json",
+   "bytes": 45635103,
    "fileCount": 2770,
    "summary": "331 floors, walls, doors, water, stairs and arches in 18 sets, from dungeon cellars to marble palaces, for building boards.",
    "author": "3DAssets",
@@ -878,9 +878,9 @@
    "collection": "tiles",
    "name": "Castle Tiles",
    "folder": "Castle Tiles.spatialgm",
-   "hash": "bd6fa27296c0ab5bf82992e3901eda00981bc9ffa420e2b57000392d02fbf4bd",
-   "files": "packs/bd6fa27296c0ab5bf82992e3901eda00981bc9ffa420e2b57000392d02fbf4bd.json",
-   "bytes": 4846826,
+   "hash": "345553d0b801697cbedde1550a7dad22380ff977c3f600f95e0bc616d71890cc",
+   "files": "packs/345553d0b801697cbedde1550a7dad22380ff977c3f600f95e0bc616d71890cc.json",
+   "bytes": 4846838,
    "fileCount": 263,
    "summary": "21 pieces from the Tiles Kit.",
    "author": "3DAssets",
@@ -898,9 +898,9 @@
    "collection": "tiles",
    "name": "CastleRuins Tiles",
    "folder": "CastleRuins Tiles.spatialgm",
-   "hash": "82cac61c8ea826f6a8d063137dc30a7bad56fa94aedee469c73807702ffd64b3",
-   "files": "packs/82cac61c8ea826f6a8d063137dc30a7bad56fa94aedee469c73807702ffd64b3.json",
-   "bytes": 1189599,
+   "hash": "9a48ae9491c3a3cf0fe13b76a6bd5d1c9e6280ff4dfa95638b62d2a2e32ca888",
+   "files": "packs/9a48ae9491c3a3cf0fe13b76a6bd5d1c9e6280ff4dfa95638b62d2a2e32ca888.json",
+   "bytes": 1189611,
    "fileCount": 114,
    "summary": "20 pieces from the Tiles Kit.",
    "author": "3DAssets",
@@ -918,9 +918,9 @@
    "collection": "tiles",
    "name": "Cavern Tiles",
    "folder": "Cavern Tiles.spatialgm",
-   "hash": "3eb6ab7f5ac377ba2de7a542c3349710b78ebafab0393f230c7eec7506f6c09f",
-   "files": "packs/3eb6ab7f5ac377ba2de7a542c3349710b78ebafab0393f230c7eec7506f6c09f.json",
-   "bytes": 1165145,
+   "hash": "942cbf48d0932fbed4bec5d932f4d5d115cf7ca12bbebc6dfdfa4517042d9c09",
+   "files": "packs/942cbf48d0932fbed4bec5d932f4d5d115cf7ca12bbebc6dfdfa4517042d9c09.json",
+   "bytes": 1165157,
    "fileCount": 81,
    "summary": "13 pieces from the Tiles Kit.",
    "author": "3DAssets",
@@ -938,9 +938,9 @@
    "collection": "tiles",
    "name": "Cavern Lava Tiles",
    "folder": "Cavern Lava Tiles.spatialgm",
-   "hash": "6ebb74173d4c73f7d6cfd1d16646fcd70eb6cce8af56f8b8d499b8ac8b84a6c8",
-   "files": "packs/6ebb74173d4c73f7d6cfd1d16646fcd70eb6cce8af56f8b8d499b8ac8b84a6c8.json",
-   "bytes": 1638045,
+   "hash": "a082c2d3dc00386dd27ecd8fc5526a07019e02f264be53329bfe2399d1dc91a2",
+   "files": "packs/a082c2d3dc00386dd27ecd8fc5526a07019e02f264be53329bfe2399d1dc91a2.json",
+   "bytes": 1638057,
    "fileCount": 123,
    "summary": "21 pieces from the Tiles Kit.",
    "author": "3DAssets",
@@ -958,9 +958,9 @@
    "collection": "tiles",
    "name": "CobbleStones Tiles",
    "folder": "CobbleStones Tiles.spatialgm",
-   "hash": "bbfda447118bfccd83f1e14ff6cb8a230ad78b6cb2f8948fd60e6507f07a9c1a",
-   "files": "packs/bbfda447118bfccd83f1e14ff6cb8a230ad78b6cb2f8948fd60e6507f07a9c1a.json",
-   "bytes": 524356,
+   "hash": "89dcbfcd34b582a191cbe9b68b8e5f21348b3edc402df330bccab4e6c54eb23c",
+   "files": "packs/89dcbfcd34b582a191cbe9b68b8e5f21348b3edc402df330bccab4e6c54eb23c.json",
+   "bytes": 524368,
    "fileCount": 52,
    "summary": "6 pieces from the Tiles Kit.",
    "author": "3DAssets",
@@ -978,9 +978,9 @@
    "collection": "tiles",
    "name": "Desert Village Tiles",
    "folder": "Desert Village Tiles.spatialgm",
-   "hash": "cd306ae3f2b25c2daed20ed88ff9c325af2ffec7f331baa9f0ced3cb248ef345",
-   "files": "packs/cd306ae3f2b25c2daed20ed88ff9c325af2ffec7f331baa9f0ced3cb248ef345.json",
-   "bytes": 3937247,
+   "hash": "7fdc78cb7754940d58575215718b58805f6db6d5bc07a0a446d79956aadd8260",
+   "files": "packs/7fdc78cb7754940d58575215718b58805f6db6d5bc07a0a446d79956aadd8260.json",
+   "bytes": 3937259,
    "fileCount": 287,
    "summary": "35 pieces from the Tiles Kit.",
    "author": "3DAssets",
@@ -998,9 +998,9 @@
    "collection": "tiles",
    "name": "Doors Tiles",
    "folder": "Doors Tiles.spatialgm",
-   "hash": "cedb3fbd71bccdd1e9c69b875b1ed65fd99bb933544af29da3096416a45e4f74",
-   "files": "packs/cedb3fbd71bccdd1e9c69b875b1ed65fd99bb933544af29da3096416a45e4f74.json",
-   "bytes": 365756,
+   "hash": "71562a9fe465a9306af8a79f375e961fbba4a5146e560c15e16e3dfab1856798",
+   "files": "packs/71562a9fe465a9306af8a79f375e961fbba4a5146e560c15e16e3dfab1856798.json",
+   "bytes": 365768,
    "fileCount": 62,
    "summary": "6 pieces from the Tiles Kit.",
    "author": "3DAssets",
@@ -1018,9 +1018,9 @@
    "collection": "tiles",
    "name": "Dungeon Cellar Tiles",
    "folder": "Dungeon Cellar Tiles.spatialgm",
-   "hash": "c066d2fbc4c87efd3043d88f3e712b9635d70362c0f96ffb3c679ea8552d5cbc",
-   "files": "packs/c066d2fbc4c87efd3043d88f3e712b9635d70362c0f96ffb3c679ea8552d5cbc.json",
-   "bytes": 6594055,
+   "hash": "ba5f353d687ab43a83c4dd0b095e40bb20fadebb74cd4a51e457b3752a5ea8f1",
+   "files": "packs/ba5f353d687ab43a83c4dd0b095e40bb20fadebb74cd4a51e457b3752a5ea8f1.json",
+   "bytes": 6594067,
    "fileCount": 281,
    "summary": "39 pieces from the Tiles Kit.",
    "author": "3DAssets",
@@ -1038,9 +1038,9 @@
    "collection": "tiles",
    "name": "Harbor Tiles",
    "folder": "Harbor Tiles.spatialgm",
-   "hash": "576e18648ac834bf3f89a7734cfb27d25d445af832310dcc4c246adf6c02dde8",
-   "files": "packs/576e18648ac834bf3f89a7734cfb27d25d445af832310dcc4c246adf6c02dde8.json",
-   "bytes": 4431618,
+   "hash": "a30e3536fa338ad2ef274a82ce7d1e0976c861d979ae71483001ee970439fe5b",
+   "files": "packs/a30e3536fa338ad2ef274a82ce7d1e0976c861d979ae71483001ee970439fe5b.json",
+   "bytes": 4431630,
    "fileCount": 253,
    "summary": "27 pieces from the Tiles Kit.",
    "author": "3DAssets",
@@ -1058,9 +1058,9 @@
    "collection": "tiles",
    "name": "Library Set Tiles",
    "folder": "Library Set Tiles.spatialgm",
-   "hash": "207aec455ccf335d4dce355f15a1a4d134db844802aedb0b6bb2be5ca91bac22",
-   "files": "packs/207aec455ccf335d4dce355f15a1a4d134db844802aedb0b6bb2be5ca91bac22.json",
-   "bytes": 4245743,
+   "hash": "b09defcab582d258cd6c11a38c82d80dd251a38c21fcf05e2f4e233da468a652",
+   "files": "packs/b09defcab582d258cd6c11a38c82d80dd251a38c21fcf05e2f4e233da468a652.json",
+   "bytes": 4245755,
    "fileCount": 104,
    "summary": "8 pieces from the Tiles Kit.",
    "author": "3DAssets",
@@ -1078,9 +1078,9 @@
    "collection": "tiles",
    "name": "Marble Palace Tiles",
    "folder": "Marble Palace Tiles.spatialgm",
-   "hash": "dc140cc694cba4c00cdb2c1ef5bca08b9889480353ab2ea4e1dcd71aa4791f35",
-   "files": "packs/dc140cc694cba4c00cdb2c1ef5bca08b9889480353ab2ea4e1dcd71aa4791f35.json",
-   "bytes": 1187091,
+   "hash": "28dcaf5b4fabc941a8cbf37ffcd99be63c8313821ab41df84e9ff25e0fdf77d1",
+   "files": "packs/28dcaf5b4fabc941a8cbf37ffcd99be63c8313821ab41df84e9ff25e0fdf77d1.json",
+   "bytes": 1187103,
    "fileCount": 132,
    "summary": "14 pieces from the Tiles Kit.",
    "author": "3DAssets",
@@ -1098,9 +1098,9 @@
    "collection": "tiles",
    "name": "Nature Tiles",
    "folder": "Nature Tiles.spatialgm",
-   "hash": "44ec9e9feff40476bb0508d8b5753f233413e18f2e018f7948842e54a7d59e89",
-   "files": "packs/44ec9e9feff40476bb0508d8b5753f233413e18f2e018f7948842e54a7d59e89.json",
-   "bytes": 3346066,
+   "hash": "a38a1368ed465ff48e1dd47dcd4ab7039bebf079e740b13c95108195539cb40b",
+   "files": "packs/a38a1368ed465ff48e1dd47dcd4ab7039bebf079e740b13c95108195539cb40b.json",
+   "bytes": 3346078,
    "fileCount": 176,
    "summary": "30 pieces from the Tiles Kit.",
    "author": "3DAssets",
@@ -1118,9 +1118,9 @@
    "collection": "tiles",
    "name": "Palisade Tiles",
    "folder": "Palisade Tiles.spatialgm",
-   "hash": "f6f24878220729bb7c3949857df925b41ee9ee3e567a806154f18e0ce56f4d7e",
-   "files": "packs/f6f24878220729bb7c3949857df925b41ee9ee3e567a806154f18e0ce56f4d7e.json",
-   "bytes": 2817261,
+   "hash": "d7730657bb2a9440c8f0101cb8524ae543469a80f41f8adf9198bb0d18ce7842",
+   "files": "packs/d7730657bb2a9440c8f0101cb8524ae543469a80f41f8adf9198bb0d18ce7842.json",
+   "bytes": 2817273,
    "fileCount": 83,
    "summary": "9 pieces from the Tiles Kit.",
    "author": "3DAssets",
@@ -1138,9 +1138,9 @@
    "collection": "tiles",
    "name": "Roof and Door Tiles",
    "folder": "Roof and Door Tiles.spatialgm",
-   "hash": "2bb3ba95df62c88f34ad639d77a80ddc7792845c8fdd1b26a060aa191d7fcbdf",
-   "files": "packs/2bb3ba95df62c88f34ad639d77a80ddc7792845c8fdd1b26a060aa191d7fcbdf.json",
-   "bytes": 60287,
+   "hash": "9dc6eed6eca65f7753104d7e086c7f3aee5dbb96e4eb4cac82a6d3ded6b17a52",
+   "files": "packs/9dc6eed6eca65f7753104d7e086c7f3aee5dbb96e4eb4cac82a6d3ded6b17a52.json",
+   "bytes": 60299,
    "fileCount": 17,
    "summary": "5 pieces from the Tiles Kit.",
    "author": "3DAssets",
@@ -1158,9 +1158,9 @@
    "collection": "tiles",
    "name": "Ruined Temple Tiles",
    "folder": "Ruined Temple Tiles.spatialgm",
-   "hash": "2d2e3a1b62ddc26a7acaeb4af520667fd86e80ed72de5336278ef4cfe75de62b",
-   "files": "packs/2d2e3a1b62ddc26a7acaeb4af520667fd86e80ed72de5336278ef4cfe75de62b.json",
-   "bytes": 1284497,
+   "hash": "d0418b32492be0aa7bd00e4cbba9d9b05631330a05f09f3937690f57f961b396",
+   "files": "packs/d0418b32492be0aa7bd00e4cbba9d9b05631330a05f09f3937690f57f961b396.json",
+   "bytes": 1284509,
    "fileCount": 120,
    "summary": "12 pieces from the Tiles Kit.",
    "author": "3DAssets",
@@ -1178,9 +1178,9 @@
    "collection": "tiles",
    "name": "Rural Tiles",
    "folder": "Rural Tiles.spatialgm",
-   "hash": "9e93b25781f09e1aca293c2d0e4b41b90c92a0d363c65d0d9cecd407cadd7af6",
-   "files": "packs/9e93b25781f09e1aca293c2d0e4b41b90c92a0d363c65d0d9cecd407cadd7af6.json",
-   "bytes": 2494009,
+   "hash": "4bf18832057500433f1cf832f5eeb96daf63ec29affa437335a2165ec953372c",
+   "files": "packs/4bf18832057500433f1cf832f5eeb96daf63ec29affa437335a2165ec953372c.json",
+   "bytes": 2494021,
    "fileCount": 235,
    "summary": "23 pieces from the Tiles Kit.",
    "author": "3DAssets",
@@ -1198,9 +1198,9 @@
    "collection": "tiles",
    "name": "Sewers Tiles",
    "folder": "Sewers Tiles.spatialgm",
-   "hash": "00382c2a4a6284a60a336842029219dc7ca2729af6dfd0469b32e22b138033b8",
-   "files": "packs/00382c2a4a6284a60a336842029219dc7ca2729af6dfd0469b32e22b138033b8.json",
-   "bytes": 3522567,
+   "hash": "f6fad826916b7330822ea361c963f0127f839409be4dd611b0efe729c3410530",
+   "files": "packs/f6fad826916b7330822ea361c963f0127f839409be4dd611b0efe729c3410530.json",
+   "bytes": 3522579,
    "fileCount": 174,
    "summary": "24 pieces from the Tiles Kit.",
    "author": "3DAssets",
@@ -1218,9 +1218,9 @@
    "collection": "tiles",
    "name": "Tavern Tiles",
    "folder": "Tavern Tiles.spatialgm",
-   "hash": "9ab9584e6527a7bfaef5f365b147ba61781eec4f9b55c88f716ddb6de0a86d5a",
-   "files": "packs/9ab9584e6527a7bfaef5f365b147ba61781eec4f9b55c88f716ddb6de0a86d5a.json",
-   "bytes": 2563006,
+   "hash": "67c13d1d4b77525e399753ee29a90e94bd04445e8685659f031c42cb300bdb7f",
+   "files": "packs/67c13d1d4b77525e399753ee29a90e94bd04445e8685659f031c42cb300bdb7f.json",
+   "bytes": 2563018,
    "fileCount": 247,
    "summary": "23 pieces from the Tiles Kit.",
    "author": "3DAssets",
@@ -1238,9 +1238,9 @@
    "collection": "heroes",
    "name": "Ilyra Venn",
    "folder": "Ilyra Venn.spatialhero",
-   "hash": "d0cc9b6f9f97899a4493ba69b5935a433fae01714aa5dc4370bb6aa7eddcc530",
-   "files": "packs/d0cc9b6f9f97899a4493ba69b5935a433fae01714aa5dc4370bb6aa7eddcc530.json",
-   "bytes": 6724039,
+   "hash": "c7ddbbbde23effdaed54456169f52bee8bc0c53fd69440f8505f0f307ca2e006",
+   "files": "packs/c7ddbbbde23effdaed54456169f52bee8bc0c53fd69440f8505f0f307ca2e006.json",
+   "bytes": 6724085,
    "fileCount": 5,
    "summary": "Human mage, level 1: staff, Fire Bolt and three spell slots. Fantasy rule set.",
    "tags": [
@@ -1254,9 +1254,9 @@
    "collection": "heroes",
    "name": "Maren Holt",
    "folder": "Maren Holt.spatialhero",
-   "hash": "af00383c7369f0a1b0edbb03ab13865ef9b010e30de562d5952602643b74385c",
-   "files": "packs/af00383c7369f0a1b0edbb03ab13865ef9b010e30de562d5952602643b74385c.json",
-   "bytes": 3310427,
+   "hash": "dbd8d39d1c67ef987a3dd3c0c512570d44761aa58ca1b0535f651cc59d736666",
+   "files": "packs/dbd8d39d1c67ef987a3dd3c0c512570d44761aa58ca1b0535f651cc59d736666.json",
+   "bytes": 3310454,
    "fileCount": 5,
    "summary": "Human fighter, level 1: sword and shield, Second Wind. Fantasy rule set.",
    "tags": [
@@ -1270,9 +1270,9 @@
    "collection": "heroes",
    "name": "Sister Elowen",
    "folder": "Sister Elowen.spatialhero",
-   "hash": "d94618525f35d192628dc9c84626430a71058b5da39e130adc8fdf9b1440fb17",
-   "files": "packs/d94618525f35d192628dc9c84626430a71058b5da39e130adc8fdf9b1440fb17.json",
-   "bytes": 5597540,
+   "hash": "0793a4d86c542083a392c6b979a2b56d95ac7c2f6e140eb2ac0c8a3bd43bb0e6",
+   "files": "packs/0793a4d86c542083a392c6b979a2b56d95ac7c2f6e140eb2ac0c8a3bd43bb0e6.json",
+   "bytes": 5597567,
    "fileCount": 5,
    "summary": "Human cleric, level 1: mace and two prayers (Cure Wounds, Bless). Fantasy rule set.",
    "tags": [
@@ -1286,9 +1286,9 @@
    "collection": "heroes",
    "name": "Wick Underbough",
    "folder": "Wick Underbough.spatialhero",
-   "hash": "cc6f24dfe2205a6c5553f2f5bb0e9590c983ddb637c3ff6ca256a72a7b0788d7",
-   "files": "packs/cc6f24dfe2205a6c5553f2f5bb0e9590c983ddb637c3ff6ca256a72a7b0788d7.json",
-   "bytes": 3646171,
+   "hash": "56c80006bc8c8ad8ccd63e3ade76e84ade12d0d83ee3d68957e87744484c2955",
+   "files": "packs/56c80006bc8c8ad8ccd63e3ade76e84ade12d0d83ee3d68957e87744484c2955.json",
+   "bytes": 3646217,
    "fileCount": 5,
    "summary": "Human thief, level 1: daggers to stab or throw, thieves' tools. Fantasy rule set.",
    "tags": [
@@ -1438,10 +1438,10 @@
    ]
   },
   {
-   "id": "614beca7eb81860cb290eea85f9c966686d8f1655a8df31425fc494b6fbd1647",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.26/614beca7eb81860cb290eea85f9c966686d8f1655a8df31425fc494b6fbd1647.aar",
-   "bytes": 299804,
-   "sha256": "57a18ae7e4f93cd808bab69e92275c27824e160c6ea7351d76a375a1117f3f31",
+   "id": "ec92824e7070a10e1032e00126a6384b163a34896786156f6f2a5c88855ad5d7",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/ec92824e7070a10e1032e00126a6384b163a34896786156f6f2a5c88855ad5d7.aar",
+   "bytes": 299705,
+   "sha256": "934690bc82780cde0b3d0d76a3b29039fe899e5f3db8becb80424426f8f745dc",
    "contains": [
     "00149191eb640db4e4e2ac3a39d8eee0b12050d25ad665963f8f6fe7db4b1a50",
     "08f649ce8827ef37398cdb58df2020273709e7a4ff62170a1aec433b49731042",
@@ -1455,6 +1455,7 @@
     "37920036978786f61df4aa74d0119e5e559c66971f89abbc628cdabc20a9960a",
     "4108221d951f4c69de5de8077d17c394bc0f407b137567e5c7b6d19691e2a5ad",
     "529b62012071dfa5f9982f3e62d4812f6aea621f044304b5025d3f6c5a48c7ca",
+    "5a0d9c8288728cfb6932776ad8b864e038f9e2779788073901d5ae31a4ee0711",
     "606d64856d93c13036fa15023f352831e2cf657f0ea66284ef3e8017f2082099",
     "629b856cc5198792fba478a59f4f1bf474dea3def2990291c894cd40ba390895",
     "6afb31f8b327e1dccb903ca8494a7933df73236f57b44d4652ec7c5312e7bf01",
@@ -1475,7 +1476,6 @@
     "b16c6009e2cf0ed01a6cfb86b7800c3f5a238517ec665e414fa00906958afec7",
     "b1fff0bbc1e27a8fa52ba402995024498335bd1e87ea397a79203e4ad3af83f1",
     "b47a5f4ac03dfc635861bef7d43d363752ac9a62fb4551dcca08056f00a0b9ce",
-    "b536c32390cf8cdd756eed4d1cf34d7bd8743e98b8eeb3a8e5712eed4d6a8bb1",
     "b9d773f01ba2bbff34fa7b970356f7d39358d9037d7545387171b2082180bdaf",
     "bab8e0b2fc72062b77b254544204dc87dc0ffafaf1ed0274cbcfb81eb8189104",
     "c5417367fd452d88e3f2a4d6bbb995491878137e23ae73fe1a2a361df6f30032",
@@ -1540,10 +1540,10 @@
    ]
   },
   {
-   "id": "670b5d7e76deee1a235886d51bf697c130d27aa1e569e83800f923f867363c55",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.26/670b5d7e76deee1a235886d51bf697c130d27aa1e569e83800f923f867363c55.aar",
-   "bytes": 3610981,
-   "sha256": "bc6d7af80c72487e2079c70206532a0b4dfb24078a8960a684b2a8fd19fc3483",
+   "id": "99d672368d0caf27ad19a5af40c9f3a47da3df1e22659a2f8f449f0d3a55628e",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/99d672368d0caf27ad19a5af40c9f3a47da3df1e22659a2f8f449f0d3a55628e.aar",
+   "bytes": 3611106,
+   "sha256": "6b3880dfac1bfeddb807cc4043084054b33aeebd9433be636ed5ad05b6ff7c3d",
    "contains": [
     "003864e29d922b3ab6828c01d735a9ba3370281c6e97df873e0d70135df51111",
     "02e4af29784293cc09ab898166471f669299d631a7a28df7c5602d7376124702",
@@ -1573,6 +1573,7 @@
     "1941b7647cb79c28946601aebd5fca2b5535a75a264bef296b7048633a0ec6aa",
     "1ae4b19eb98bb4cfd36b6c815452e9ba04636dbd467f6e0cc1982c4f967c4d58",
     "1b16207c9503130936077a59346e4861ea009dc9c884fc3b62c03451ed0fb1d1",
+    "1b8ab84d91e248f70d6a48cdedf148979738c66d80c87d86b9ba10d6f33cb574",
     "1beaae2712b0b4e2ec61b91f9df34e62566f0df698603cfb14e5bcddb3689582",
     "1bec57c3f2f70621d16af5a0ebf6005c6e3140090dd6574130f70f7c4f87f4c1",
     "1cc07d1e8b6d7e25072d0b725ba718f15916860b0b9f1ee88ecfda710f1e2f76",
@@ -1587,6 +1588,7 @@
     "24bd3091f90038d38a4d4a8f082ef280610a82bec67df431ed185a20e67e1fb1",
     "252a8fe744cac7ff3c76a81f4523796cc5093a9c01e155305847e356f5c738b3",
     "25337efd3e42ded00baf477fd7f790f4125a4cbf0c9ccc319d8f32df5205ca13",
+    "25fa39cd3b420bb8f58f73f8b51c74bd17e8dfb9520e82af0872bdb20b16480a",
     "26c527807404d09dd4d5ac887f9851babbddbbf21eb2d77c467fecddeda9ec6b",
     "29e9f54d67d4ce3bff213b1bc55ba5c8d920ee5fc42c131c4506a1d069afe5f9",
     "2b5309e9b7cfe7d4b8537c6792c08c75a4799c6c729323a1a476203e0dc5ba4d",
@@ -1610,7 +1612,6 @@
     "36642b0e8d894a980db38389485c9c3c887f6e7956226e23de6994893eb53167",
     "372cace4f4ad0db6b725477bcf050f78b91bafdd7e4a427c66e0e5e3b0130bfe",
     "378eff9def418207fabaaf66c2cc1387767c2c60d4d75ba702cbde2f3e4185a9",
-    "37d46af9d175e82d6e382d25ba5f639b4cbe6bf3ccb4403ae2becbbf5e80fcd3",
     "37da42b0a3deac1fe232409270e49b06a6a410bfe09aa4a2d5d4fa111599f374",
     "3a15b1397a65746cee6a7c4bf9cebf982831fe3b4d649b8d8c7597327d02032d",
     "3bf1f7b2618e6d337cdcbc325cc58955de6d50edfc2bbeb6135730344c1e3e91",
@@ -1634,7 +1635,6 @@
     "4f12efa34e4c0e4e7085a11fc71431c3e0aa251912cdb7393e1ee92da757ea27",
     "4fd5a48e34a7a64c68703b7022e7bce0184ab2377b7b4b8f8ae02fba5ca3c87c",
     "4ffe6fd20911c93a4a99ec372505a5d5a81125dd32e352bc0bcec505059a182d",
-    "500b09b1e6c49426e39191f81e5e1a2ac071f8f9d8bea0e678c2cd969ced34db",
     "51ee49cc163356757bdc4c4368a2b9879c1057c75bf85e89a4c0e19b8d23377f",
     "52b53cb91001639954a2c91a1c8d74487b9a53707d66eb028b350dbdb1c6b287",
     "531319603817c1d99a1638544dc8e8a1f3db5f5791b98ad4ee6464e90cabe0b6",
@@ -1650,9 +1650,9 @@
     "5b9f290931dec78746ee9ef596a2be05d38b1f55a5b18d679ed93a0b8b394473",
     "5c3889523c58427e044608cd64f7563bfd5b871d6c915ecde7374753974deb81",
     "5c40f01a471da99d1e75ebaad3e41d3e196b31dbab7b1cfbf14a1eac3ece25ee",
-    "5ce7ec225fdd917fab6cf65d19d2536e701e9234769275626416904256ce5ec0",
     "601c66b1601a30d1aa15596632ad7d4aeaf46e6eff9192162be30b91070c8f7d",
     "606d2db90659ce56242c921c4ca7f60705a186ce4e040c1995e18589803b17e5",
+    "61122c0b6ebf04074a90f18380b7a7aeae49ab8c87bc64eb6db6b7a1ac790dac",
     "612a82218b57a5e7f9d9142de0f49e741ff08ea20c51700dd1121648a5ee2eb7",
     "622a966b79cdc355264353bceafe6ffb8d69145052a73f305d69f145e7474bc1",
     "6320f943928b1b61d321e0123769fd69f285251c16f36c0d526d3a32275a553f",
@@ -1668,7 +1668,6 @@
     "6a248ae57ff9a8a7fdd8ea0215dfb3b5f2d6f351e6f20bf3b2842009b2edb023",
     "6b6d7529ef636a770be0b361aec9d5396f02268754ed06efb36f52a1e02cdd9e",
     "6c24960755605b8048d86ec0fb672d0ca866be90119393e36ad1d570f5082cf8",
-    "6ce029fc82e6e5d2ff72ad2b696b3d8ebb177def8ba3e64f177981c73c2d14fe",
     "6e0e287d78c47dd9895ff4792899f96925845202c91af9073ba76c01cbe5dc94",
     "6fafcb4e5502721bf1e61798280febac5027988ceffa88281f7a694c38b1e63b",
     "70ec82ced89173056ea178b5741bf14c9f882d3cd3076b0cf833e3dab5a078f9",
@@ -1680,6 +1679,7 @@
     "7531de21a52d533a8969054b43ad48792c209a8a0184da4c27f23f9c94a9f02c",
     "7592d1beecfdf6cc27de613d60af716e591e36c5b175c44ea0274f4caea5eac0",
     "76f7573463f576afb737fe5fe5147332cb20a51f540f85df6de33dec65db797d",
+    "76faad9c68db89965656bbf4b66fa700d6864a623e13b8f40b2ebf0dab7d109e",
     "79a712371840a19b1f4cc20ed69db15ad6e1644218f5066e2e84e0fb1e640a15",
     "7a4330ba7442574aad956fe73d2cbe0644737e9ce1fa4f05aac5708232999ee4",
     "7aad55af88910e1552ae35b16bb0ccf52eaeed17f79540f5bfcf6135bef8d3d4",
@@ -1754,10 +1754,10 @@
     "b007b683b2fe2d71f2a1e3e283640b514130ab07b9a591b82b8452d63c34bb7a",
     "b31c3906677ced9399a82023e6e7fdc6d75ae60904789584d130436bc48fe7cc",
     "b5c3573ce12543078277ddaf3034f70cb3ed29830280c5acc6b8be903f3263f4",
+    "b5f6a8e0ae307fad46b7c19391aeac40c00aeb8c1bb3c05e94ec13545e2d8991",
     "b5fe41cb746a5d39bdec91cbbf1ce3821934eba24d11c6d48f21493f33b474be",
     "b66b56ce15cce67a567243198f03387f9321a31d58d47169d4da158ffc196530",
     "b7ab1a4cc3fdd9d735d6cb9999fd48103ba33290cc2fbf121a391caf44dff1ef",
-    "b7d2cb0cbb54fb40f79e961c0ee5b3c2589928a1f4786c5fd70bd7d70562702f",
     "b7f94b3ae41b4cec6813ed85223b9e8f2383e16b88f145238d54eb85093373c7",
     "b803385f4e2fea7d8712ede6210486ef4224b45fc0c8e143e32c0d6b3b7bd275",
     "b8d525162c2c4c1bc1bf43b8d22fc3ae1d777333279f1a5b1b8314e32a57219d",
@@ -1773,12 +1773,12 @@
     "c476937444d5313787a34d7b0c14869ea289ed51607c1ee6abd2e523956aed3b",
     "c4a21a5cd0d4a5c71aaf82023126bacf027a43be695736e800e25a6ddb553446",
     "c4c91e37a992c5f5fd615ef632bc3359713d3b486291099f9e3c908fcf24894d",
+    "c5511077fadafb82a9bec8152ed3d0e7c0a1159e9732810861f56c088909a677",
     "c65c90b9eb08de3381b8d1ee520270325e9ecd428e84261d2e1d731f682f9979",
     "c68cdfa7d71bf9620fbbc3fd478ff45a9579b199720c8ff4a248e8d41a3392f9",
     "c847523c65c53b2520e093338c23f1258af975c9bc49d9de64cab95dd235f662",
     "c84e3a68f2648e3008f40fe1a2ef0483257f2ed56bec04b35bd6bd125b7a30ba",
     "c87f8ce3f2d1bb5d7f9baa1947135ec4f4d7e877c38bff4c707536a86f091f35",
-    "ca34f15e53cc3a00946e676c4824fbabf2b19662cbb2d599b770253dd96cfe21",
     "ca8cfdfe7457199cbad142234591066620d7608f031667ae8b3ea372d71c6e54",
     "ccdee70315b4e700b0bbb10cf26ca036da286271936e4046ddbc43c9958e5243",
     "ccedc2995c2005282760d58572ce8fb4948cb25cb041f6054b508ed3b8afa78b",
@@ -1834,10 +1834,10 @@
    ]
   },
   {
-   "id": "7ff9d81f89f165b5dabc9be32a29d4010b19fd170e771ef99e3aa3137a44694c",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.26/7ff9d81f89f165b5dabc9be32a29d4010b19fd170e771ef99e3aa3137a44694c.aar",
-   "bytes": 618405,
-   "sha256": "1c4ea57457eedb5667e8dbad9b7ae02b83ef298eba0f10f0ede76e9e7e841ede",
+   "id": "f462345bfc4225f6153cf34624b641bb30bb15019237bca5dbdacc2bf93d530d",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/f462345bfc4225f6153cf34624b641bb30bb15019237bca5dbdacc2bf93d530d.aar",
+   "bytes": 618453,
+   "sha256": "824f237368d1a40e8319c59f6324ea11a2815ef515e43e8c4e68d36a91ca677e",
    "contains": [
     "00483344879a02587d1f585695d0309199873519f43222375f2d412bf941aa33",
     "0296a5e5b17c9441e82861689ad5d6bac00c35ffdf829bff1950aaa2c14b0e4b",
@@ -1858,7 +1858,6 @@
     "3598ee539befd602942b34139c02799cd9daffe4183c54134d4f7619706eef1d",
     "3d9257524bb125d70866c408df73a73e4952c9ef62ac185ef72e87a3d061cd8e",
     "3f9d6fef83f3649ec3eb5f402ed273232aba0e34a9c30e8d32c073dce28c6f9b",
-    "41f2569303362edaf7298e11551aaa34558cb11070f308304aa691d7ce56bbd5",
     "4c2ea5c020a297581a90a951a8850a6fe79ed51b704e43e4a6b884a59e94a4c8",
     "4ee43d8b814932a69a97798f81973cab87ad022722bb0837eea5ad51c20235bc",
     "4ee7737c0be01b90f2d7a8b2cb3c69bcfe5e32f0069f33eb8d937333ca989b5c",
@@ -1916,6 +1915,7 @@
     "dbdea8055ade667e2d1f4b70123069a8a4ec0e0f5288636445618166452d3a56",
     "dd01fcf8db7e8e6679f2695eaa7ced9124500c42efa54e1d31e84111214a9ab7",
     "e3724c6f168d94a27618650944e7085956262b680017c1a1aa35195f9b376110",
+    "e3ae45f15bbf4f0f6690c3fec3c07e694903a100336813455d50b8b3833bc507",
     "e492c49b4941d489ac8e41991a45a3c6d5f38f2e977582504ab5fdcbc56a9b4b",
     "e50469a6a17b6e287a94b0fb8f9facc3af5834c29d6909ced3c2e34883d55a8b",
     "e853ded9dad66f7632e0de9bbba7fca4ecad62807ac6b7f7c5405b7c60c8c32f",
@@ -1926,10 +1926,10 @@
    ]
   },
   {
-   "id": "efe2842e32120c8273d00c6a669296def9d8267e00c403a74036d717e6b3506e",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.11/efe2842e32120c8273d00c6a669296def9d8267e00c403a74036d717e6b3506e.aar",
-   "bytes": 10080913,
-   "sha256": "6f6e3b2aa5bf36255826ab71d27a29dfdbec4d928bb747ca9f83afe108330899",
+   "id": "aeb785b63d0119a89ad194fb35346e5d06e2d4ace92e4dcc56a3d65748fb180f",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/aeb785b63d0119a89ad194fb35346e5d06e2d4ace92e4dcc56a3d65748fb180f.aar",
+   "bytes": 10080958,
+   "sha256": "4708f659b18378abe7301a7053311a2a1c7aeba8684b2f4d5dbba87e98f459fd",
    "contains": [
     "00513a004cf061a39a24544c117bacd8171c033d219d95fac0fc5cb588b20477",
     "01b5353bee8bdbcd8802a74d3df07529f7d079f83b2981fe461e7786e903babd",
@@ -1941,6 +1941,7 @@
     "1496b9f33a0c8fa721d80dd07d21eea769cd9d055db13cbbcf4fc93f2e9c623c",
     "18fcd271c691e0f2bb21ac2bc959703a4cf91851544bd0bfca55ea242b527766",
     "1d283eb7d696bca1666cd088d5dac5301552e663dd13253a7e7d9ab1df0b359f",
+    "1da8f5b1b9c38b2139c4672cd6e5bba1a1e7929afa98de07bc66edeb1822d47a",
     "20400df8c09fab476dc8e512f0bf7c588085b5644cad5f2fe8a9cf5bbdc05a64",
     "20429339057eda86ae1158524681747cbaedc2369266adb62f0e9be454324e70",
     "26ebf772adec05088632d86bfd6f732cc360c0726a1dfc22da9926e026780dad",
@@ -1954,7 +1955,6 @@
     "2c23d83132a79eb27851ebc5b448e2bb3ccc449c28a061a4b767cadf298944e5",
     "2d1c86d6499ddf6e5721467df374172c85f7c5626d0099c4257783af661d399f",
     "2e19958b7ff58c5e922ba629b1e34fdbca7dbda9933b6639d03a40a4bbf1040d",
-    "2e578c818abc1fb07febe908b652a2c3174b2f3566987cb4ef2be9f05713bf59",
     "33881ad65abdac61b2437c8193036b0fa912e870e54c69d87fe28cc4b94f8f68",
     "347c4f7565e2c4b2ed91772d8fd31dd76a3cf26e3387a872551fcc00b1fabd4f",
     "37693a5433bfb5ff2d72c7662a81d22becc84546d761b4ccd4058fd227f72de1",
@@ -1965,7 +1965,6 @@
     "47927d30db438c1377cf937b432bd90d8ee34e6af373c75f168ed101c79cfd78",
     "4a42de240efa0069db0d41b5561dffb45425bdfacb8e90e918737d9460534e0e",
     "4a4af872d94ad7266f90c64be92735abb84fce0d6cf25cb556e96186ca77b372",
-    "4adeb32e5b251b5eb1895db103878e98485e5ae9b807c08fb32b0b63d2985248",
     "4c2c4678fb1c328fe05b12aabb73e50a63d6e353e2160f28545c0180917006fe",
     "4f44f661ece73d5e2438123327f8c4f0a4f3994deba5e2d8251cf5a0591ac21e",
     "509d88f0c860e859a06e48505b242c17c25215fe7eafb2dc0d87cc470f9286a0",
@@ -1974,9 +1973,9 @@
     "664e1fd987966eba435df3e96717990a481bb0e3138b1172558cdfdee1c376d7",
     "681fb26f7511d2174f8f74f2c145d392d0554cb125629ad89f99aeb850ea6ce1",
     "6b2ddece476c2177780ed718b52ae2734f2f529e88f17f2451293c2668dd09bd",
-    "6bfdd92ec583d364bfb84a5e2179b2c8e7d5259adf7aae662b926191580f25a2",
     "6cc6e4273c1cddd856ce1ea4152a0141c25c65c4144af26e1dbd50cc7ee11f0c",
     "6ed247adcea3402cd3714b72d7441726bea47b4937d62b659ae2086e06df0793",
+    "70a068a620b256b249ca8b6de7347e229daaca762b10d3a22b34a85469feafb7",
     "74356d0981c6ac4e60b6bdd87bfc8c74fd9a6f76c6e0cfdbfb1b47cc80c99e6b",
     "750d93c8dbbe03e8a3e9d6c0f92422f452a8a509682fca9dad96c1c5df0de983",
     "7517098f67904b5bb6447c6c98845165535703cedaa7b8add49c0da2dbc1f3df",
@@ -1995,6 +1994,7 @@
     "90db1953afd7c4295889181a3cf3294113b689772d65432f38244ceb58a3dab9",
     "98d78dd71775a9c903716b7aba7815bc7ff74eaf040342db3a6364472c643124",
     "997fe0208a6e3715349ed493298ab304c2735c672029e97e39360edbb0546a3f",
+    "a0a021bac000ac366d98cc456b74ebf42f3bd275b0adf4005ea79513de2af5c9",
     "a3d1804279bd8ebf2e48f1a0bc0593f2df525c5abf7e0d28a09412dc795a84c0",
     "a7086ee95d3f6662a0cc78ad2e88c1146f72472b030e95dd9beab25c2d48654d",
     "a809e1fe0d24a9989e0e6f50281d09739ab683cb22df50b36d2313173c1f1fdf",
@@ -2024,16 +2024,15 @@
    ]
   },
   {
-   "id": "336fc20d196d3bf9af05ebac974dfbc4ff7e706ea3783c3a11a3ced9653b29b9",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.11/336fc20d196d3bf9af05ebac974dfbc4ff7e706ea3783c3a11a3ced9653b29b9.aar",
-   "bytes": 11997327,
-   "sha256": "6945c4b4ecda5489eed9f428273641a110d28993292ce0c819d11e73b5baaeae",
+   "id": "1e0a83d2eb359436d77e39fbaa2cfce5281f36a236877941f34d608c46ba2d45",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/1e0a83d2eb359436d77e39fbaa2cfce5281f36a236877941f34d608c46ba2d45.aar",
+   "bytes": 11996627,
+   "sha256": "319db9b5fdcb5a915b6521825f26a192adbf34b1c84d68d21efef576f1d35603",
    "contains": [
     "00b6292ce3cdfd21ba69b69daa2cf211b63273afea1da2e0582ec031e8570efa",
     "00d221ec309f4e36c346384acd54c929e8ea0f0f8a44e8b4dd457aaf4fde4998",
     "01da54ffe33da6b41ffbce6f0f43564ee2ced3a259b939b2e1165b3002b39495",
     "03e819e3467f641f1ce340d615027a32a8d3dec1ff591719e85049b5803bc988",
-    "073560a23741508b4a7424a76deaa802c3db66e8e44c4544d842869d97b5dfc5",
     "08b1dffc7ebdea8bbefa744029b53ead015056064648347bacd8e155914f4994",
     "096ea984c7211cfdf1bf8ddc12dd30fbdc5c127f610551bee51f0b406d147b43",
     "0ac15313c22af5e4ef6f1cd258ae7ec11e0aa7e50ef72131b0fee66b46055309",
@@ -2048,9 +2047,9 @@
     "24a7a82733a760a96cfb3efa9b98c6b3a182753ccc4d6ec2f69794380428cde1",
     "262ddd5a71ff9b1a7469c203fb553fd4f2fda352addabdb606272883df33c8fc",
     "2dc25553d2269d69683644e136b1464e75818acfe49e64d7ca38b576fd206749",
+    "2ec4a63eba0afa8cc7c917627838be9ae0596582ab9ae38dda36dc375c6bbf54",
     "3262ee7c6fbbdbfedc79d92fda1055b97a9610ec3ace8f9513ea11432e73a346",
     "32bb335742a80e55eae00982db7fb9952ac96ad13ece72fe2b71a93532c7c364",
-    "36a58fe582edc06226e966ba63e727c182442897c1c240c8c0b54bb72fc06c9b",
     "3a93e934899ee2003870f5dc2d949e27abf08fdc5ad9797c6cf22511e92cb7ea",
     "3b1bdd6524cd49a89e7fcc36ab8f435bd7b77c0f7eb7d7a853ead36d29973c03",
     "3d88682305c45a046f42fcb788b75d64aefc85b1f314749aa4c37e2b594573e5",
@@ -2104,14 +2103,15 @@
     "d674aac5dcef6666d1af339c00fc17db5520839233887e935bbc5d7c715848c1",
     "d6af1aa31acd5c3775a0278af91dd44447b1bbf83ba634a443cff6f86993d194",
     "d6d4248c998a8f8c9bbe1eccf5b75db58efea723b8e3153764f610706373e5c5",
+    "d831936428b0cc2bf62a67842ff860cd1aacdb042760fed062e1de6817b67dca",
     "d99bb7d3d5dc969b8b1fe8273d730f9dd8c92cb429a12c2563bccf6201587e10",
+    "dbd44e33653ceacf7bc0e3a809a028e07504c8e4dea2ab1e1ab5cb9655a215e8",
     "dcc9c10e7b20a0f6bb1617ab3a49325821d646546b78a9e663fa253e79709c73",
     "dd02b2f5d55beb250c3fb2da2d8b22b787ff3b26e58fca7912a66e221624add8",
     "de8155ad61f9774b6296b950367bc19827c778c4d8097ab6812cdb33df4beb61",
     "de9291b78a1a64b5faae48fc5e17cfad5d5eff5442ae5175125b6dac12bb25c6",
     "e4210de5975081d176bbcd124c7605a5d4bea967df9487866edecc85710f6ff4",
     "e492ef823aecee263a747179aac0199e58e79698c370fb6480966d29e36e98aa",
-    "e829deb82a2ec462e62fe4f9fdac857f0e85152e6df2e282ec3820ba1dd999d9",
     "f14591afe460adfd606028c6911866366278715101a0e9a5af0edc77c8a00662",
     "f3bd60783993072de647de4fd5485e89c53f4da8baf2bb5b5ebd19c44b801ebc",
     "f548f5d10bd28e1aa85449bc13c460b7c1c8d13bc7375b3212d45e6176ca84bc",
@@ -2120,10 +2120,10 @@
    ]
   },
   {
-   "id": "739b00a3c12765b8482e62920e190de5edd4541745da9ab1167c05dc949d1950",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.11/739b00a3c12765b8482e62920e190de5edd4541745da9ab1167c05dc949d1950.aar",
-   "bytes": 4507224,
-   "sha256": "56dcaa36168ffa3aebbbd81f1998359e2be05f9a10083d5cc04104f70e57799e",
+   "id": "06513e42d8e354e9f75fa9e3d07283829299fd5fd48b3c9acab006c2048674f3",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/06513e42d8e354e9f75fa9e3d07283829299fd5fd48b3c9acab006c2048674f3.aar",
+   "bytes": 4507229,
+   "sha256": "5c53d4ded2610f7a6966f66de7ccfa18c004c156f1fc8e0b05eb3636a682d1e1",
    "contains": [
     "00d4feaceae669cbd9b6ee1c81598b1ad59c1cae57239446e3aae09e317e54f1",
     "037a5c13efc1085395ec928ca9f06e80c549c58a78abcd6f346769bd496d08fa",
@@ -2134,14 +2134,15 @@
     "3a128907f14f9110da843050acce98dbe6da6a4c3430522ad5cacd7d7a1409c9",
     "3a461ef2afb403e46d5c76c0d5ade8e8ab50bb81f3af370589d62ba0ec1f77ef",
     "3b8bdc2454f4164833e71b89acee9305b650e60db08a72a5d99374e8ccda08ef",
-    "49518f76c6f100557d32d77b21689b203185f278d2fb36899e161a1c2cdb73e0",
     "540b35c297e835ff97ff4d2a3038a4beaf42e541ba00a50fd75600cb2c1e84d6",
     "571239d45d2c52c7c2f4e7e01c55b231efc7f75f7bc14b5ba12fb744170b9daa",
     "66ef254404c79558f92ff34be9ca5d450d74d4599db04bbf95fdfd0710867d72",
     "6889b24bd8af07b4d6cd3286d12d871370755f844b923d60e503f77c9766003b",
     "729dfee679f5f25f2558d549aa9f5a969f239ca004338278de7e3e4b5fbc242c",
     "82ff8cfb5c1578cce1a8240aa69dce60f2f2ca3047152d4a590565b85170100a",
+    "846f308fc73925eb270a007b3c4b1cb8df047341c0d4c36ff881dd1d41f29b07",
     "84dfa5aa7b46633b7fa6f6971ea9818154686923a878945440f9be782cbf9193",
+    "8c7e651da456813816a9a4ead8b078f0925591e938faab44d0ab5d608343870a",
     "8ff9098f0b1b74a26f5c346574bbcc64161ca6881d86f827c08755656239f7e9",
     "9100da1d97bda2a7969913c436acbdc52929ad9c49bb58c81fe9666237aad822",
     "94f31e8056d47dfc3a41d8d2efd065de2ec887df0d60590d6a4ba7ad3f56af7c",
@@ -2159,7 +2160,6 @@
     "c5a99c017644af2c4e14d4dc6a0db0ff197be1ea13d4382e3e7d605075f9f955",
     "d52fb708ad8c3ea88ced1b83aec3da19d8d24c9ade643a7a5439860f569f12b7",
     "d76c65ce3bfbbd4efd21de4d5c2d15df2c2451d9feabee4ed09f78d014f61a42",
-    "dafe115b5ac6c072a4697d70936a39644d6e89f4a1fdec794b0fcb44a4dd247c",
     "e4fb393d27fb351e2b4286890ec78a22c72b76544e6fe08166a9ea523a6cc2e4",
     "e939a6e6e22e43afe765c6b2d2af2c3121e62812954941486ff32f76b171e1e8",
     "ec3ed6da74638de1e23749bba3b19c3638849200ceb8358a250e2aa339c7805b",
@@ -2344,79 +2344,79 @@
    ]
   },
   {
-   "id": "3042e08482d35bc3ae77aaf8af6c572176ad38a17705cc2d84e704e6608720a8",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.27/3042e08482d35bc3ae77aaf8af6c572176ad38a17705cc2d84e704e6608720a8.aar",
-   "bytes": 716865,
-   "sha256": "c2f1e2b11881fe3e63a351ad511d4d9f4bb51d2cec640caa6235cab6ad10f16a",
+   "id": "bf5ddade3ff933d2f9637052a759d809ca3e2634813042e7cb58fec625cc88ab",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/bf5ddade3ff933d2f9637052a759d809ca3e2634813042e7cb58fec625cc88ab.aar",
+   "bytes": 717645,
+   "sha256": "1a1a03ca62e9a409458c4f208fe753475006b4389070822ca7295361c614d453",
    "contains": [
     "01596f0eb0802a590a74a2a6fa18fc610a3e9f5f1566e1d3085adaf88cea4f39",
-    "02b4e255d68fe718e3df435dd4360b370b7842a2b36c0592910502d30dfddb70",
-    "0969e99cb24fbb02d2e4fd8858d21ded13cac891c9bf611f4ac659971f0665c4",
-    "0c5868d0cc45158bd7e660d910507a3754a527cce9e9401df42f756f26f352b3",
+    "022a99d863e8a5758d2d2561dd7c42dd520ed46f811fb6aab934b40778900d2e",
+    "055cf1c4686f3e1025e783d0332b6a2aca5c58aaacc7dbd4409b8be6ae66789f",
     "0c9844b338eb9cbf1fda2c7f8aebc3de4130e3a1c3751ecb6fff1d3b9b59df4b",
     "0d07739373bc832d114bec8395c445d7effe5ad7880ceeb60228cb7f4cf203ef",
+    "103c585bfbd092e7f28149361b6adababec3371dad9b4ec5bfb3216841d38096",
+    "11181171b6b5ac9dd26666350f49612aa53f35154039ffd004d9e9ef87217bc1",
+    "1c3540e11def46ca5d842748f66b3f45a18e01d1c086f89f49545dbbcb83b628",
+    "21e8e4a016a9eb28f9a663ef4c9dc1021581333c695ad720398e7426d450fe92",
     "221760b2037b6ac9a2595efaa13aedd456ab34e85bd9f77e84b24565aaea6aa1",
-    "2709754d631c6170db5e3948e860d4a072bf1307a2b6879bee4efcbab475adbf",
+    "2a0e889166df5eda99970b56e4a31c2dd8391b2f64f62ac758e3d78626ddad72",
     "2ae2ac49699c0a216519d68c7bf62a58beaa61d4847660b8972155b7e0943106",
-    "2c06601c61db46d422b99bfc9c4eb5058249e103a8bec6eff4ab2878b386ea8e",
     "2de9531790b287969b0f87945802fa90e4dcd0c9edafadea34c79d7226b116e8",
-    "2f6f3c6c79d520cba78524892c23227cfc6be579f178c6b478d34a853166de25",
+    "337f42ed230cebb04dcfd7e61435ae3dfdae9d5b58a8ccf07df58f46314a67c0",
     "349bec6b2f19c6c29971a541ca65c2c8287d0805dd7db2fe6841c546c32de7af",
-    "35e56496ec18899955cf6c4dbe5534bc0747c0158d86b0a827e8acb3210e9646",
-    "3ace48e6215693324921f9286dc918db27b29eaee0f98221221ddc9e0b26f853",
-    "3daae13cc1cb6a306b136078802783068494198bf7bd5f53edc682e1f8d7cd0f",
-    "3ee0e8396dde06a074c6e58afb671ada6cd29f095158e0654301d8b72bed769f",
-    "4d4bc9e83ef7dce41476c219c61616c1280f1707b46bfc2c553af5ca3e7364d2",
-    "555e706f16aeb1cf535698f5f631c32bb484520b19940b8f138002d3116dfc2b",
+    "3ed3c5eb308854cdaba5f25821054abd032b1e96c592405b08bf3ab5130f535e",
+    "4359e46b8e07b3eb91a93dd27e73377f1c207300e4918c79d5ce5f249ceb845a",
+    "50cdd2df19958a0bdeb7c52ee86c6c289ca95f4101ae97278a98d28ad87d0ca6",
+    "51e9d7da01d474fad71045e6d07e468fe3f2c3db4d9558865ce1cf2041053a73",
     "589343e00667261c04352b75d09200e28f9a16239080c04038442e04821eb550",
     "5b3414c0d5f8ca6c606492f4665e4f9c262feae6c2bdce05f6af8aec036b3b7b",
-    "6250de2ec0942b432564a85150ba53a848b56914f2e67461fdbb4c7f21f9619a",
-    "6a0bf718a75293fa5a8297f5d396cc7ae80a67209ee79febb4cc5416c1b52a6d",
     "6e588fa9c61578f150002102e35167de3eed7c35dcd6818c156cb616354b3362",
-    "6f554cc2b708422f75fd69b91668ad133c98ebd5d032819f5ccc3f26c4d07fa7",
+    "6ee6d130a7497bc10b01076c459df4cfdf49334bc98576b9c88f0e2910b74fb1",
+    "6f345f8f530a91b3f0182d76eef8cc0797f547c34f07b0bf3239f48229d55294",
     "7071fccbb17535a31c567b85be69fb59e2a53ed98dc7db70c8b3c3944ed868e4",
     "70c3a906b590a178a5c15dca060d050d804adaa2063472bbc959055693889b56",
+    "7181e972535ad87e11fe9d010c1c08a457c8c4cab457db03758dc762f8cdeac3",
     "72f2622473d042f11c8e05d341309b66c53513e0ef39842339d1b014598fe7a0",
-    "77df229cf4dc61a436198396d3bcb50b35654e26b7b6ad51d3bb6deaa3c5b6ba",
-    "78b3dd74a988c7fef110642bc387489bb2fc6706ef798b63a824bcd6d8806c74",
+    "73572e37461eda58498056fb44defdc91c4d05feb7170723df32a8541269fcbc",
+    "79a5a360a66d538b08e1620ec20f3de00c079dc711c0e5efd6bd302e52482b24",
     "7bc4e6330631e8c506ee9854904c6d5f01fb6bbe475f348bcd8ab379e763ef2d",
-    "7d9e1586636aeef03eff89eb0f2e146e464c6488575c1437eb36af2fb4895103",
     "7da5d3743202c6f5e8722997c1c56b0b8946e36483a328c0fe1b7bab243dd321",
-    "929f488e07162fb58bd75788f4c27131c1d0966a7de330e46d8da991c64d76e9",
+    "8291a84fd164f609b1aa158a2dada880b57e2a080d02c0a5b0536fd979494977",
     "9498fb25a782f76a1bae35a644215c29a26e236d89e82fd34d075758f1b32df9",
     "95417f9375dd513d9235a40b474f9e9aedc8e174052fe36cd43a715afeb3e735",
+    "97ac1a87da61aefa6d6761af38f40a168ae10646ad38bed70a64adc3458d4b1f",
+    "98b0d1d53095439a068740f2c587261fc56d356c3c70dcdf0b0845c0541d082d",
     "9961eca4cf2df50bdba5a115b581153c1bf137944080e6b5f82d712ca2431bb0",
     "9a997f89909f495db4b45c3f08efe2cf3b735df12b370922869c169180c3cf9f",
+    "9ab6ae87ab32b8b742957b0a87a7c380f8f7419e4f826817b2ed0b56ddb8fe85",
     "9b702740a0a54cdaeadb6672cbc8cbcbdb76ea9e4a5f552aa1d4669143f99cee",
-    "9beab3395686521b44d88db67821f4b1993d2f63e72921b8a9810d4c8127d6b2",
     "9ced74bb7e7f9e4110ff6247b4596f7a45f356fed20073c1652fc09a513fca68",
-    "a44ccb849282206b69780d7d5ab8a1659f378fb08d1b0ef57235c12b2c7cc5db",
+    "ab048733460eb4b576a7928f86f3fbb9a6e1e8bffc7de2993269a8906f874dca",
+    "abac25fd1d1f1d35d7cdf0c4b6e6d17be1c6e96a4dd5f7a656cb6c49bde5de21",
     "abe2753ad38e88962f9e8deb48f1d8b18b81ef51ce02c82b61d6046b8588c401",
-    "ac8bc9bb7b9586b0c289b98f4679551a6944e8606797b7c525284004bd3fbdc6",
-    "b4d90c0244f02039e8dbf9cd3790634c1b0b6b1682374b9b0929a6f595904555",
+    "b9b20baeaa3fd043d4395d23c420c6aac79f124f3fb500e7bf9ca3c2cd0fb519",
     "bad48ba53f911069de042670db3ba0215aca4c1fe4a5c010b6715e62923b0211",
     "bc9d0fe476f1796cf030a085a1db3b24dac2c13607e9fb02e3ff2c4df30fa982",
     "bcc3a4a9bdef39eda5cfc9c891d73ecd4a7e72fce9e7ddcbeeff62097697623b",
+    "be33414cf05d859dc21e4ff7a70de8a6833c37a4b81c3afd2f44365be3be3469",
     "be7dca8dab6d9415c195ada79d8ab8264f862603434bd5c267b69b0b1c4e12fc",
     "c12d6ad43da0f40f26dafa6141e26e81457d69f934a95caf76d34b11bbdc6758",
+    "c9b130c4093d8b94ebeb0744b20131fa9f49e679f42995936cb1262d5233bdcb",
     "cd352a37ee8a575edb04531e92d4b7998b8c97e3d2e9ddaf7abcac1479468839",
-    "cd360d4ada6bd1127d1c97e7076541f498e54768f739ba77ffad870330797e10",
-    "ce35bb7e5d868bafaa86eebe93f569655752781a9f753872014a74ab4d3d4730",
-    "d3ea2aec247b04803a071a139c33c365b94002bd6da119ff1eb039903eb80060",
+    "cfe952639b6c00162f17132bf6bd7cb55db61341a8c2386215f716ff991c3576",
+    "d2d717b4d5f5c4f4705ec76e520bdffd4dcb1d90ba272c3fbc2e7b83bdc0f23b",
     "d59ca8e3989b8c8c5c08095baad3789bd59607e00a35dd469914a4bd3a9d87a8",
+    "d8f9eb2b6a34c497dcb83876a3b3086061e4fe2519c81b37a0037af937d075e2",
     "d9841b63151db1d34867a18069f32a245d5fc5b59f9eeb308d97741d2962957e",
     "db629455a61d8bcd51a13ab1f867721293a6611e2aa97c1b3e9866fe7806f6b4",
     "e03d5f321c4cb971a99fa7e437b11e8aa92cf15b1a90537abdca03526ad3c982",
+    "e23c93ec61ab674a37c720383db92271fc36b434f8b5e5fb5b79108180d84e2d",
     "e30eac6c93885abf40afb21b1a82b9a893acdc8a30d7719f2f7c568ee977ef83",
-    "e4499fa78b46c116bfcb2c263afec9cf5e916ffd66ee47d8464de1d27c3bcbc8",
-    "ee110150a11c9b852239d42b93f171cfab933b4573e8069d138ea4951acfcfda",
-    "f0099bfecdf842989a5ef8c16afc7b1cfe2b39cae3ce7deda79ddc080c1d0995",
-    "f12e6efca7d67f5c567b8965808e7255561c4777a7e7e44f0d2de15055e15c68",
-    "f19178a931abd697eb2fa016db87ed3cde0c2d209fac63150a55f9e0bd638ea3",
-    "f52925a58ce8ed53c650c28ddcdeb3d21d1cc2ef1f46d45261b7f44d53f3463c",
+    "e962bab937beef503c5e8863f79a0c56deac621bc2d5bbc45001998948a89efd",
+    "f033dbf83a839d493e43eab25911ed7d2e8ddd933df3f8062ef7dda3214313e8",
+    "f4fd72145512a247fefda33c56ca1b625c96a3920a8d0209d2488d22bb602d55",
     "fb78f684511bf1e9aa0a14bcfa38ab75678583708ea09d5ff0ddf5a35886419a",
-    "fc7ae8a2108f9fa6a398dbd64893eeccddba400d381743e91a4c3307d9752a96",
-    "fdb5eeaf53ebfa18008c60b9917dbed66afcb878157231e451fb86b4b57bd87c"
+    "fc7ae8a2108f9fa6a398dbd64893eeccddba400d381743e91a4c3307d9752a96"
    ]
   },
   {
@@ -2520,15 +2520,15 @@
    ]
   },
   {
-   "id": "b8775fa0586c0cba049b64e0c6f54cb4a5fe3aa2a99751e327ac7369002fe9b2",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.11/b8775fa0586c0cba049b64e0c6f54cb4a5fe3aa2a99751e327ac7369002fe9b2.aar",
-   "bytes": 7891055,
-   "sha256": "d6c93744ea53b8f4bf26eeac0ca1f4aa1a04e97bd813ea3a8679713fe8cd82bb",
+   "id": "4cd5df9913b030d1b29fbec85e9e7c7964eb337528005b0539527783842f04c3",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/4cd5df9913b030d1b29fbec85e9e7c7964eb337528005b0539527783842f04c3.aar",
+   "bytes": 7888756,
+   "sha256": "609ce1f7252bf28456d7eafe49d7a50b8eb83213556309e0527bfa3995dacc9c",
    "contains": [
     "022acb0d34c87e258cd48e888d6b38dd05fe8e1cf8c0e22b927940befa3b36e5",
     "05fbd350e9946e4bd01b7c7024eb75d4811fc9892830f7e7d5d0114c5b6d32b9",
+    "06a5f0c797469586444c343516287201615b4763dae425192527b30136edbe5b",
     "085054e156dc4edbb78ce5f70675f0e3a0530c3279e68901c7465b023462c568",
-    "093d91a1db1266d479459c58d5581889720204524dfc930b7a8cb771d51a717e",
     "09b5c512487508104541ed71bd624b58934f0ac81f6e54312807e95d29d1e2fc",
     "0b20da55a9ea55449b77b9d48e2d3990594b0159be9cedb25f18caf4ec1245a6",
     "1075a13d54d472c8361e9b24362c4722711c04ef0fbad06307ac13bf50136e2a",
@@ -2538,27 +2538,23 @@
     "15c25ad0b693d95600297876fc1cf893e268042755fb8965b1adbbb4a1ec12cc",
     "17a83311dd019a96aeed448385ae337a70e2e58df347939bd2f4b3a04ed577d0",
     "1aec412997a6fea66f1f82c7f2c9b952248754f4aaedaa6caf9554de00bcc06e",
+    "1b3c60ad84eb36a6c05df3e32e4f6f997a7a24b19159ba7ccf81522a310deaee",
+    "1b3dbfef904430e018d50bd8c6ab5ad0be8eda5e621a2d66f9354960260c8385",
     "1cb1d950ee9c4626a8d82066fe36b7c1402838e628061a787770f49772f128fd",
-    "1df741ab6e070f5ce17e083d88df276adb900c848356c8139be5c167e4852fb1",
     "1f2486b359f4f6c53a56d88dc7eb6899aee0adecfd4b6491e6ca7d7fea3de756",
     "2105dff3078e20f457d92267f7e2f36a5567bf07eb3851aaf70b13e17ed2a5bd",
     "2159a96a87d7e26528cc4b0e8631195a2eb2e19d1ea9167b87c5faec60b3f9ac",
     "284f8545593acb62dd5e171c963382ea4e19f1c5c665a05a343990a072065cec",
     "2ae4361bcc0633b9d8ed141b0171bda2896eb8feaef0bc0d40ec61284437738d",
-    "2e067f30bf5998c5791b6717449ffdad60a6b315d8a853a81e30dea504647757",
     "2f42c149961659830ee42d9763c69ab916ad8ffbd279d3aeb99655d23193f5e2",
-    "2f9c86b9b367ff35070ee18f373b705f2c5c0a2ad7065a087ceebb55f3ce2b54",
     "384916acfb8779bc384b632d311880ceeb33a4fc9cc7228c8f739fd16e6971a4",
     "399c50cae53025134dad9a09862fdd3b29eeb3137d634d9d5f63c80a3a3dca1f",
     "3a83310c71506434b1ffab7dab887f422758ee739e92634f0a089056077ae399",
-    "3a8eea1e1b713f2234a6eeae3fb7064cbf646c881e7ddc40627901bd2c6c4c16",
     "3ff1d7ce28b9c38d8b9d029e4ff42dfeebf29dcbd3f25b4b67531e2eac0560b3",
     "4158dad8cc7bae0287452739cb7936c40ee5469a7fe46b2aeb99c99ddcb49ae6",
     "458bfbca805a8cbe16113baaabc6b3a384fe569788b1d66a337d6ea4ffe9fd1e",
     "4b4f04e8b166db54ce6d44d8a9730d6cd357e0d14bc54b7fe4a24f1a332cff17",
-    "4d9478676549398a721e49b2493d18a34c2a809d41c2532c30833c10b5a27e98",
     "4e1b5771a263af794a8fe3b6bfd6e0559b761381ca2fc751a7a87e3e52c32715",
-    "517140a3b886a5b483baae4ec9dbce9e37ae931f28279dcdf6d5ab369287797a",
     "53c964262b8cba572832abe8bce3b203ef9ce02851582e75d260e3bcd190df2d",
     "54932a9f2557de385465abbd7837dbea0493dcff82dac22334b596858a41dad0",
     "57fbfd59a11fe4e2f682e3c7c5875dd8776c57fe9dcb271b356ce9037da1f7b3",
@@ -2568,62 +2564,66 @@
     "6afa627700cf2c55139f3c323e8e7a6c61ef24a2177587a1b89c8acbae57b676",
     "6b03ba976566b5bfaff2e0d895ee1a40a6a5283d3b6c94b734d74f64ef83a82a",
     "71e4594642eb8e48d5b91be575c6447bd5a9cbdc9c999f33b1154c7576c7c4ef",
+    "73f19117df51a355ac8a4b6485d19931291ad8737271c90c497da0333e1d9779",
     "75c2507c6df88d45dc80be41509a62e6aff3611698711e0391e911e60ad463fc",
     "7642e6f7b06855165db2c718e6e72e54b2cfa4c46f6bb441e64911b4d9780c0c",
     "78887467239b282c9d8c0b8ef8b0e440b2908eaf317bc2ec1ab98f24dc5251fa",
-    "7ba8ae9d4a9e70f6452fe8888ecac26ab837489bca484351c1f79fe11f4aa19f",
     "7e908ab7aa98ce9a283916cb38fc42996f81d6ac7eee5aaa1d3f052d886c3357",
     "8547e1e73510d7a637d74df24c6b2790384bf300a64960169f7a0bfbba12e2cd",
     "86470543e0f1ba0a05f8bde5e12975c9ae35a82c8a94e5048e3a98562c7588b9",
-    "87382a0baef682f00809b6fe0d7d953a75cd153b9dd082269da60f7b96ae4443",
     "885978f259738b2b7eeecef685e7e7631317b8cf366922e8500f8a9f1eb4839e",
     "8880e9ee0afe11c564a40c1a745cea8d9a0eb08bff8ed9d22d583bb5bf351502",
     "89bb546a54de963018da0f371a7c12c80d6954dae09c1b1056243daf30073594",
+    "8a759594b9715b8865b4918ff2344349d75a29c3a70463a25c4ff4f48668ab93",
     "8cfbb06f919ba413388e667a6730e99d708333c090b034a73aa2545ecbac3d01",
     "8f67589c92cb325744f4f231f5f02f16aab0fb4f09d9ac48e7583efff6c87459",
+    "8ffe8aa00ea451922bffdb2433302469100f0ecb44b421fc4411a7edf8647230",
     "947c273b5d5e81d0a21d16fc2ffeedd0bf566ac79021d6ed08d05ec96f970b06",
     "9683e8ffde615fe2ce69737f700f03c33ac4db8879adc5105998d9381dacfefa",
     "9b38fcd4daf93dc2f69e42768f5f8a9e2790e3965ec5e7229c1c55cd0ee254dc",
-    "a45dc38c77f824cd61db8c4ab89b8b757993ddc742c2265309abf02fe3237812",
-    "a70dc5dda1671a2fffedd1b9c311c30d46524b19afabba8ee09689682971644c",
+    "9eb65f8801f81c3fbff7d48f745bb31638f109f673443801b70e15386c41857e",
     "ac287d642206fd7692f5dea8f342f51ad8d6600164ad9bf278f6f70005253718",
     "ac7fa505cece94af33bdd0cab0c449de4b23519fc5f6648b43b8a14070147331",
-    "ac908494053c9912841c37d63e66b45f3ee98957e973b81bd7244fe0c80128f1",
     "b3c67d6a12bc6f5bb86c25beece5d6e54a87c0afcb3f79167873c8a539b3e765",
     "b3d5cf50e8d676a21ced60e589285b88c81697558ac577c5d4fe1da4f1d0e276",
+    "b401221127303f3a8c3fd46a857057ce7a5c53c5a8e93734981c56c5542a3f61",
     "b85adcdbd8f7388738e747e60bfb0016f9ba60691a3165f600168fdd53599655",
     "ba8065bf0036b2ed2a50bd5c4f0a0267a942e213d6397781a4faf24324bf137e",
     "cd1a78a10b7e8aad9ab53b04eaa2f00f04283225f5be333e2c60d96d71ac7e31",
     "cef7d09e7e0163a619e16c767ceddf6ef6e5afe534a139735b70502c6fdb4907",
     "d09fbabb34365e5977731762a9dd57e16e9cc11d059656b79ddb16efb266098d",
     "d0de67b9bb9bdb746f636de00afe27d249501a080dae7ff5dd4a14707acf70fa",
+    "d12bbce76896b6da68098cdcbdcb8fef5baf25f6d9c3a11a59b52c64c58830bd",
     "d1e0fe3d1ae9b5f180c53e26e8489e1236a2e1ccae544bf1241eef77a49116a8",
     "d302e52e0ac41c900fdf8ab918161565fc40783aca77f9f2ac5bf999fcdaffbd",
     "d5b945089eef08c2150bc56e4c5b823aac6e5ca2fb07fae1c1482832f85d81bb",
     "d659300dfc4a8e096c536a227d2a92693998863f6475af2efea7784702e9380f",
     "ded7da24d638f689fea3e5f14b917ea51c6d753f406d0110a65cd05dabaaf091",
-    "df7ebfef893393bc4aad5a66421f9ac493c24d52b400949a16d2922eee7292bb",
+    "df2dae4e540b4ab1c2680c1e6fbfa94f337ee3ade288cc1d649b8465896fdf14",
     "df9f984c86c5f366e7642ff9e23d93bcaff113232f8c8def5390c624a79d38f6",
     "e14c747a2c2b76c8ab218e2ebac18d3858a1eb1eacb6e8195eed9886c3986917",
+    "e15763285064130c027e0c948ebfdde70481c5a5b17189fe27c11f92cfc4145f",
     "e20569ccd9979546c1aac0eba17fecab22dfaa063beb1f4f9fbcfad037f0719a",
+    "e3dcf0e8418fc34a2ea85a90473ec78e0aa33d8c0f874d81e449ada13734ead1",
+    "e45c973346b8fea3209836ead5aff8f0154c31958522faf8c178f9d6105bff91",
     "e5c05a19b1f69d7e05be164731181709ee2a72d4c883510852e19bc3f425a8c5",
     "e63ff4d314024f8ad8dff0004e4724cd421b42f87f276560b7fc00703d663260",
     "e71bdd9b42ec14cf556590da721e00c93330c98a8998ec47ea43dc7826949558",
+    "e76d84cdb883f8fa4aa29289f8dc3b85113f2714d4152fc30c500dfe25c5a53c",
     "e8527715bcb9049d80f1b6356524ece3fb3665b46af8c40343e48ec5ddb0ff7a",
-    "ee4f01a5aac30e3bb60401094b2c1d6a3c07198cf10824da9c6fd22f710badd1",
+    "f0d5d3c1c74ef0b122fcb174fdb3fe1d21ce1d8cea8a4a95331297a9a87b8180",
     "f134eb6e2707b1d0a7b3c4b66f1b39ffc4fe454c59082dffcb543dbbebebed4c",
+    "f38f710196629eaff224f34ed66e9d75ad03300ec829d893ff126fa9e50db490",
     "f7a33fc2218c8c5b4be275d43132ef9bb6b5839493f173da6663dfe36df73671",
-    "f87a33aad2566664625a060fb794b367019346740085fa51aa3cf9c4ef581928",
     "fac3407285eed1d3639ea56a8c49d791882030ace6ccd806089e3c7c766c8866",
-    "fcb27a2065ddf791d6354e6434345d654741f3f932228150d4862ae8bf40750d",
     "fd3b4212722f72882a66dfdfdc7e39c457047c623974508bdb806dbd1b6df654"
    ]
   },
   {
-   "id": "3c7b361838b1b0d8f71d4dc2bb66c6f92a582633633f087deb97fe7bbf8ec8e2",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.26/3c7b361838b1b0d8f71d4dc2bb66c6f92a582633633f087deb97fe7bbf8ec8e2.aar",
-   "bytes": 322954,
-   "sha256": "5f9d17a873e2623ffc6044f4d31fe2918f97b1e534108307bac8023ff55fd55f",
+   "id": "34e3862e1563bbd886aadb9b9b603a7099d726dbb146ea0fe0ff4152f42efbeb",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/34e3862e1563bbd886aadb9b9b603a7099d726dbb146ea0fe0ff4152f42efbeb.aar",
+   "bytes": 322951,
+   "sha256": "52d4dbe25ec5c1ad7b8a44843df046617fe5de0fcdaf9bfc0d38b703c8471622",
    "contains": [
     "0249e07a486f28fd9913f4a67e3ca0804867970bde0da6426aaa97d0c9159f6a",
     "03ec6ce1f690f7a1afd66ec9ac7972729e11cc6534b64960bcfddf1beb24c556",
@@ -2640,6 +2640,7 @@
     "4c9e47790612018bcc3461d8c847c342563579da9431a6c8e62b11d22ad05740",
     "4ce19d55ef8d00257d7ae5911a7b5c1d5560a1148bf461a8ea51e4f3d9a1bb36",
     "4de274f03f03a1e2468cc65cacaf839a153f264149f1c70d867f5df6c6d01ca8",
+    "5e6d6c4bccc557192b7fcd7f6fadd554326d5921031d55cc488143266b4359f8",
     "5fb69ac85a2583d509b8e29571cd7adc39b41a4b5ed8ada54a888ee1cd51aea5",
     "5fd62d98117352b060367874af8dc579406e5088289728007bf2328f64e0c1fc",
     "71061274708443b7c30ef386852b21c9022e7ba255f6be94deb05125aec15aa3",
@@ -2667,7 +2668,6 @@
     "f7396d77ce1f5f4183f1314f94f32f6a52d67d12ac5a9c361c8c493423467393",
     "f81415bce70c1c8bab9a4b1c4234835aff811c5b244360915ad955c4b43bf4bc",
     "fb939408ad20e98ba0338f9da276db1bd8279063f337a90cae11261b3ad65452",
-    "fd3bcf67af355afca65678abc45ce695c788681d7aa9bc1e6523379eadf4161c",
     "fec589fce3147d5aaecfe7014e8c729a9dd5a602555db8ad51f5637b408a2ad3"
    ]
   },
@@ -2726,18 +2726,18 @@
    ]
   },
   {
-   "id": "6c8f87999538e8a53f1a2b9e4c0ecf8f342becff9b84e8e296f12670a9cc826e",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.26/6c8f87999538e8a53f1a2b9e4c0ecf8f342becff9b84e8e296f12670a9cc826e.aar",
-   "bytes": 544735,
-   "sha256": "4cf6b6a31bfa4ef980c66a277c6928bc46514a7a86b3f20984673e5f47b72f2c",
+   "id": "403c37574c0be61e8c73e9000ad8f1bfd135f1b59d2d61ab63a5dcd311e6da8e",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/403c37574c0be61e8c73e9000ad8f1bfd135f1b59d2d61ab63a5dcd311e6da8e.aar",
+   "bytes": 545021,
+   "sha256": "1f23cfd148aee5b447ae0ea49b3630634dedd3de5b566cff0f08e5d43486f796",
    "contains": [
     "0259f58bded4664215c807c8b0d64a492de67d7e898009e94bde4eaea0da4198",
     "0b06c54dde493cdb16e5868298dbc1a6d0e8aa2f883ad22ad0b7e8a99a694443",
     "0d55018e8cb7f6630f176a495da76d03222d8740830c791def5eb5d88d07bdc4",
-    "10536597c20e521df9e1d96d27da492e0050a1c6549aef656a72cff01ef8892f",
     "1f8e5342eb9f94cbe25728a57ab3857ac3dbbd6507628514d43b603c1e00edbf",
     "2119db562df8f320e8863588de3d34031bd7a95a45539d2c867cfe94d2f4ee60",
     "23a56b0008ca1c20f79e5f8423f28d2f8b3141fb92b90020cb4e41fb7207dca6",
+    "298c116c45809e1ce9a34c4fa3e134b3fd8a7bbef6c455ae5983f30fa1122a45",
     "37ff065bede08ca9a0fe5a723affddc7f79d7867d841e8f7aba4e3777b6e1050",
     "3c971c64eb5a58144572d119a238846ec2e8a2427b198b48215fc6518e7f76e4",
     "4377ea7523c6b00e379bd0bf3e94429b9e1c8a8399085330ce37f1b1c22683ff",
@@ -2748,15 +2748,15 @@
     "828a8bbe68aa4915599eb2ccb99379657ae507f0d9de45809f3eaa3cb13bc3bb",
     "8523499fc36b245b2f56119a0296a40310f97fdc2a3828df1e4b069fe18aa954",
     "85e20a21dd66e7b1ec08baf0bff85cb5313537805607bd1ca7de85ec0dcafc13",
-    "878ab0e2e7b8237e1fac5fd6a669ee5b9e927d30c90311e98d0540e2307576a9",
     "895841b609c6b61c4bac331eae6d05bb67f81d1710a55dd7d089a983792a9997",
     "9b11a21db629c1eeb10251686e678d443b0aa6117824e3ca45ae3842359a2553",
     "ac4ccb1e4e48edd4e32d7937af1ede4cb1022c485464ad3a6fdcba1f7ef56e6d",
     "bc7068acaa4f40165020e7b89e564203c0b8eefd558fd4db46ffca83e6a23e32",
     "c5186b372cdb019d61d3b313535d4e1d462772530c5d198c522a78d63dfba37d",
+    "c52f1025eb786503ab0ca9bad01d62dce303313711edf0bd6775c0226340ca07",
     "cd473aac00b64c220dce9219cb757e18382865109818e243b592629508318495",
-    "d209188ed9482bf76445bc2b25f5e5d094204b94f842f1f5bd7a2f3598bb2bb9",
     "d4e6abd1b1c2c985f3f3d172fb7a21bdf83800ff61180b8bfe0aa8b7d75a5b45",
+    "d54bf9ed8440dbb62aa56495328298de3062b2e2847607ab95ecca37d0f1ab73",
     "d71141da2ce45fb4315361a69aad48d59a82f3076e6bdcf5ec031414d7789297",
     "e867cbea5eceba8d0c5937dbfb32f167c80b3f110b69d3703e97a3a3714472e3"
    ]
@@ -2866,6 +2866,16 @@
    ]
   },
   {
+   "id": "9e2bd2166e287506f442cb5f68ed68c4b35b2c0df69e15f42914e8eb75c32275",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/9e2bd2166e287506f442cb5f68ed68c4b35b2c0df69e15f42914e8eb75c32275.aar",
+   "bytes": 33546,
+   "sha256": "bb6afc7ab994aefc83ca12cf64d42a085977e4cefef944ad5d7639ed4ec3a119",
+   "contains": [
+    "038299b1065dec6632438709f50fecc1facb63fd19d1b573f124af9aef07dc84",
+    "b2dc95128f5eb6b10587ebd2828e0f946eee9a230547edbd95d750a0676a0e7a"
+   ]
+  },
+  {
    "id": "536b273bbc733ff48e6f575c9a7ac2c3f2fdb0c64268edc56b19dfcbcd912ab4",
    "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.26/536b273bbc733ff48e6f575c9a7ac2c3f2fdb0c64268edc56b19dfcbcd912ab4.aar",
    "bytes": 55852,
@@ -2900,10 +2910,10 @@
    ]
   },
   {
-   "id": "08b70aa8f2f31baf0715fb851870e92dc53d63c0e3058b0db90447cf7751534a",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.26/08b70aa8f2f31baf0715fb851870e92dc53d63c0e3058b0db90447cf7751534a.aar",
-   "bytes": 11751528,
-   "sha256": "27d1e6146c955c319f4a24d967b4211d532497ee937bd9c2f40efe2848a57abc",
+   "id": "dacc137cd0ee4777a0a74e1cea0c12440fd0d5001e456088c3e6d510d1a15ba8",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/dacc137cd0ee4777a0a74e1cea0c12440fd0d5001e456088c3e6d510d1a15ba8.aar",
+   "bytes": 11751922,
+   "sha256": "c970a0da65b30103297bf096b2183fd4f651c4c74ee271a8fa93e998c2809db0",
    "contains": [
     "04643a4443a9ea668144959e056ce20f3ef61b72b1bc9c6965bb5229c05fabcf",
     "082740dce06bd07749273d8c68639eee68a0b0685f6d32b0bf5d34449f2cddce",
@@ -2912,7 +2922,6 @@
     "0987012d4e4faabe81773597a78a1f8d9138aa6737b39c0ba6954ce06035cf9f",
     "09fc0db78927a772fd04789e5e56e6bdcdff2996aa2202c7cd6448020ea39d03",
     "0c8cdec9bf0faa8191fa8f82b42f1ac46c6226d06dc20b119ae84ddf465a2cd5",
-    "10e2672d3f58448579af0d37e770576254e5371694482386de6d6e82c57132ed",
     "112f1c0e1a9bc3cfc6ad0efdc5f0458ba4084ca152d1afd712074a354108e554",
     "1956af7f2dfaadfe793fa84ac1a74523217e19b8126407a783d9a2f3201d3759",
     "1a2100f46fc106aabebd444a29b75cbc2085d70ee2bae320f6b983c3a8b727ad",
@@ -2968,6 +2977,7 @@
     "907d8357384bef7422163fe91bd58a9fa3755daeb1cfa8b0352db3cbba71acba",
     "91405698c0f787abf4c612bfacc0f44d64f6f245dbcc630624dfb2f60718e25e",
     "92d50d0d6deb55ea9709a93043b345f54e72faa088447578ad620cec61d55193",
+    "93666c4146a663c73198e3dd4a1be9cd2fb7e0bfc5cc270698fddaf854cf9218",
     "93b27fae3b84c6ed244eddd525d2785730a65c40a4c53ce42ce7b98c1d84b034",
     "946d7fe96429f0466ec371a49e874d052efafc54ad4fb162e623d85ce6619a1b",
     "95959286daa23844fe2614e03f7022abb87b784766727c892a110d63d51a59fb",
@@ -3010,33 +3020,33 @@
    ]
   },
   {
-   "id": "4ce0bb6435d083faf9ee62a25a3874a898b2725c6d345f9f95808bec22e4020c",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.11/4ce0bb6435d083faf9ee62a25a3874a898b2725c6d345f9f95808bec22e4020c.aar",
-   "bytes": 608634,
-   "sha256": "60774d3312f145a92ea33aaaa12bf394bbb27432a9734550bb2e0e9624b2d884",
+   "id": "e0d59260fa9989ee1281564aeeaaabca07eb64bfe8988b5c1c3eda6b46ff469d",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/e0d59260fa9989ee1281564aeeaaabca07eb64bfe8988b5c1c3eda6b46ff469d.aar",
+   "bytes": 608619,
+   "sha256": "4a2d74c8e6dbe32f73ab3be1f0eadc146db2a4f7a3896053284c1255469a945b",
    "contains": [
     "04c1347dfc9c4916437e5699a76a8ef11397c5cdb325487eb9b3c770464f7f27",
     "06fdf8cc238d3bd299ed3022c143c7efa919c668fff76d3a3eb65439e090a005",
     "1cde6cc66fc15e838b0cd86ade85fcf78b6b24c7b62e34f5cceff4f42f50566b",
     "4690298817b3a517333854fd49f169c477f3258070ae59c0b3c00c1a43c0ed21",
-    "9d069649924d4eb9e933f1b84888684f816965e00108124233b487d0e192e303",
     "a578f95f16b3853afb25a749ae4d18d8722821741cdf4bc73b3f029cfc50a37f",
+    "b35ca521a14a6570a82fd8a9c320a705cf02addc4a104c93341b33f49c13fa1e",
     "b6d1897d76ed4d77df93c5cc7ee8e29eb71242bb320de7d0e9a72a869698b215",
-    "b929867f048656e62ac97146f5f3f9c00b36506d3586ae005d52dccc09fad868",
     "b9ab68bd59707254621a7a2e70daa653ac9da40a14e7207baa365f76069e2e47",
+    "e62c0fd943a0ea70f61113af4bb6d7e475b4767c76791762bf93bb8a725055ef",
     "feb75d5f6cca54b73d50ccc430b6620f57a6298fe666fd2b9335ef6babf50298"
    ]
   },
   {
-   "id": "eb92a5795165170d35482eb64ef8fc22d58456f6de14ea9bc8a1b94a35d09470",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.26/eb92a5795165170d35482eb64ef8fc22d58456f6de14ea9bc8a1b94a35d09470.aar",
-   "bytes": 326999,
-   "sha256": "500991efd83bba4c35c72b9b74de1f2f14c18352d05a9a8343cdc1ca73f03a8c",
+   "id": "7ba838133a4f089ea73d3ad9a612016012d3eb62d75976700e2af846fd0bbfd1",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/7ba838133a4f089ea73d3ad9a612016012d3eb62d75976700e2af846fd0bbfd1.aar",
+   "bytes": 326964,
+   "sha256": "da573daaff30811bc7ce190f69e790c9e5d0750fa4a0f51f4141bdb069a9d743",
    "contains": [
     "05648724ab025894bf465b617c032c70bdd8670b6872035570ecb1b604eb9f1b",
     "06a2fe9011f9ca1340fc37f527401280397afa98dfbf193ee5c0de028e8c017a",
-    "096e1f9398be61bff0dfccea47234d77aaa00540452393dc3a1d333aced34849",
     "0d365c6b21db163fa100a69b0d214d4e5f6fd49f9abd07343d4dcc844b2b464e",
+    "0f3c6992989587dc6f2c53cd871f402be0c5c59c74baff8db6935abd46ce4223",
     "136302a27ed996b895b1e0c1764bfc047e91a9c8bc0e3fae4f47c349672dc4c0",
     "14ff03e4532b7584f27172d419e332b6070099e07f951c6f6b15bf23aaa2c07f",
     "1525d777b8229e8328c65c121426232481daa9b5f7f9331329e72984e7aa4d16",
@@ -3054,6 +3064,7 @@
     "4ac7f8cbaf557b74c4c323383b0350c5183735fa5f95b93f9848b02196f908d8",
     "4dab347732c748bbd4ea246cbbc2ea3a6a9453880cdc65e5d25d827a699a5302",
     "4f8b89a9e87b2778bf3ebeea0f93352d55d89f8cc89c10f39929f01dceaff593",
+    "5115da24764251e408bbd0c50b24566f81fee552bb4c1c17be7a08b1cf7775d3",
     "51474f1acd5c3a32fa74af376d2b0ddd06a0bc7e091515c586a8a4f879e6dbce",
     "534c5fadd1ae66ba3db7509f9242612d548585b15b4249e45d1f8d0a61995e93",
     "55b7938d0754ec4ddc3c28e88825a6478f0108bd83b0160151d8229311900c06",
@@ -3066,7 +3077,6 @@
     "849bfffb9c0584dcfef9feb102db30385cfd43b0385a912c8ec150883ddcce32",
     "991033a671d89f1534c7861a5fcfcf8e1c0aa597de9f334a70336663d2feeb03",
     "997bca929bc30bfa9ad4f8c74c68fbdf086ae864477b32a02bcd2444ce55dbfb",
-    "9f7ec21f66437df000f33d08e60f8d39201f68ca13cf7b7b519ef5169968247b",
     "a736806f52fa86f78f7f8df3938ebeff2919d7ce0a6e9ed3c8dd2ca13e9edd0d",
     "a76e18f2777c1d6ffdac93124e17520667c8d06a19dc259a4e0e0a719b04291a",
     "a95505a177fb39d1a896bed1c7b77292b33d6cb0c984047fbf26901e849a75c9",
@@ -3079,8 +3089,8 @@
     "cb98f241bd6ad55623e1682039b6947b157db814e94c917815a01db928e55728",
     "cf6a60863788b22ef574173781466101624cd555f1d0eae2247065b73e5c42fd",
     "d1a4c423fbdf94af128e9631b7bce486b57547e79857abe737fb4d01af7c3845",
-    "d28b962260b24f1db114d648809cf849e640b988b9dcc49a46f5c43ce9179000",
     "e1736a3726a7beb6b35269090d2165b581b46772ae5b23503256fcef1ae30bc2",
+    "e9f4fa4a0d5832aa503cdb8809c3fc8f23b9548d8ab75628993ba5d29ef1cd4d",
     "ec85457adc1c0d94c20687da50da09a7fda7202008439a43a44a98fef20d06de",
     "f387b81b617c1f2078d6b3e11cba34a74f9d7f5d90bfaf219921d079fd6400d9",
     "f48719c7b31abdebb2482e714e970be2e2650f3092a40a423cd0478c851b6c96",
@@ -3132,13 +3142,13 @@
    ]
   },
   {
-   "id": "cbca320b620a8cedad64a8fa4fd329b77ad5c4cb38e9da1652265efc408061a7",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/cbca320b620a8cedad64a8fa4fd329b77ad5c4cb38e9da1652265efc408061a7.aar",
-   "bytes": 37031,
-   "sha256": "2e9538c95783606a2f81a0ac56f08a7bb450e886d5f171b01ebd7df28432aaf1",
+   "id": "f72a765ab4d437145d43d22ffba370e9f85c7bceb243807ed28e80a6678559a4",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/f72a765ab4d437145d43d22ffba370e9f85c7bceb243807ed28e80a6678559a4.aar",
+   "bytes": 37043,
+   "sha256": "68ad3a53edc48c2d9f467fa43697b31ddc23a48c48cc56592a70512e8798c2e6",
    "contains": [
     "059c1047cb6e3aae794e0f637f04cfdc8e1d0c4012ab95423a124c9ba27aa5fe",
-    "cbdd5e4cfdd6f4a6bf7b11e0d61b7f8100076719ef2ac345c261d514ffb58f6b"
+    "327d57baf956aba375c301065860a2ab13f1f9e9f6a9bbd0ca7554f4b99c2aa7"
    ]
   },
   {
@@ -3254,13 +3264,13 @@
    ]
   },
   {
-   "id": "082e7efab4442434c42e5a0ce0e61633ebf1b70735dba39d2153e4a64d02b7bd",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/082e7efab4442434c42e5a0ce0e61633ebf1b70735dba39d2153e4a64d02b7bd.aar",
-   "bytes": 27896,
-   "sha256": "8d26dbccb7b09f1fdb5850c27ea51650bc2f0f90887f33241154895f4a564a0d",
+   "id": "057d43de7061c9d0cba3013145908f85bf9d16fc26580254bda86d874b65bef7",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/057d43de7061c9d0cba3013145908f85bf9d16fc26580254bda86d874b65bef7.aar",
+   "bytes": 27908,
+   "sha256": "c3317f6b25f6dc7fca4d65c80e22d3b33753bee2c0b0713d9d11614254c76dfa",
    "contains": [
     "05f7dae1f7102691162d99a7e9572747512b831c3228a9c523ce0f9062025526",
-    "1b57ef8c426267d69405d9977c4f7ceecd12dc98a45fb98be665bd1c92820601"
+    "e8c688434d98dd61adeb1ae0a1ac0ec3864d9bfd0155513631a2611df6d679e2"
    ]
   },
   {
@@ -3350,10 +3360,10 @@
    ]
   },
   {
-   "id": "eab5c60a38b5850ce2bced35e6e961c27dce898252e4e52e6acec33eb1bf1b5b",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.26/eab5c60a38b5850ce2bced35e6e961c27dce898252e4e52e6acec33eb1bf1b5b.aar",
-   "bytes": 735426,
-   "sha256": "5efafa4965c4c2f7a37243a9aa1d270a35d131d32761893f5b7ef9eab8b518c3",
+   "id": "0fb158083ee33e3257ebd3e7c9d0af75aef75b05e3a897927c2106db0825bb49",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/0fb158083ee33e3257ebd3e7c9d0af75aef75b05e3a897927c2106db0825bb49.aar",
+   "bytes": 735347,
+   "sha256": "fb75213ad707cd32e3be6c052c46cde756cfe663453ecc9d187aa34aef748c43",
    "contains": [
     "06dfb37158cb89f18f7dafe9a738e7cb79088a501a1cb9c843ad0580d5d4e5d0",
     "070fbbacbeb022dd3a390ff707167a1f0bd7528fd4f440b9979163b624114d10",
@@ -3373,10 +3383,10 @@
     "28902c0fd3bccaff1ad7228d66bec4ea08bf75bb6a1af1e8414942983e4a66b4",
     "291d57c0ba10dc64b2c5f8a1081cb9dc0db9cb2a503dcbfe1bff056e1b44ea68",
     "2a91533f8e9f33e9b1b3ede3d7c559a6e7b7094e036d8feccf25206e033b891d",
-    "2b6e2409fbd14d5fa92647c4abf15223ccffc442ae0441d56d60671529c19a97",
     "2d67464d144b3e8de8e6341ee2343a0b66543298f9c8512d9bd4728a953d5e19",
     "37507efe927b34c987a7faf46e72a20fcab298f36d35de1225e53777a447c54a",
     "3778c1151c8b01f58633dc27dfa6c8467c959356f8e3359ff36d35a46cebcfd2",
+    "37ae2976f6fafba6552aeb2440ac805249d14f4ace1fcb0f3a7df4917ba914e2",
     "3940219ad07f9118bf61eced9a6a267b2720d6299c8e9d354b4c7ef6bb13d9c4",
     "3d774e56ebb832445537dc993bae3e3d2f520eb022b64324ffdfca268517797b",
     "3e24f453f72b8602a807f494073216daa62ac4c1b4c3d78e65d771196e3cf338",
@@ -3386,7 +3396,6 @@
     "47778774dd737fc9aa7751dab2d064d892ee0de41ec52cbd7b7956b6bb670a28",
     "4ec7ffda9041c56cbbe033ea643707da2e5fb4d425c9d2af7291541e74a6af52",
     "519b02e01ea7844b56994f053e67065107650b6b6706b9f5e57674166540d9e5",
-    "52f3026dc034cfd312fb590bd6bd710bc191f91451935c3361b6c8781962c86c",
     "56efb0a225d97caae1ae92345945570f400465cec8ff16b2cadee9871c84de00",
     "58275eb435ffdc15af3378017521d1a9f7f288088141374f49f8b0fbed203896",
     "5897760d5e5588e4be9c0d891eec7133ad64b9b80cda267f6de99da8358afd57",
@@ -3405,10 +3414,11 @@
     "6ae5222fa07982448d05893572823faa218c1509a29fc9749b58766c24f71aa6",
     "6bb5f61a1695400d708495defe05c10b95b3b5100981e3a3bd2f32c49679fd42",
     "6cbc6eeca47b521c4491abd11ec19d863469439cfab7ce19b9a12751c718f9e3",
+    "6e11dc513b6464528b56c24cce56faf8ff1022e49f870dcbb2dac252722f1bc6",
     "74167b63245918d6e33606da5f7f883c7a1867b6f501fee35016dfb3c3ec2c8f",
-    "779bc759656b299cf533d5fa17a3a90018ee217b260e408b3d5f50fb093f1ab0",
     "79d401ee569df80895406ac5b5b4033071698b062092d8f8a2e75b53e4d0200e",
     "80ea045152dcd89cd8e2159cfb72f138ce67233ad2cc586feac676099a2c9609",
+    "810b2e467f466e27c9a3519e8252ba74c88ce0a66c5b5bc628760242282d6edc",
     "89bae78077b2710a6864d92ba2829c92d59a93349b1a592b8dc9210aed3b139e",
     "89f3c5fd5a14b507c47e4a15fb4a30d9c5ab0f39d0af089e84a249bd84fd861a",
     "8bebed00a0c23637ace14cf53b6a6874e3f6d37983f40a5eddaaed1183abb82a",
@@ -3427,7 +3437,6 @@
     "a3c12923d415be4f5b66b72d4505135a0f3e4ef8a6d52fbf24bfb4f7a1a4938b",
     "a695527012d5d91fdeb6b406fdbc807f68f3ad16467142ea32491338032d9c43",
     "a6aa1a28a5dccd6736d735b212b3fa1e94ddba3b89a46290eb036fc6d0753db3",
-    "a8c384cccc526120fb9bb00e6a53d93052ad3462b51f188cb4942f068704c2ab",
     "a92d5d65316a4a41d5c46c37b5ac2c24b2c22fa96025af43148bf385ecdad741",
     "a9f2e9282c1b57eb9395d0184232d27625729177a74d3b5b065f72a083a0e0cf",
     "abd9d4543ee04cbd01c2b8c1427e9914b2f9cf032b2ce88df1efef6866d67e5a",
@@ -3449,6 +3458,7 @@
     "d2e420b4e4b801e1b51b11d08b7d398033c3808023dfc3827c12b4aaee9fb84d",
     "d2faaeac94b64cd598999cf1b95b643581e173d1bf05c0bff3b248e8921b252b",
     "d6979b9b1ed8c263d29388906a33ce86755855cbe792cf18f0bde63722bdb676",
+    "d79dc8d898628c39ecd7697cf55bf7fbb30f0fa9c42c2128ba5033e486a4c572",
     "debeed494918508f57cd4e1351e5a1dc1b12e987cbbdf4926478ffbb1aefff9e",
     "e07070481233ac9a5582e0b77d5d7458955d0289fe20d5d01310ae2f31252e8d",
     "ea7a02c2569d29d6d9e7721d29ec36728328cfa8a259f49c68558ec3103e71e9",
@@ -3492,14 +3502,15 @@
    ]
   },
   {
-   "id": "d52be70bbabc5acdef1427777e6508aa0215e6002ca1c74fd9837be508512336",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.26/d52be70bbabc5acdef1427777e6508aa0215e6002ca1c74fd9837be508512336.aar",
-   "bytes": 474940,
-   "sha256": "0cf090823573dac3bfeaea5d8732693c6f96b14bff46b9c3b02b91714dbc75b4",
+   "id": "5bdad88f31662a1f37e9aa7f0cd54f0594a4077e9d7239e2d6b7b7c401110b89",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/5bdad88f31662a1f37e9aa7f0cd54f0594a4077e9d7239e2d6b7b7c401110b89.aar",
+   "bytes": 474898,
+   "sha256": "362da0f9d635aad2457354a35920f2a1c6466f5077a313fc1d1760afc23b8835",
    "contains": [
     "06fbc56987c2e090ebb011fc8c395e1a8cb3866f3cf2d28bb079ad5722a0fdad",
     "104e001c8d657a71045416de9dfc1859d659795a70f8d6a1be5f1729a8a304d5",
     "1ebf5b4f0551a7d04df2c1dc2e6150e2ae654ed9d4f256cdc174fac847f0ffe2",
+    "1f90e4245d584b4e79b9b281a5ec9faff6b8e2590e8f53e6dbf8197526caf93e",
     "2039255f17d6336fec731e58ba80ace0dff46dbd0b3b2cd694644dc4b103ac39",
     "23f136d332fff56b9d3abbb3473a68f2d4ba602dfb8f0be4c35e5c443d53747c",
     "44b400f36cafe85995bd551185c50fd0a72686a312b00321d6046f297d12850c",
@@ -3508,7 +3519,6 @@
     "592c95d2ba881a3b0f231f54b3fb29722b1affcf1ca111ece19f93d4a5e4a3a0",
     "681d7ba40c94bdb95c7e3cc3bdf2980787aea16ffcf02253c4c7a122c525d101",
     "6d81ced6f95439ed08cc31f541a56747248a002d5c9745ce4ffe919a8ace016c",
-    "78b1fd1d482bd9e065e4a55b1d4505394fd572e222ce14093c5e5cf9c7b42a69",
     "86f63a42d77092f55c541ad6ba83502ca7cc9f94d25efedfa98657343d022213",
     "87e9503362c1992639ef1c59c614ab8a57b3a5b95cd6f7466582bf44bf1d9e96",
     "89a3ef00abf1f14e8d1d7747ece915d7779d02391aac1ef143a4542a598d038a",
@@ -3552,10 +3562,10 @@
    ]
   },
   {
-   "id": "74f2240b0e73ecf463c2ff2244d2f238efce873e7e1d69b05df765cb4924dec6",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.26/74f2240b0e73ecf463c2ff2244d2f238efce873e7e1d69b05df765cb4924dec6.aar",
-   "bytes": 824190,
-   "sha256": "d054a897fc808f053b391c0389c111744f5cffb657fcf5cf687d4a6e98ce2bf2",
+   "id": "9b9b401d61da66ec6db560461fa0902145eb5bfae76898af802f809dd074609a",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/9b9b401d61da66ec6db560461fa0902145eb5bfae76898af802f809dd074609a.aar",
+   "bytes": 824022,
+   "sha256": "e86614ae092a3b0046f3e201ef3f60608be69dafb469a8485ce5f4f5eb908746",
    "contains": [
     "0729e3f1878f7ce346b52baa43220cc8694bfea080f64c1e16fcba30862c8ca1",
     "0dd45b8e9362182b57f9bfa3e9ef65cfb92a46fd376717697f076caba1e5f2d6",
@@ -3571,12 +3581,12 @@
     "4ee3b608360e40abf0cb71f32fa298799c62631c2be04952554336bd2442f286",
     "5c21e69e4f5230fd05b3b882122cab8cda6bc1cbd01e381151ce01ce1f340db2",
     "5c78508bc70caf549c564e5900ea3ffbfcfee057bad85547a861f040836533b5",
-    "5d2957e1e0ad82922f14c0d39bd8e4cde91bb37255dfeddd4d048d1a5e20940a",
     "60f9248bb057f25e225483501affd8db1fc1a1ce4097400f9a5173f14b1b88bd",
     "713b5a006c19d2221c14ca7d9d7393b68b65dd5f3c58f624162181fb7d98e6eb",
     "79ba20f900e6c0a16dce174590842e031fa2ec88bd7112156b9011e06055b4a2",
     "7ba94184472b9d0962f8476e61e32dfb10bd6a8b665ff1319ef2d696b7aadb88",
     "7ea8c64fd9f534adeb70a24b1f11d239696c91173c7e097b919dc4209ae88dc7",
+    "9157d583cad4f86abd08417c646f1b5585571c0fe5de294ff6381fb4a44b7278",
     "91cc3780ce1ec91893c918bbd050f1a97fb6e8eadf80bd9754068da5f46679dd",
     "973cd0ee1c52123bc0feec2f64feb4d388eb187dd0c3eec2b3f1a2793028c1aa",
     "9a4d0225c7881f5a4e7337f8df81f9bd4057b5d65b96d706431fbfbcb86601c7",
@@ -3744,24 +3754,14 @@
    ]
   },
   {
-   "id": "f92aeefbcef39af4479173d46253090db397ad23d2835373aa6807b8384889b3",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/f92aeefbcef39af4479173d46253090db397ad23d2835373aa6807b8384889b3.aar",
-   "bytes": 27687,
-   "sha256": "6075fc51d3ba6a4a4ac35d052800c4305741bd5dbc8f59a107526352f4d63437",
-   "contains": [
-    "0a3684331e8e9b387afbbd78d00f5c8760568953462919394ed11f5be3a78d83",
-    "86c4d820812e0fff6f536f807ff630ef73c2c9cb2e8cf4dd5f67ee14a38f8067"
-   ]
-  },
-  {
-   "id": "f5514f31dfa121df026baa83b1d3971e9730d336e3261978223101e4bdb6b8d4",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.11/f5514f31dfa121df026baa83b1d3971e9730d336e3261978223101e4bdb6b8d4.aar",
-   "bytes": 1707612,
-   "sha256": "5b11f60fa18be0f4e71e0eb09209b344b4f1f21a0b3ff54eb3431de9344f2e0f",
+   "id": "da07fa3637df1b58300b17d5ab9aa51319a99c1492f3fc3cc0ce7421e36b506c",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/da07fa3637df1b58300b17d5ab9aa51319a99c1492f3fc3cc0ce7421e36b506c.aar",
+   "bytes": 1707655,
+   "sha256": "5c4966f766009cd5682257e292728d8308ffb85e785cc03a55d01a61dbe938a6",
    "contains": [
     "0a4dbad2cc3cf28001cccd10203c7ef1c69ed5ee490ed545e30452cd9514ed38",
-    "198cbe0259aa6b2d5c387f0b81b663218276cfa0b2ed29f084e5a5e950021990",
     "3fb8188c8ced43b23e1271c37434348246a97d5c27c9a6261236ce938b9b238c",
+    "46518292a040fa7b0988b4bbbfac48c209c782ba1d3df501b90a6f8e073387b9",
     "544b588ea7badea907b3ef06a164b01927e15efe16c7088c55639670d039ac33",
     "58070d48658d1ac1f2c31cc3146cc2cd49e0e6bb77b27373bd7465893e297804",
     "718d6eb9b28fadc746dc2dc76c65053bb851672432a44568085ad0f83f902006",
@@ -3771,6 +3771,16 @@
     "a83aecd98868972a3eb35736489d5116ba4ccd711533dac272f4bfbf35f63eac",
     "c8a48262648cba6e7fe756a922c2a79439c1c651a3235840b42b2d09a7e610c0",
     "d58145f400f2a7a93fc68dce685fb70f0c460a0574d7d4d3b3926b2f70baedf5"
+   ]
+  },
+  {
+   "id": "8059792a4533470cd685332a53b9386d9b0e7e33e067574bfd8da828a693a62e",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/8059792a4533470cd685332a53b9386d9b0e7e33e067574bfd8da828a693a62e.aar",
+   "bytes": 25828,
+   "sha256": "cc977616562af8547d302bdefba4fa62d438af9d599574219489f20b8ffb859e",
+   "contains": [
+    "0a9a4ca0420fdf7c5536770142adb9d5e1768bfbb5d23b18384ba4a3fcdea9c1",
+    "d8b6726f04804cfb8cb830bef6f3d16095288ca40b5ce83ea78d8c1d6e4ebcf8"
    ]
   },
   {
@@ -4070,13 +4080,12 @@
    ]
   },
   {
-   "id": "6530b1c3f976969a74a38ec14ac762c087d2726e187995b85297528462f9f4e3",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.26/6530b1c3f976969a74a38ec14ac762c087d2726e187995b85297528462f9f4e3.aar",
-   "bytes": 160056,
-   "sha256": "927a59a67485c32c949ed6d77bd2b010be9af4823b52227efa281b2596b18786",
+   "id": "542ec97878bc85fc0c96fbc9f7507991c1f8bfff299c270071c52831593156ef",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/542ec97878bc85fc0c96fbc9f7507991c1f8bfff299c270071c52831593156ef.aar",
+   "bytes": 159990,
+   "sha256": "64c6640d38d15006ca4ab7e0290dc82c07e93cd8b81e58f334f2ba5f0a13882c",
    "contains": [
     "0db5ae0f701c670528dfdd3d31c6d02265e3f0178a162821ca8795d99a448f84",
-    "162fd4ac9b02d8468a23f67bbd24e6af6271c6461b57649a5c617fa8fa95f0d2",
     "299a9cc335e06cddd9bc1147902b2f810cf6d49ede97943b8bf27916ec323865",
     "4062f6159d0c3ecac3461fa109287dd26ba4194a0db3d3fe503686dba9e82072",
     "4eb40f3523dc7fe46b9dcb878a43963d46f7623666d50860459d492c9608c6a3",
@@ -4090,10 +4099,11 @@
     "96315519b644cf7e789a461a325c64b2cc86660dc43c59c0d87c0afcc6641685",
     "9b643400529be6e2f328b68941f5616bc8351d3d31da387645a42724200f4b8b",
     "a4ddc62fd3f6235eea667d57d3229d185c57622c087edf40466df127f91c90aa",
+    "a5ca65d6905dc1b8b34b42b640db02ec2fed30e2e0b5c29ff775d50b42d4646f",
     "a6317ddbb1ac89522ee7500d83c68d54ca3562232a559131179b1aceff7552f1",
-    "dcf64d4655fb1d0a5f28b8971b2b2f55c6697306242cb9f317d2a08ee514a497",
+    "b9bfce9f42b352a87b303a2b44b71337b27de6451b6b685c429bdc9b14434ef8",
     "e05a794b3f4bcf40c94a4b15e47510b61b79af5c0ab8186c124100c0ba67694a",
-    "f5dbb269dc42b41c6d933a74702fb9449ab08171b67d109a80a8764d41532845",
+    "e58f66c2968e28573a5791b33820ad044ed85a0afabaf4647eb63a17eb7cb42e",
     "fa6a47acdcb524d183502075eaecf234cfbfccc25cfb8873631275d6fc68f439"
    ]
   },
@@ -4111,16 +4121,6 @@
     "ac599679f720b73f2679f8e57ccdbb8929d15833005c5f29d44156e8237e8479",
     "bc685c6d9698929b2225e267c44af1849879096be3c40a2408bf44e74a52d435",
     "f800b6a3df156638a67e637e43c1f4a3e028a5a2daaecb6efc2e57fb672e6c91"
-   ]
-  },
-  {
-   "id": "13534a4c3a77fed0d8e0e1bfcc4f571a143706cbf9f173e29f5c3249e2291408",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/13534a4c3a77fed0d8e0e1bfcc4f571a143706cbf9f173e29f5c3249e2291408.aar",
-   "bytes": 15418,
-   "sha256": "791e9761fed9469e91f0ae9e696deac97547cdd72bb6c1a5ce41f4d84460f6d4",
-   "contains": [
-    "0e580182feca6e4648fa5c1c79536c593c628dff6db13b1a4c7b826793128cb3",
-    "1bfabae7fb8dd2504f2be7700e42332840808fd108b39e2c1d0c4c5cdb70814f"
    ]
   },
   {
@@ -4180,30 +4180,48 @@
    ]
   },
   {
-   "id": "501d762a3536f520d569f02c77e4d965f0ec83c9a099d0f5a9d6770b1d3bdc58",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.26/501d762a3536f520d569f02c77e4d965f0ec83c9a099d0f5a9d6770b1d3bdc58.aar",
-   "bytes": 27986,
-   "sha256": "fa358d118b3e11043fc88dd10b575913f516e5d08c0b8b5620450539f14217a5",
+   "id": "96fc7e8151d67d5eb3dd97030358e5636d4bd93be54aa51c9f2c6c3e3d1456ec",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/96fc7e8151d67d5eb3dd97030358e5636d4bd93be54aa51c9f2c6c3e3d1456ec.aar",
+   "bytes": 20572,
+   "sha256": "8782e0573152e75c9290abc207b64ef7fe494ace3cb4c923033bc70fe6a7e311",
    "contains": [
-    "0fc0af9a8b38fae54860645982fee8665c8648e32c3cdfecdf9ba4f262b7cb05",
-    "bb3b3c96bc1307410a018f3d897d5d53e3a21e5c832b50e93449d15032ec02ad"
+    "0f82d859c8c5927c5b69ac912f91d12a48c9ce036ac2a4cb9476f5c3a45bc155",
+    "bc44af47d6d0f3dab89f43773eb51eb46b9db5c02454916e237c59af8eeaf366"
    ]
   },
   {
-   "id": "50d254bfc4ff97c740bf3be1160dd175a27a1231426b74d6a317fc22074675b7",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/50d254bfc4ff97c740bf3be1160dd175a27a1231426b74d6a317fc22074675b7.aar",
-   "bytes": 39871,
-   "sha256": "50406cdb715e50195ddb086281a6bacc23905a684181ffc386e7b03800719ffc",
+   "id": "86c6c550ce69638fc9ddd9435fe42bf5c311f952a3b542c329287301e81536b5",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/86c6c550ce69638fc9ddd9435fe42bf5c311f952a3b542c329287301e81536b5.aar",
+   "bytes": 39883,
+   "sha256": "dcab967b425d8fc5a7d0c959599242fa30530e2cc8d0596d391155015939b653",
    "contains": [
     "0fdc7c8a3c7ed5cf68c417bfb1aaab065b755b2819eb5cd82bc6c6f065bcc958",
-    "9d0910ddb28ac02bf3c50c5efd9abf9f94b86454db0c9cac35c00990c1cd36a7"
+    "c8d1c532a3e0102cb5d6e8b16b072895d788b3aa1ea60e0d8782122ddca78792"
    ]
   },
   {
-   "id": "5914be6364f4b6f946427030e827bb8235918b0196862d80d213bffbc7c1f0f3",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.26/5914be6364f4b6f946427030e827bb8235918b0196862d80d213bffbc7c1f0f3.aar",
-   "bytes": 202874,
-   "sha256": "0755b489f7c154873e651f572486ee38c7ef8f37efacf5dda729b4221cb9bd00",
+   "id": "52ae0af8821df65ececd766a2c0d98d6a8112d157b5df7ea6a210a2b5dcdcf3f",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/52ae0af8821df65ececd766a2c0d98d6a8112d157b5df7ea6a210a2b5dcdcf3f.aar",
+   "bytes": 140054,
+   "sha256": "be6f9f200f49a9297822ac0a2ecd1050ad001de092a88149267d23df0b3ac956",
+   "contains": [
+    "112f29050a4b982a47647cfd3abc1f5ea7a6f72164be9ce1e97ae56083094906",
+    "183fd26264afc3490b09e006ebc49b8b63608eae539a8bb0ada311b0ba02d64a",
+    "241784ee7e002678794564f5dde0ee4ec973fb4020b8847b52ec479635fde310",
+    "a62d86827770f08fed9bad76fc87fe2c7233c4620987e048e74fcee20c2e31a7",
+    "a683e7df40926c572d534b1e1ea4291842b639d32e023c9dc5c39f722827723c",
+    "abb1fc1f947ae63bad15e80fb578ba32d764316316a7baa9ce99628a1a2c647b",
+    "e3c8892585ba2006ba6f71c2065bde3988d6387d4a381f84826ea48043301576",
+    "e475fd9c9fc2caeb498c098f1d662a13d2127922f359acc5d4abee9bffdc57f3",
+    "f4a955ab159cec5358e4b565546946d9596f871a0b88df96f308b412134a7dc3",
+    "fe0fcb00c12bbc1c742695c43a5be01a885db25336116ab4fa59a84d248ff8ba"
+   ]
+  },
+  {
+   "id": "a25bb9b47a0ce92e2e6c63d718420122680a6b343f81bfbd1d0c5bfd3e5971f7",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/a25bb9b47a0ce92e2e6c63d718420122680a6b343f81bfbd1d0c5bfd3e5971f7.aar",
+   "bytes": 202836,
+   "sha256": "54d7c41400d3a0f604b8448b42d75d8b215ec135cb963500e6b6bfc33fa81fde",
    "contains": [
     "115912d177506dc3054fb399fe30a7bf635321a5af4ca84397dfa2a405f2d505",
     "232f34a98338967618de629686c0385988398b421f72d10fa9d7d09b749a4085",
@@ -4221,7 +4239,7 @@
     "7c00fe8ff57ad772a6e474fe0ce6acd4fd989f34627a77e33fcddede5e657743",
     "9182373b7c463136a46b7169eec0063f53d5632b6cb2c07f7efe0f890b5fe206",
     "93cf80bd41e74c25b8fe2fac74058c6c6611195052b278314cd4e286d38a61f1",
-    "99f273515a78bdcc731470aee9aeeff286d6fb78387db3f591023c5177fdd340",
+    "94eb5ead9dd8218caa28cd0486882e6246d4c6019b06738206c79b758d6d398c",
     "bcd857585d847a14ba42d093f8ef46a2e12e5799ad05234e46eb50ba4cfcc2fc",
     "c6497a49cac582e3a06c879d172c19060b650a18b98e814fb469c7d9647af65a",
     "cc655b19890d9b3dbf82ef17165c5a5ec3ae3304344c6acaba2d619cb583a97d",
@@ -4279,10 +4297,10 @@
    ]
   },
   {
-   "id": "825678349484f2e60aae19f8c0241c56affb314a6afb013b7162aa993b1cc10f",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.20/825678349484f2e60aae19f8c0241c56affb314a6afb013b7162aa993b1cc10f.aar",
-   "bytes": 7562225,
-   "sha256": "e4abe86b0eeaeed33773c5ad166c4fa56a2c3afaa170bf038d3738970ca75026",
+   "id": "90e7b7f9ce5de13947c9c0166be2fbb305c54d71ebc1477b2afa75b91644e241",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/90e7b7f9ce5de13947c9c0166be2fbb305c54d71ebc1477b2afa75b91644e241.aar",
+   "bytes": 7562227,
+   "sha256": "55d3b36c2fe524caaa45b7a4006d009dd674ccea142b0a11253358246ddca5df",
    "contains": [
     "12672b1bd07650d492944182ed9227847c3c9b223a4bf720413d9166b313413a",
     "1951fe210ec2b4bbf3f884b7c3af5a2da7752260e044e7cb0cf88b8de2946c42",
@@ -4299,10 +4317,10 @@
     "7107fe2173d835d0e51caa6d41885932ab6c69b727f3db0e5e7257fcea1d3e2d",
     "7a8283aadd8bb7df7a927572428065e6b2dd62365339c8faa925304b1f707450",
     "7b32efefdf95ce38a043799f0659853ddc00fbaa14d8c50f0aca16b9b8b405be",
+    "84adaec9e2ccc6438f43373cc71dca922d8ce27e06fc419f8d7852da8cb357bc",
     "90fd412b8373108c8d2a94fa5a54f85c9bd01990a4bfe0895126adb3781a0150",
     "98464b66da30996287c1c6e199cb21934af5de4122e166f77ec86456698dd089",
     "adf4f2b797079bcfa194b9a3e00695393118f9fdc56f3a620592e28e3f3c8f37",
-    "b6b9aecdb65316dba077493c5d530ae2645b79511bf5c323597a86a6a541acdb",
     "bdb398817483353e6a055c3e01f5329d4e37252d094a00f74b55694c6ef7f1ab",
     "bf121175fb99cc2f361155b837e52480226f26ddb15b8605a98f908483f50e2a",
     "c28c75607ed60cda79c44368506910720afc4c3b01c2fd23f89389e84dbe5277",
@@ -4337,6 +4355,16 @@
    ]
   },
   {
+   "id": "4f68236caf28dc6da8fabc8278c67b58bec684f42f6d3d9809b304b04aecd145",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/4f68236caf28dc6da8fabc8278c67b58bec684f42f6d3d9809b304b04aecd145.aar",
+   "bytes": 27998,
+   "sha256": "2b9fbb4145213aff363f464a24be1d280813ef361e788016ed353fe21e5d60be",
+   "contains": [
+    "150a97e5c5e3fde330e49d36f881a4f4f47f9341db8fe94e60e85fc2b8974505",
+    "bb3b3c96bc1307410a018f3d897d5d53e3a21e5c832b50e93449d15032ec02ad"
+   ]
+  },
+  {
    "id": "a33fce0c624c80890a513430651214ae4c264cd43a93ecc39921fb5eb3a2a207",
    "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.11/a33fce0c624c80890a513430651214ae4c264cd43a93ecc39921fb5eb3a2a207.aar",
    "bytes": 725847,
@@ -4354,16 +4382,6 @@
     "aeae08eff77a45c22457602b2285010343c3acb72791b42c6a14955d4e559a97",
     "f78ff0a9ab00a7149b9715927b1d4f3a8af5e0a55039c841875f181bf582b429",
     "f92e2b81625fab236a4d5174cc65337cfff4a60e60b0b2ccc689584f79b48437"
-   ]
-  },
-  {
-   "id": "f443000f4b5aa726b6eb7f96a88ff7384ba161e0e6e8e9b646d0ddadac03a78a",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/f443000f4b5aa726b6eb7f96a88ff7384ba161e0e6e8e9b646d0ddadac03a78a.aar",
-   "bytes": 24454,
-   "sha256": "f5bcd9f90bfb0b3d2a17a9bf273803cadf3f83f954aea415291b5c851640e04f",
-   "contains": [
-    "16ad78a9d14eabb11eb411dd7c8d744ad53cdf18fc77f8acb756b47368f28a3c",
-    "172ef03353d3d3c2c788f9e8caa242ec8fd8067ab5d53c149afa7ea256d9c104"
    ]
   },
   {
@@ -4385,13 +4403,13 @@
    ]
   },
   {
-   "id": "402e1d4fc928898d8f38e24f4391f40cbe007cf977096fdc796e4723bf22ddfc",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/402e1d4fc928898d8f38e24f4391f40cbe007cf977096fdc796e4723bf22ddfc.aar",
-   "bytes": 35149,
-   "sha256": "cc8637be2eca0a97c8a2148bf117deb87d3668363a70079572a6af7313748443",
+   "id": "e734632c514b82b7b96df5e4cb08f5e1d187606407545768f7f286265e9d7cf8",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/e734632c514b82b7b96df5e4cb08f5e1d187606407545768f7f286265e9d7cf8.aar",
+   "bytes": 24466,
+   "sha256": "389e08ee532e2cb8ce90d4f78edb7b33cb14924b40a7538c7f8c6a9fc22a991d",
    "contains": [
-    "179cf07be3b1d72b3377348e4346a1da65bbc53f7d563acdc00cd2da9a9e703e",
-    "eb222c5a8a5759239d9d6293ad5d1d8e611fb1e55105f8778de7ac2916983d43"
+    "172ef03353d3d3c2c788f9e8caa242ec8fd8067ab5d53c149afa7ea256d9c104",
+    "73b76d03143e04c9e84415bb0e70439cf042c21af928fa7fff92c56a3b046e74"
    ]
   },
   {
@@ -4418,24 +4436,6 @@
    ]
   },
   {
-   "id": "d048e41b9bc1e835311e0393bbe73504479bb567d05e3fcf12bf1f3b0d6e3632",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.32/d048e41b9bc1e835311e0393bbe73504479bb567d05e3fcf12bf1f3b0d6e3632.aar",
-   "bytes": 140066,
-   "sha256": "887a8f487f646ad7f002c0c8d6353fea6399f82081b936f4300ad4b61c76b35e",
-   "contains": [
-    "183fd26264afc3490b09e006ebc49b8b63608eae539a8bb0ada311b0ba02d64a",
-    "241784ee7e002678794564f5dde0ee4ec973fb4020b8847b52ec479635fde310",
-    "a62d86827770f08fed9bad76fc87fe2c7233c4620987e048e74fcee20c2e31a7",
-    "a683e7df40926c572d534b1e1ea4291842b639d32e023c9dc5c39f722827723c",
-    "abb1fc1f947ae63bad15e80fb578ba32d764316316a7baa9ce99628a1a2c647b",
-    "e3c8892585ba2006ba6f71c2065bde3988d6387d4a381f84826ea48043301576",
-    "e475fd9c9fc2caeb498c098f1d662a13d2127922f359acc5d4abee9bffdc57f3",
-    "e89100f2c75d8187a3ed16a733ddcde5a3b77de6b514f2b3dd3c71bcb7044386",
-    "f4a955ab159cec5358e4b565546946d9596f871a0b88df96f308b412134a7dc3",
-    "fe0fcb00c12bbc1c742695c43a5be01a885db25336116ab4fa59a84d248ff8ba"
-   ]
-  },
-  {
    "id": "e6c4169ef281dba5a4aab13244f44e6273b1c66c48f7156872694ee7e7233525",
    "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.11/e6c4169ef281dba5a4aab13244f44e6273b1c66c48f7156872694ee7e7233525.aar",
    "bytes": 1649116,
@@ -4456,33 +4456,36 @@
    ]
   },
   {
-   "id": "d64f3e4be828bc807197210b92530f63e3f419b72539178e97fbd1498132dbb5",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/d64f3e4be828bc807197210b92530f63e3f419b72539178e97fbd1498132dbb5.aar",
-   "bytes": 27225,
-   "sha256": "e6c0fa9e374047c8dfbcb15e8e38e16adb0e09d35bab45493459a9cb1e68b998",
+   "id": "f24500992decbf743bf94db8bbeed41638c51298195256d0acbb27180c930b2d",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/f24500992decbf743bf94db8bbeed41638c51298195256d0acbb27180c930b2d.aar",
+   "bytes": 3061667,
+   "sha256": "a8b2dcd287eb1a63336678fc5d9ab8605a222c165c228f19290f842f637bb54b",
    "contains": [
-    "196ed24b8adf29196bc79648c81b4242a2ce8869215acf28ade812467c92ed73",
-    "4db099df8c0b9b6d6169e1176a654c5692b460847f67dd2ec0e9f47771cb91e2"
+    "18d0d9fa0e50a3601bab42419b3984473ee39111211c1f2a619ec19c3b4c9ade",
+    "3d62077c4750bde5b8b3c2f820a3e326164fa916f34e051b8011a74c6cdb33d3",
+    "9870e499431ef55854f929c030a567b82577d88a60251f6faa7552e65df47d80",
+    "f5b90fcc2323ae8ad0ff01d7ec0ca0fd80741e76a1e472909a14f957f0613c42",
+    "fb6027257148baac6c7651e93635559a57956b14541bd1073dcb93ee26d020e3"
    ]
   },
   {
-   "id": "d3b7ef7016e4f897dae2806125d4111912a3fe3fe6134b2d66c52f05f8824f81",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/d3b7ef7016e4f897dae2806125d4111912a3fe3fe6134b2d66c52f05f8824f81.aar",
-   "bytes": 24568,
-   "sha256": "db6189c4fb4abaf7fb6c140b3ffe32ab4ebedbe5bc25aa1bdb8a328b57301017",
+   "id": "d6605572a1c4f71448906206445e6d2a252013c00d463b0d21e36218e963c9e0",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/d6605572a1c4f71448906206445e6d2a252013c00d463b0d21e36218e963c9e0.aar",
+   "bytes": 24580,
+   "sha256": "9376e3379c827a0de9da16189bb3fc4e9294e6760a5813867f7027926651c533",
    "contains": [
     "19aa8307e6dc050d6ccc3749ff0140cd212480dfea0e81b2206e189373bca707",
-    "9f82046c2faec9b809b8469db19a34e7ce15eccccae23d95a40a11922a70551b"
+    "3e8002feb349b7880645dd9521ed62e67009bc6ecb2314f32f365a3f84ed389c"
    ]
   },
   {
-   "id": "17d0521c3fd25c7ed0d88d8637012b7cb8bba3600c81adbdda7e844825f31b48",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/17d0521c3fd25c7ed0d88d8637012b7cb8bba3600c81adbdda7e844825f31b48.aar",
-   "bytes": 13486,
-   "sha256": "086f48d900727e1badeda078403c4a2bba307b6744599faf626fac17ca938c7a",
+   "id": "4f1fe13d2ca2aa8afb0db0bd8c15af523a8b7b0c2976fd668f48ee863615b3eb",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/4f1fe13d2ca2aa8afb0db0bd8c15af523a8b7b0c2976fd668f48ee863615b3eb.aar",
+   "bytes": 13494,
+   "sha256": "6fe39d9f32f29e0f3df928f56323ea387334f48bc08a351de4ead92a322eedf0",
    "contains": [
     "1a871cad6613ff0743b881ae85b55030b37ff4ddb0c15495a1dffd2336daaa97",
-    "888ff7ea576e5c7749eb870a1dcac9295136968dcff0400f3a32201be3cc70cb"
+    "742d3377ea5f3a15f7b55331f569cd8c86ef48f648b96079fec0e93cf70ce79e"
    ]
   },
   {
@@ -4508,89 +4511,63 @@
    ]
   },
   {
-   "id": "c3e002141b2318812ec641923b04fc953c3edd5286271ad3057a9307e44d8b10",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.26/c3e002141b2318812ec641923b04fc953c3edd5286271ad3057a9307e44d8b10.aar",
-   "bytes": 17152,
-   "sha256": "fc309efdd0b8d153fc949ab326fd1c8e0ab1f44047d7690edaee16ee924e0d4e",
+   "id": "1450ea66367667d8b52274f3aced026fa51414c80019980aafacb915b590c0fd",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/1450ea66367667d8b52274f3aced026fa51414c80019980aafacb915b590c0fd.aar",
+   "bytes": 15425,
+   "sha256": "b964cce80ca7b026daf87fbb1ca8263cd58b380105946fa9b39e0ba3a2538442",
+   "contains": [
+    "1bfabae7fb8dd2504f2be7700e42332840808fd108b39e2c1d0c4c5cdb70814f",
+    "84da0a42146545a7b4498f2f5a5f1f51abc41edb06bf20ecc42227758e382e2a"
+   ]
+  },
+  {
+   "id": "f399df80376000ad7d822300d9bd268abbaab9fa442ed93d1870fb8bd3de78cf",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/f399df80376000ad7d822300d9bd268abbaab9fa442ed93d1870fb8bd3de78cf.aar",
+   "bytes": 17165,
+   "sha256": "28a39f7ea3650323570fc3c2fbfd80546e9fb9166fcb916689814c52f0b8bea2",
    "contains": [
     "1dd96ae74d99cc386cb67b90f23f99da97a2d3c9bdd9fcb28ea49d2860aa42d0",
-    "aa67cbde2724e964775092bcf77f0a7012aea7686ec6b5ee9251fa56a01e604a"
+    "95bea685430a8b8aa28d38c9da1a077cad4b4437b2f7c6ec9f9a34baf96e720e"
    ]
   },
   {
-   "id": "8711fe94072c05902dd8dbd3b9584b35262db6e522e6226d41fa3a03fd76bc0e",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.26/8711fe94072c05902dd8dbd3b9584b35262db6e522e6226d41fa3a03fd76bc0e.aar",
-   "bytes": 34335,
-   "sha256": "fb01bfc99cdb2fbc40d5a7579644209fc1d048656f8820dcb2aa58156d61f260",
+   "id": "b96dc1bc22bdad308207b544d8e154adfbcee28312697930aeb7cb8c6fd27021",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/b96dc1bc22bdad308207b544d8e154adfbcee28312697930aeb7cb8c6fd27021.aar",
+   "bytes": 34347,
+   "sha256": "24f3255abc873072cfd077313684a7861ac6c76a8f6339b42bf058679d6f734b",
    "contains": [
     "1ea6ab01614bafe642b31f6c2573cb2ebd7aafc2daa5a8576b13046b0fc10d41",
-    "ebcad38344f1f3ea0bbe860128f54ab33f6b634eeb3bcb54a455cd7522a01d6a"
+    "68d4e3630059dd6cf34a6b8f3215c0351d2d439ff8bf8948ef1c08e9c95ff35e"
    ]
   },
   {
-   "id": "fa5b77dbeae170335d6c2d281a9882fff9ceffaea2be695bcadfcc63acd0ea18",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.26/fa5b77dbeae170335d6c2d281a9882fff9ceffaea2be695bcadfcc63acd0ea18.aar",
-   "bytes": 30503,
-   "sha256": "cfef84cb8ec83b097301b9560b696c76a2a723de5f990d113e02bb345cf554dc",
+   "id": "2da2493fda83afbbf9abf3a9c73c1f9bdd5ca6b7793631c5ef6b461288476f8a",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/2da2493fda83afbbf9abf3a9c73c1f9bdd5ca6b7793631c5ef6b461288476f8a.aar",
+   "bytes": 11441,
+   "sha256": "6b774b9e571992f98997b05d00a3ca064f284225f884b920f04503e55298f4f9",
    "contains": [
-    "1f2b4177dde6dbfb7fc71c97fe168e8ce1e6b391b0a7b9b93d0e802b892c7fd9",
-    "990d68282f972664f3b874a7d1c56b2381014a30accac5b5adbb2348c09446eb"
+    "1f3b7ec5dbd851212a7d9b7ae594aa63b31ce1f81a30ee9a3dc757d5a4890543",
+    "58a0edd52d1acb44b04365742eb89ff26555c722277c3571b6d35381b86a44f4"
    ]
   },
   {
-   "id": "51c1548ebb910c49436dc3528dd8e51824b642a295ecd926d036d7bd4028cf8d",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/51c1548ebb910c49436dc3528dd8e51824b642a295ecd926d036d7bd4028cf8d.aar",
-   "bytes": 28081,
-   "sha256": "1a7508ffefa905d168a9b09b5b0587231b1055a7e8948f18ccf5b2b0ddf91900",
+   "id": "44781f5c82fce459898f4de85d9331b00dcbf38a9431d81dc7b33a0e2aaf52c8",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/44781f5c82fce459898f4de85d9331b00dcbf38a9431d81dc7b33a0e2aaf52c8.aar",
+   "bytes": 18105,
+   "sha256": "ec5c3cdfbaa6328a9c8aa57f2b517221b546c9b006774721248d65a9e25e7488",
    "contains": [
-    "212868d579a00145832cc06bbcd90441dd801bae1e19fb2444d3d6d627f43351",
-    "687c1ecf72e3f8fd572028049ec5f9a204e1b6330d50342e929672dbdc9ddc8a"
+    "20ac3244c23e3844a53c227dd245a412912f4699c6fcdc97602f753b2db338c3",
+    "db2b20037148d525057a3900e3b97b63e8bc09e679200f984b18b5627b6c2633"
    ]
   },
   {
-   "id": "2d1cfca88cfa5aa3427e3c9fd4dee2998a1c31db753cf5a36e059815c125c876",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/2d1cfca88cfa5aa3427e3c9fd4dee2998a1c31db753cf5a36e059815c125c876.aar",
-   "bytes": 16096,
-   "sha256": "aef5a1aaaf497a1fdd833c3b7f6248c5573f6ae0fc9c7f7a6743f71375ef0b5d",
+   "id": "bfff84e2deeba998dcebab8fb50ceb294ebbcdfe166bfe59952df4debb74ff64",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/bfff84e2deeba998dcebab8fb50ceb294ebbcdfe166bfe59952df4debb74ff64.aar",
+   "bytes": 35240,
+   "sha256": "ec7abe5e9eb5cb9ec76fddf1c2d3c71f4e6b17ce5b98c36cc3a1e4bf6221d2f6",
    "contains": [
-    "21530abc0807da2bab99cbc35409a1f48955a2db3e82945b02e90c14f6094d24",
-    "41f7116840bb3108e428a28f0a75249fbc1f32e13b8b3ff76a2fa2af206b49a9"
-   ]
-  },
-  {
-   "id": "ab8cb85e75c03d3ec6e5007face9787f9e82ff5d6faa83ac39bfed1a430f569c",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/ab8cb85e75c03d3ec6e5007face9787f9e82ff5d6faa83ac39bfed1a430f569c.aar",
-   "bytes": 39704,
-   "sha256": "c00ee559748349f71d84d2c0b7b9631c9bdc60a5ec5f3a26a40e13048e12beba",
-   "contains": [
-    "227bec72a534f06df255d9c17818a181b392391f29755e49d01ce17fced85b83",
-    "8303f58dd922978f2852c63c4df12e911dd77f8ab875f7a537093069e0a7fc85"
-   ]
-  },
-  {
-   "id": "9bd976105f6ec03481549e130820cfc088a93a2e776862ce8ad51a932a2a4f0f",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/9bd976105f6ec03481549e130820cfc088a93a2e776862ce8ad51a932a2a4f0f.aar",
-   "bytes": 22703,
-   "sha256": "524406fdecf25df601109bfee575530d6eec241c57a2a114c29767dbdd1840b8",
-   "contains": [
-    "265f99ddc5a4d7cce82431e18e6cffad2465871aa43609961692860bde60da46",
-    "d7ad3f004be626f0f452dc72379689d6d3e40959fc8ee28082352f3b8c1efc2b"
-   ]
-  },
-  {
-   "id": "021730569ff12e5e7283888d69636f2b55c97ef92d5f439ab49a39b7c5e477e1",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.26/021730569ff12e5e7283888d69636f2b55c97ef92d5f439ab49a39b7c5e477e1.aar",
-   "bytes": 174711,
-   "sha256": "d45444d1dea8336a5eaf6f1eb8b8f00251033898efc5ed58cb346b67ce2f4d16",
-   "contains": [
-    "2819055bc03f956ae96b2c361f730696e8543a005f9af7fa2e22ea54d67c4976",
-    "2a2517d515a3ffd4a5d8e1aa629b46b8b2a2745c6c8dd6ac9c53534be135f60c",
-    "34a4ec079956cc857f9dae5015a4fbb31602da3f744310e8f10120ce9e4efa59",
-    "6bea8dc393a3cb290974641e4051cdf790c12125c827b055b0480f642c8c2c08",
-    "7862770c0cb9b2bcdb926ce96fe15b898de03ffceb5e8b523f576dc7e86dc9b4",
-    "886f443200dcca2178bc099a261dd98859aba0b9096b6ae06ae6170e11845a93",
-    "a2c56c085f209d808817f70a5ba7064bae870e0a1d5bbbcfa629e724a0692331",
-    "b6cf0a365e22cfd65828ffc36505b1fdad98c4aa13dfc5e831eac19b07683b54"
+    "2258e5f48b1bcad79075fe55fc08afe8b246325f2007102aca944b30d7508fba",
+    "5befe079b4e478be4ff69a12f383533e5ebe23ef6955093b5ee20539e893141e"
    ]
   },
   {
@@ -4603,16 +4580,6 @@
    ]
   },
   {
-   "id": "50405966310a857667163d54fe3c8af3aa44a779f12c121a062abf0317fff1d4",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/50405966310a857667163d54fe3c8af3aa44a779f12c121a062abf0317fff1d4.aar",
-   "bytes": 40360,
-   "sha256": "c58de388e6275cc5e11a59d1067b0c6c31bda06be4bfc92b876b5a1362bd03ff",
-   "contains": [
-    "28f52068458593905b9f35f47d63409b0b08fc051b566d553c44537340a4ffc4",
-    "c343e97b6fc42a28bec6fd52187950a70cc1abd486793dd93ec5c17d2bcf108b"
-   ]
-  },
-  {
    "id": "9ffa372ff269bf313b4fba63343bd9454180e6d947752bf33a1d6617e934446f",
    "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.11/9ffa372ff269bf313b4fba63343bd9454180e6d947752bf33a1d6617e934446f.aar",
    "bytes": 1183,
@@ -4622,33 +4589,39 @@
    ]
   },
   {
-   "id": "c2e1900207ce7c64ac454574427dd3dd0cbee305f56bf392ead1bcb4be06b582",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/c2e1900207ce7c64ac454574427dd3dd0cbee305f56bf392ead1bcb4be06b582.aar",
-   "bytes": 36458,
-   "sha256": "6d9219571c8a2e8f218a08051cac173738cc7f9b1470ef5ec9833da70b9d1a55",
+   "id": "0e55daadd9db60e5be6af406661e4d501ba4d3cb33ca0df557ae0e5a7cc1b888",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/0e55daadd9db60e5be6af406661e4d501ba4d3cb33ca0df557ae0e5a7cc1b888.aar",
+   "bytes": 174996,
+   "sha256": "88d31530ca66629a1475b893b5435753bb0b283a56cadf4dff3a28802f32125b",
    "contains": [
-    "2b42a383ddcbb90d940aaf899c215556a1f8d362549afa176d33eef617b7c534",
-    "61642d7f4270bb9b75cb82e5de79f04aa034f27fa463a0e1b0cafc71ca1e4f1f"
+    "2a2517d515a3ffd4a5d8e1aa629b46b8b2a2745c6c8dd6ac9c53534be135f60c",
+    "886f443200dcca2178bc099a261dd98859aba0b9096b6ae06ae6170e11845a93",
+    "8caf908a45946ee6ffd67dd1b0d0f99988877d9351b1442a031a8ed7ce2e2738",
+    "9226a67c1ff3797c2c36214ccb6f962c8a7c74434e4b220d13154483c3e69ec0",
+    "a2c56c085f209d808817f70a5ba7064bae870e0a1d5bbbcfa629e724a0692331",
+    "aa5312d4ae730a5cb60a6ff3e5b3aabe98c73735e9a83746e7c4cbf41205071c",
+    "b6cf0a365e22cfd65828ffc36505b1fdad98c4aa13dfc5e831eac19b07683b54",
+    "eeea51a13315f0b2bb8fbe50095a1da86b1638bb5a56829f9bb932236a65bdc1"
    ]
   },
   {
-   "id": "0cfc2fe327107df3e452f2fccb00ccde429bf1b7091186491746f7dadba9e294",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/0cfc2fe327107df3e452f2fccb00ccde429bf1b7091186491746f7dadba9e294.aar",
-   "bytes": 29537,
-   "sha256": "4d50ab8a37ad8f70bfdd34fa2cde7d0894bc529d664b754be6e6031a50d865f1",
+   "id": "af11c529b1ad2ab2dbec74b32cc48f86915a62f73583fa04ece1a8fba81b4a08",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/af11c529b1ad2ab2dbec74b32cc48f86915a62f73583fa04ece1a8fba81b4a08.aar",
+   "bytes": 29549,
+   "sha256": "1f0cb2850eab93d1723a6ea53df8b2f8a28fd5bf9b2185d18ce60b66cee1f43c",
    "contains": [
     "2c6784121103afc10fffcc20cdb8f281999ae16caf6b56188c9945a6a1c44361",
-    "35eb57ef5fd42d00c8a0419bf2230a5bec73ca9e748b84ec7943b59e5d9b3350"
+    "904f4cd6d7205b20b175cebf0ccc206c0d0cf9d57bf3593784aaab79df2b2888"
    ]
   },
   {
-   "id": "a9cc550f073a659b5a770bd6f794e17f4b6f67ba5a662e32a66851dd1a2f27c2",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/a9cc550f073a659b5a770bd6f794e17f4b6f67ba5a662e32a66851dd1a2f27c2.aar",
-   "bytes": 28042,
-   "sha256": "0099ac529efbb53ce167db3ca81a78dd5d9c74c7509fe593ea5653783e5f731d",
+   "id": "fe212c4f8cf3acf71a73472b0850f85db100d69bc9df85007b78bf71514ddad5",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/fe212c4f8cf3acf71a73472b0850f85db100d69bc9df85007b78bf71514ddad5.aar",
+   "bytes": 28051,
+   "sha256": "46546be4315788b1f7f2f8057be7a6d3db7c15993ab4772e58f5aa79da5b3ccf",
    "contains": [
     "2cfa3323e41acbdac81c5cc8bff95386c7991ba75f2a38bfee0e20b9fd7a92f3",
-    "722bc08aa04ee9d7206173c1e78877a1a781fe3450833cd05b00ff63b52af541"
+    "b7aee618caebe7f814e46f9aaf185d0af9010769525e1de36aa94e253f1fff32"
    ]
   },
   {
@@ -4685,23 +4658,36 @@
    ]
   },
   {
-   "id": "ca03c0e3701fb12324795e385dcef527a9af330c8600521a9d62ab5665f6d514",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/ca03c0e3701fb12324795e385dcef527a9af330c8600521a9d62ab5665f6d514.aar",
-   "bytes": 38199,
-   "sha256": "11ca51a8c6951a5886e1790473b8d0a8cdf8ff1bfead8fc05e1b88041698d353",
+   "id": "0ddf82d8a0705ac71c9ac3176c066c837e57e794582aab1edaad32a5ef09926f",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/0ddf82d8a0705ac71c9ac3176c066c837e57e794582aab1edaad32a5ef09926f.aar",
+   "bytes": 30643,
+   "sha256": "3ffeb94523efcf32b303e9e1ee265ae29bda2acfca10f109d6b03920089088b8",
    "contains": [
-    "2e8fe902f1ef502707986e94522d8f509d93d63efb1c9378db39c686318e9cf6",
-    "e8c1fb1bb3e53d4f520694d6e207242dc51aa6de817519394d217b9f3930d537"
+    "2fb52bccfa8995f75d0753fad5d035558044afd76e92e175168ca4f381b1cbc9",
+    "4ad2772a14945b4640ffae91c45c858dfc82b0225bc1104b3e020b1a21abfce1"
    ]
   },
   {
-   "id": "b5197c5a9f29415948d8dab326c189e92c99df6d6b4f2d96e5f3c9f417561a3e",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/b5197c5a9f29415948d8dab326c189e92c99df6d6b4f2d96e5f3c9f417561a3e.aar",
-   "bytes": 30049,
-   "sha256": "9fc82a0ec99325a9b3791a889ed9130d14acb50d7ebc16c537d1eb02940c8fb1",
+   "id": "1fa1650d16683ba82ab58b3035d1994b5c8feec1e194a5caaefb7b6851dd8ac7",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/1fa1650d16683ba82ab58b3035d1994b5c8feec1e194a5caaefb7b6851dd8ac7.aar",
+   "bytes": 30061,
+   "sha256": "7ac92eb6365278accda3641a3a5065dd8809d717af2dee19daa9d6e3a35990e4",
    "contains": [
     "2fef227be14fb9342180cde8a88e0801cf6b062460719cd80b3408e393f071c2",
-    "986da007d6658c7ff14ba9630a7e75f18953849d3bf7493da977b23bd7d25c84"
+    "836a2d7ba48836be4bd158a6a44fd4786f90bb7718a38f001c14458397d1aa99"
+   ]
+  },
+  {
+   "id": "c83472941de48650f1aff09d7472cdbc57f82822e8067c935a512d13ea156ed6",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/c83472941de48650f1aff09d7472cdbc57f82822e8067c935a512d13ea156ed6.aar",
+   "bytes": 3272350,
+   "sha256": "61d288935adb6b571159224010a256192f0ef577f4916116923772412862171a",
+   "contains": [
+    "306ce69deab9faee96f7787f6681e1ec47d2359f47f6617e5b0848d4163032dc",
+    "688bbc61e1bc92c5c9295ab71a6a54b4a1111dfe12df37ed2a0c00cea8af1a03",
+    "8f88f01dd8fc67d4a4a95825a030c2c2ceaecec315a323f3492b920e1d82f208",
+    "c61cdc9bacaac002c717ee4c4c94163449d1175b2c4c0c1e4c0060d4da8048bd",
+    "d569800ff6b5ff2c1fa8909b91daeb187cc854cbb5ff448becc96feb3752109c"
    ]
   },
   {
@@ -4723,23 +4709,13 @@
    ]
   },
   {
-   "id": "447d32c5cc082bf7371a8ae226dc9cbf358fe6dd77ef13be9fe809c874e7ab73",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/447d32c5cc082bf7371a8ae226dc9cbf358fe6dd77ef13be9fe809c874e7ab73.aar",
-   "bytes": 18185,
-   "sha256": "09bf0b7e692dea4926306113bdc92aa42d62b96de3d473ed3cf3b2923debedcf",
-   "contains": [
-    "31e41724e082789a09e27db3e90499a2bcfece0c985365aef5647cc5a3ddaf18",
-    "ed7599d96af31326b5f27b1b9a9c4b0edfe6f8bb9f52da8637ea3ef6b51cbcb2"
-   ]
-  },
-  {
-   "id": "dc8ea24f44415f79cc618e899d8673d7a51b2c643507db04414612e2f2ee6ca9",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/dc8ea24f44415f79cc618e899d8673d7a51b2c643507db04414612e2f2ee6ca9.aar",
-   "bytes": 27878,
-   "sha256": "f55bde73eb81d6366aa964db4a7d0a7bd5f8f069520452d15415f5780b7d0d4a",
+   "id": "eba0774c9b6f473e0b8120966ede7c43ae1d1c17797b7dc627d18dfc4a3a2a2a",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/eba0774c9b6f473e0b8120966ede7c43ae1d1c17797b7dc627d18dfc4a3a2a2a.aar",
+   "bytes": 27890,
+   "sha256": "ae362f068bacecde3a68ce9b511494f170d200382f8a856deeef373e450228bf",
    "contains": [
     "342aa8ceec898a93acc65679d551ffe6068093184dbec99e2787d6fc77451d26",
-    "d57edf03989d930e37ccb94c2c770268b2df721bcf149e41841e11ab0e1bb8f3"
+    "44675361680f0097181d8c1c829551b00f7d562b35bedcc75b6a0d32c0cd6685"
    ]
   },
   {
@@ -4758,26 +4734,6 @@
    "sha256": "efe211b2d83f11ae76e9cb36d1c499f11a2d83e8971692af0047acfceb35d9b7",
    "contains": [
     "3513b07e10a3938b003946d30e0cf91569351360cacf4ef15cfc70a607290ec6"
-   ]
-  },
-  {
-   "id": "afa9a625b947f1e87ffe14e8340d04376cae0baf4a838709391f9adf054f2a27",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/afa9a625b947f1e87ffe14e8340d04376cae0baf4a838709391f9adf054f2a27.aar",
-   "bytes": 18987,
-   "sha256": "dbda9574e7854bb94953ffb13346cb184589ac985afc80e78b76393058cc89fa",
-   "contains": [
-    "36573dd85c1d5b8ad7557a79179e9bbbc223dad11a2ee9ca154bb30002a5fbde",
-    "b87a82eeab70727ef8009564b2fb448ca4e38179fc8bbd1ce27423d83f81556e"
-   ]
-  },
-  {
-   "id": "64042f35700a64b619e5e68dc3814759cba2cbcc9858d1e9a48d296769b189a0",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/64042f35700a64b619e5e68dc3814759cba2cbcc9858d1e9a48d296769b189a0.aar",
-   "bytes": 29291,
-   "sha256": "b4c91af86dda36846365d9e03a54e3c7114c5937c69ee732ae139d7d5f3d10ad",
-   "contains": [
-    "36c944b1382f4d97c96df1120b63852bd5ba7265741d73f33495ddd9bdf8deee",
-    "a799f9d83c2fbaa24ead948e41d27b78ada4c41375a9ca243154c95ec9902291"
    ]
   },
   {
@@ -4820,39 +4776,49 @@
    ]
   },
   {
-   "id": "ee49e771807f3a85342355a1be167a3ffef560f4fa8f7c4a36d76b3c3cb3f4e9",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/ee49e771807f3a85342355a1be167a3ffef560f4fa8f7c4a36d76b3c3cb3f4e9.aar",
-   "bytes": 5313144,
-   "sha256": "1e54c51b1efbee92771411a44d43e0ca34b13b7bd917f7d91f7c21980238b0d3",
+   "id": "c632dcdd1273397ddfe646f33a4cc3879e05e17e9891bdb7be6bbd8d154c5356",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/c632dcdd1273397ddfe646f33a4cc3879e05e17e9891bdb7be6bbd8d154c5356.aar",
+   "bytes": 5313155,
+   "sha256": "b06736e7b991c18f576b231426d3eeb43555c1f926e3039971dd8d797603e126",
    "contains": [
     "3a0e86450ca6a1064b6a75fa05cf496a194f59d36cf5d6fff19467e3c2be6803",
-    "61ebd277cf085fbea7b95e1c3bacb5ef9a43d1d0b80ca623a698002dc0f10eeb",
+    "4173c675cf5f9806aff40fe8ce60e850b0ed0018c0f5d1fba4858354dfb78fd2",
+    "5167a3b9dd55f0e3220307bbe326238200bbdcd9542ff6b022d4f9219aeea4eb",
     "81dbd36502337578d70ca8acb770e4de378c1dcfca94e0af5463c456c602a7a2",
-    "87267b15b58562e2731b9488b443b8d02b2d75b4e49d064b0d7de6435de69857",
     "bdf398ae56a63f17c611b8b1ae23a508c1647b0579cb840857bff7f1103a1982"
    ]
   },
   {
-   "id": "0fc32c303a9a5a891b19d538fa5bb35f93b9a382bb252629d4ff30bf912ed820",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/0fc32c303a9a5a891b19d538fa5bb35f93b9a382bb252629d4ff30bf912ed820.aar",
-   "bytes": 3061453,
-   "sha256": "ff542aa9cdac56e33d7129cbab52e7a49db3667628e06da52dbba3c7bbe77aeb",
+   "id": "b856d835e0ddf166a2ba1375e52ae87f67007403d72a30e99ccdb6457ee9b9ca",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/b856d835e0ddf166a2ba1375e52ae87f67007403d72a30e99ccdb6457ee9b9ca.aar",
+   "bytes": 24653,
+   "sha256": "fd1261afa3e69d52d3fd74324ad87e2a36b4f54f4f24d237157d29f680a3f253",
    "contains": [
-    "3d62077c4750bde5b8b3c2f820a3e326164fa916f34e051b8011a74c6cdb33d3",
-    "9870e499431ef55854f929c030a567b82577d88a60251f6faa7552e65df47d80",
-    "a5b5818bdf47198f47d54436f5fc7d06ebba70ec9d6339a395b03ea93ad5a239",
-    "b05cd58f1aceb49da4e6b42af7c9ca98ecb02e02d20af6b01bab1091c71a79ce",
-    "f5b90fcc2323ae8ad0ff01d7ec0ca0fd80741e76a1e472909a14f957f0613c42"
+    "3ac3e9ba3cf416fa02d82c7f973710cc8a98a3d37f0ab05a2133d68332fb0f21",
+    "46596743320d244438622da7a8e299c2ba46e3506be3d3d301a3bcf929eb970d"
    ]
   },
   {
-   "id": "74d181d376cc679247a40f2ead274bc939efd0558c91284f3ce738980a0b6e2d",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/74d181d376cc679247a40f2ead274bc939efd0558c91284f3ce738980a0b6e2d.aar",
-   "bytes": 20398,
-   "sha256": "e279cb9db18d988bd7b0c26d334afe7912e12171d2e9199feb0c916356825ed6",
+   "id": "3dab55b29a15714e8ec6755d895190551f7f4294d3fa85c0df39c763cfe3027f",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/3dab55b29a15714e8ec6755d895190551f7f4294d3fa85c0df39c763cfe3027f.aar",
+   "bytes": 3011174,
+   "sha256": "1b8bc5ad3f8371b70fff1a488ae3efc0790074faccb14523be33c005fdc36b5a",
    "contains": [
-    "3dd51201b564077f36b90658baf51e883bf15f3931ff8d2a121adbec5a56bab1",
-    "6eec393716870f67d36f86b99baff2d8a97e37fe3ed851022e06b48f57878ac4"
+    "3c1b45609a973e8961f711c315cac4053fdc8da5049d4f9a380f3281e3738566",
+    "9141a9cdb5af39d29072d44d384619605a27812302a2477947832359dca6cb76",
+    "a859158e6658598a67f52301838b75bc18476e1cd2b822369d83f58004502928",
+    "aa72a568000c00b30566921021b61724572a5d1d543f6fa0bbf14df4b1fb8b80",
+    "f3397274847127660882f7a74b02688d447afbebfe739dd84bb84cbbfb55fdd0"
+   ]
+  },
+  {
+   "id": "a7ae55987e7575f6073801baffb47f3444d6cf98a8819b431ab2d5366f956310",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/a7ae55987e7575f6073801baffb47f3444d6cf98a8819b431ab2d5366f956310.aar",
+   "bytes": 25319,
+   "sha256": "d9e47a0800a31a353fde0e1bdd9c7e4f0f783a308aa073add13a045a7323a4bb",
+   "contains": [
+    "3e03c207ec2ed9eb5c148bbe619cb8bb1b1b6540b0ffbb868fb0c65f609b6050",
+    "a5ef26500decc29a7bd63e54bfbc8cc4462bd5c67f4f4df83d62aed711770181"
    ]
   },
   {
@@ -4865,23 +4831,43 @@
    ]
   },
   {
-   "id": "b43dd86f1bea57503dc0b1e2c86ceb482b80a7b00ef554e718ea7f67d5996b3a",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/b43dd86f1bea57503dc0b1e2c86ceb482b80a7b00ef554e718ea7f67d5996b3a.aar",
-   "bytes": 20559,
-   "sha256": "fb37e0ede843eff32fc2dbe4f6744c5aea2068417f44c573ab73668553478005",
+   "id": "04a2a15cf677572fc362fb5bf426e3710b6c51fca921a87cb83bba089f810454",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/04a2a15cf677572fc362fb5bf426e3710b6c51fca921a87cb83bba089f810454.aar",
+   "bytes": 27699,
+   "sha256": "49ac67edb4b1c62c5021a3999781772b3d3dd230232ce5953afec08e6eff1683",
    "contains": [
-    "3f1f772f4483909136c7038a42cc9a1a851beea323ddf9797ccb4ddb47f85a6c",
-    "bc44af47d6d0f3dab89f43773eb51eb46b9db5c02454916e237c59af8eeaf366"
+    "3ed276f46f026282845de225199d79519fb0172d7b70ccf641aaef3a2f6499ee",
+    "86c4d820812e0fff6f536f807ff630ef73c2c9cb2e8cf4dd5f67ee14a38f8067"
    ]
   },
   {
-   "id": "f691bbdbd86eb70a6e434f52564a2f51aaf41770f419656638c9dfc75bd91091",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/f691bbdbd86eb70a6e434f52564a2f51aaf41770f419656638c9dfc75bd91091.aar",
-   "bytes": 32806,
-   "sha256": "bcd1ff4adebfc17c20fa25e7934e02013f57f9a8d803000a28bb613b06f5e570",
+   "id": "1e92bebc69b433679b00ab2014755b25d8b7300af300c74f5a3bbe1a02c87da0",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/1e92bebc69b433679b00ab2014755b25d8b7300af300c74f5a3bbe1a02c87da0.aar",
+   "bytes": 32818,
+   "sha256": "2d1990ce44f92680af71e657d8c245534052b8b7cca89faf8255d6a609b419ec",
    "contains": [
     "3fc304180915563f7f8e8e99be2cd61a3c58fa79ec6d859e5d40dbcff2ed1552",
-    "7c65dd9def27cb52c275aa06510d9815439efe2cb1fe4ee774d658775cf3d3a1"
+    "6406329de3a8852fa9f51ab07f26a3e7638da114bd8a590d8bc2bc4e025e5d4a"
+   ]
+  },
+  {
+   "id": "d0319b093965cb5c4fe8adc4124b75168e070f777a84a732608c0673aca0f984",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/d0319b093965cb5c4fe8adc4124b75168e070f777a84a732608c0673aca0f984.aar",
+   "bytes": 18993,
+   "sha256": "d413e988cc8f5bf478d0462e82406a36e8491729811fc9a42c1cc66e21bbc6cb",
+   "contains": [
+    "401ab22f825f1f4fe5e0b99f4ddba48de37d6adbb526207fe49b31f43c1ae883",
+    "b87a82eeab70727ef8009564b2fb448ca4e38179fc8bbd1ce27423d83f81556e"
+   ]
+  },
+  {
+   "id": "69dc04967e1ba842cfc7c651abf9b5fd9bfda21c38d51f074410d3620434c3d0",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/69dc04967e1ba842cfc7c651abf9b5fd9bfda21c38d51f074410d3620434c3d0.aar",
+   "bytes": 16107,
+   "sha256": "f45834d566f0b427fc5f977a91613443af870313e0b1a03f1b0b69bbcc4dde14",
+   "contains": [
+    "41f7116840bb3108e428a28f0a75249fbc1f32e13b8b3ff76a2fa2af206b49a9",
+    "e5b770724e3f747cf24bf48f5292595cc010319488edd800796ff569e23f2c63"
    ]
   },
   {
@@ -4900,16 +4886,6 @@
    "sha256": "1a53ddb1db3389fd5c2b9d231aec0351ab0fc965f34babc7dd8720e8575c2912",
    "contains": [
     "444a85bf33f77f242b361fe2ee1ac0816b368b57f2bb4a4d6cc570c58d9108eb"
-   ]
-  },
-  {
-   "id": "5270a9dc4c4925b1bd7355c508096606d6bb8a5859a32f382d6e5ed24e20dcc5",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/5270a9dc4c4925b1bd7355c508096606d6bb8a5859a32f382d6e5ed24e20dcc5.aar",
-   "bytes": 37672,
-   "sha256": "4f2c7d3cfa011ab778ead650467556812253d9bfa877186653f90280262a55a8",
-   "contains": [
-    "445cec23f3aee1bce002d95916ca06ada0035fabe52fc0ecbb6e1c179eafaae5",
-    "81cc9f2a09831163b8503cb0d84626f0d5515e187d1001a7fff17173c8cf04af"
    ]
   },
   {
@@ -4937,53 +4913,23 @@
    ]
   },
   {
-   "id": "eb0e57e453becc8f8fa19a71489c4244c9589575f845beec588a552564554e5c",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/eb0e57e453becc8f8fa19a71489c4244c9589575f845beec588a552564554e5c.aar",
-   "bytes": 18097,
-   "sha256": "2de5b8b7c8ad5ed25079aa65fda72c48b4c5087485f22a1e37f6bebb5f838af2",
-   "contains": [
-    "452afb7d18606d79d3b8b806c3d824284cb0b4849dbf05ca478cb1aecefe903c",
-    "db2b20037148d525057a3900e3b97b63e8bc09e679200f984b18b5627b6c2633"
-   ]
-  },
-  {
-   "id": "9dfef1a8106533df2fe89ae2ad47bbe8017213d580306daa732183b26e8536b8",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/9dfef1a8106533df2fe89ae2ad47bbe8017213d580306daa732183b26e8536b8.aar",
-   "bytes": 24641,
-   "sha256": "027f16f8bd09207796a8eb4fae09eb57e250a5b37af1d834c8e3d6f5f58937f2",
-   "contains": [
-    "46596743320d244438622da7a8e299c2ba46e3506be3d3d301a3bcf929eb970d",
-    "84654c519a47cd9767bf1f3a4dcf40b0958ead76965eee552cf588a6b56c2ee9"
-   ]
-  },
-  {
-   "id": "d992f2d84b8e6b9a9f6f01e8d19b6c15a9a50fd751e7db5323160a4040c12cf2",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/d992f2d84b8e6b9a9f6f01e8d19b6c15a9a50fd751e7db5323160a4040c12cf2.aar",
-   "bytes": 30631,
-   "sha256": "394588e3d0d5a475a843303a1889cd7e56dfb9377db8016241e5bc7247a7555a",
-   "contains": [
-    "4ad2772a14945b4640ffae91c45c858dfc82b0225bc1104b3e020b1a21abfce1",
-    "ae33d71b307156dcbb271c6a9b3d83e92ecaef458b2f1562bbd9c95387806b7f"
-   ]
-  },
-  {
-   "id": "c97c8892bd2d6ec33f89fa94366f43399a9a0f8ed9d98963e9b8fe262950588b",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/c97c8892bd2d6ec33f89fa94366f43399a9a0f8ed9d98963e9b8fe262950588b.aar",
-   "bytes": 26152,
-   "sha256": "1ab5d9fdbe9fb6d82487c5dc9740c43bb734a81d23d8f869fcc80e93251bd355",
+   "id": "bbfb73b6bb74529bae29c01988c32b3a6955c1e1fd75fc1f7089c02bafba4ef4",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/bbfb73b6bb74529bae29c01988c32b3a6955c1e1fd75fc1f7089c02bafba4ef4.aar",
+   "bytes": 26164,
+   "sha256": "c26c3f92eb196ea81fc62107732ca575d9dd9aa784e1260828d3786062374c49",
    "contains": [
     "4bacf73e94578d5ee472bbd2a27dd1b836dec0282ebb8a50d310efade7b93cd6",
-    "a4e9a5719af25dee9576da8854841328a9371f5b775c35222e6729cd0cec18c3"
+    "83c4f6992745db72f9f9da15d4616f33dc8face4176a7851667e5e31bfeabbaf"
    ]
   },
   {
-   "id": "0b497b6a97fb532b0b789b96abfd482a93e4ca59683c9b71721a85d4820ce6bb",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/0b497b6a97fb532b0b789b96abfd482a93e4ca59683c9b71721a85d4820ce6bb.aar",
-   "bytes": 33534,
-   "sha256": "38d8d64da2f1496b7c7eb03420fa01911b82a512592dccc1ba40fa3c35b17639",
+   "id": "49acb90bdf7c3e2c0ee1e83028b4f1852045e8f6405697efdf438f06747bb1d3",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/49acb90bdf7c3e2c0ee1e83028b4f1852045e8f6405697efdf438f06747bb1d3.aar",
+   "bytes": 27237,
+   "sha256": "23027fcdde09764751ebea78bc2d2266b8098bcc3264f1ae79abc739bcc7cc1a",
    "contains": [
-    "4d5787ecfebed08a9495f4017eb69d19958638a484fd2aed6796e88396b6cf64",
-    "b2dc95128f5eb6b10587ebd2828e0f946eee9a230547edbd95d750a0676a0e7a"
+    "4db099df8c0b9b6d6169e1176a654c5692b460847f67dd2ec0e9f47771cb91e2",
+    "7439f029dc49ab914a7b1e23a8e28df5c0d73340995ebc069cdccbba222d6a42"
    ]
   },
   {
@@ -4996,33 +4942,13 @@
    ]
   },
   {
-   "id": "81e71bfcb33072605817732555fae81997f5f7adc04f7f04bd62dce85cea79e8",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/81e71bfcb33072605817732555fae81997f5f7adc04f7f04bd62dce85cea79e8.aar",
-   "bytes": 11432,
-   "sha256": "49b9fc8cc1edd8c0fe420f74c4ed41b34bc1161a6bdc269ad0131cc8f0b9610c",
+   "id": "128fa50e02dabe459b05ededaf8c72eff7044bdf68165763ef1c3eff6a4df8a3",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/128fa50e02dabe459b05ededaf8c72eff7044bdf68165763ef1c3eff6a4df8a3.aar",
+   "bytes": 35666,
+   "sha256": "ef0f407fb8f1146ba603d8e8d27ea88836e4a0863b6bb940fc2bca88b3c85c7d",
    "contains": [
-    "58a0edd52d1acb44b04365742eb89ff26555c722277c3571b6d35381b86a44f4",
-    "b9c725867fd4bbd124ee80af4e5d9dd68608676da2866dfc5c3db8f015846bc7"
-   ]
-  },
-  {
-   "id": "b250424a80f275d39c1c3df855db39380cc6cfdee995375ec9a30793e100b7ae",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/b250424a80f275d39c1c3df855db39380cc6cfdee995375ec9a30793e100b7ae.aar",
-   "bytes": 35228,
-   "sha256": "8c1a8eb4402f03072d0ee806112cc6e08b5a99c58545abf00012371a4de49f55",
-   "contains": [
-    "5befe079b4e478be4ff69a12f383533e5ebe23ef6955093b5ee20539e893141e",
-    "83748b7ef26ac5f4ca11db680680075bbd1058cf61dca726c9af3b521b3b5b9a"
-   ]
-  },
-  {
-   "id": "b9d4cc8a7e6e1bf4f7014fbae08988d0fe408e870e143b357357d2468ad42905",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/b9d4cc8a7e6e1bf4f7014fbae08988d0fe408e870e143b357357d2468ad42905.aar",
-   "bytes": 29775,
-   "sha256": "f57990b8ac6125f6d81ce66bfa6a0fd45ef4bd419012467a6052ecb42ac9e8ec",
-   "contains": [
-    "5c2d3a61773e381605f0dba5207304baeae75759004b179cd92528bf8096fea3",
-    "fdf708b10f4baad0f4fbdebe714ce4f3dcccac5a63037df4bafdadc77a0a49c2"
+    "5c513b552b80e423ebda6b756c892ab63b8890e371c5150a243c9d46c1246294",
+    "fef474f72c4d30be70b7fb890b2197f321a1208a37d323cb3572a848200257a5"
    ]
   },
   {
@@ -5033,6 +4959,16 @@
    "contains": [
     "5de093dfecd5e06c2e92dbe5fb360a70d61f9ebd622e163b118743e93debba32",
     "dc1aaf6c471a1a574426948d0259b42c1bd680fb91643c878bb9c3f24c73264a"
+   ]
+  },
+  {
+   "id": "c8321593c827d0e10bb3505fd075dfba0ba22cfd9dde929c52e081a8e71591b9",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/c8321593c827d0e10bb3505fd075dfba0ba22cfd9dde929c52e081a8e71591b9.aar",
+   "bytes": 36470,
+   "sha256": "29947a829cf48dce8cdac62540f139efacd1d1b06e78f7e7e7ed0edf54c47603",
+   "contains": [
+    "61642d7f4270bb9b75cb82e5de79f04aa034f27fa463a0e1b0cafc71ca1e4f1f",
+    "bf7663bacaf7da1145e8caa2644e6942c9d2bc3e3a817be6bdfe74549503d844"
    ]
   },
   {
@@ -5074,36 +5010,43 @@
    ]
   },
   {
-   "id": "15987c9fd7889ca5c065bbb9b9accc2bae2e2bcf7d5c0ef19fb9390c07f98067",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/15987c9fd7889ca5c065bbb9b9accc2bae2e2bcf7d5c0ef19fb9390c07f98067.aar",
-   "bytes": 3272540,
-   "sha256": "0e7be282c48af4e2e84f96fca4a24f6112c9c6f9fe64124fb18a67e0ce26a37d",
+   "id": "5b05c08e080ecc0b617c4783db9cc9c64790d54d3874148099eee190866723f1",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/5b05c08e080ecc0b617c4783db9cc9c64790d54d3874148099eee190866723f1.aar",
+   "bytes": 28093,
+   "sha256": "b4606f2779c47fe7aa237e9f32842b30388d2819d898cc04190ae7666c0eb7c0",
    "contains": [
-    "688bbc61e1bc92c5c9295ab71a6a54b4a1111dfe12df37ed2a0c00cea8af1a03",
-    "8f88f01dd8fc67d4a4a95825a030c2c2ceaecec315a323f3492b920e1d82f208",
-    "98516b9be34b8934f28fb5181fa6326fbfebf123620d28330cd64430fa591fce",
-    "a1f24d028516b33e430ec900e1ca2a5c87bb63c589832f14c505465980a47467",
-    "d569800ff6b5ff2c1fa8909b91daeb187cc854cbb5ff448becc96feb3752109c"
+    "687c1ecf72e3f8fd572028049ec5f9a204e1b6330d50342e929672dbdc9ddc8a",
+    "bb68445cf540575130600d4bffcbf012cec9d998b64090b452e4bea6ec737f8e"
    ]
   },
   {
-   "id": "351c8f3521eb26218f1fbe46749eb1c21fa140fc08a6c092a5b7f885908f63f2",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/351c8f3521eb26218f1fbe46749eb1c21fa140fc08a6c092a5b7f885908f63f2.aar",
-   "bytes": 26496,
-   "sha256": "1bb7f3689f8ec395f35982f2b83d328567b5ff139de297c5bef4bbdf4c78b159",
+   "id": "45cb964b56d5b78393fc2883f8b078423d4ce64457e6f20d90bc9709d83e2ad1",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/45cb964b56d5b78393fc2883f8b078423d4ce64457e6f20d90bc9709d83e2ad1.aar",
+   "bytes": 35836,
+   "sha256": "2d2580d72da8f23b1bd28233cd52a74708a42e228ae3a03f5b42192fecbc628b",
+   "contains": [
+    "6a06a2aa98f485ff35dbba392742d7b57d7aa5b08d76edfcc654dbd2e765b113",
+    "86766fba3ae4040ff32580159dab78a82cf70b2f4a8f2469c255fe7fe5d5bb68"
+   ]
+  },
+  {
+   "id": "e2e5ef2215d5e04e620cb39cc82eb750e7bc9697046c9a8c7e993858a0fa8988",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/e2e5ef2215d5e04e620cb39cc82eb750e7bc9697046c9a8c7e993858a0fa8988.aar",
+   "bytes": 26508,
+   "sha256": "53d2c002de91daec7aa166a9013216a5fda21df122abb793893b5cf73c1f68b6",
    "contains": [
     "6a1c7fe8f92e6386be37d819364e347b840ca7664f31c999698eb2035587cc9e",
-    "fbcbd61058942cb5176e8acef890a7731b14cbcd3f25ed2ba8bae7bcaf19b261"
+    "e60f5b6a974b9637b048ef0565eb5d21f0146ace074b17c2497ee1ae4b80d14d"
    ]
   },
   {
-   "id": "0751b81cf6927c16d1055bef96ffb70d31391dba3c568427d9ef02a68befe941",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/0751b81cf6927c16d1055bef96ffb70d31391dba3c568427d9ef02a68befe941.aar",
-   "bytes": 27875,
-   "sha256": "30f1548d0ed02a90f92430db1fa023a277094b3e1c26f5779bcb2d6de133bffa",
+   "id": "99706fc390686406d2d211904000c0517d8d882f1c8b5c6a365a27d6b9a10ae6",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/99706fc390686406d2d211904000c0517d8d882f1c8b5c6a365a27d6b9a10ae6.aar",
+   "bytes": 27887,
+   "sha256": "336c16421c03157bc77e4f8837be9dbfe9362f7fc88796aec9a104ac22b48ff2",
    "contains": [
     "6a98c7049c05ba6363f4921c9dc15572bf35a9f9beb9e04cbc9650cbda1e268f",
-    "dd6593c379d71d560fe254ee5b5ba1a6df70ef76ae60662b275dcc86f1d58d7c"
+    "e499dfd125859fea9e7b41dccf28317da2ca527e2374ac6b42b78f83becdb767"
    ]
   },
   {
@@ -5113,6 +5056,16 @@
    "sha256": "9865deb4a58369d99bd9316eb79a09b7b4f80c583db56d5cd784a1c77e94dbd4",
    "contains": [
     "6b1ca0b5d2fdc928ee14c673ee586e86916e651623a911e6436699d049e1719e"
+   ]
+  },
+  {
+   "id": "9f46a3c378489de2fff7f46933cc34ba20b4befe71897eb4373a6ea870f20e0c",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/9f46a3c378489de2fff7f46933cc34ba20b4befe71897eb4373a6ea870f20e0c.aar",
+   "bytes": 20406,
+   "sha256": "222e0b7fc3641c8933b2d28b4d03ea32dda2770592e541eb2e94aa3574904e53",
+   "contains": [
+    "6c87fdc0cf839df4fd280b7d248e8e060859f666e7fc497591cca98b2c6a3b99",
+    "6eec393716870f67d36f86b99baff2d8a97e37fe3ed851022e06b48f57878ac4"
    ]
   },
   {
@@ -5153,23 +5106,23 @@
    ]
   },
   {
-   "id": "30abc8aef5d5893a931fa2f29085bf4a7f8a3f5428b4dbda1dd675ba695047ec",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/30abc8aef5d5893a931fa2f29085bf4a7f8a3f5428b4dbda1dd675ba695047ec.aar",
-   "bytes": 24467,
-   "sha256": "83425c16cc85975a19d3c77cbfbddbe8211de5a3739fefade76f3d8f3f46d066",
+   "id": "604482bf37aa99624995ba243c7e695b5f88cba26bce437d598a5180eb23613d",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/604482bf37aa99624995ba243c7e695b5f88cba26bce437d598a5180eb23613d.aar",
+   "bytes": 14539,
+   "sha256": "f4590d503933b0922f5463537a951d2ef6bd1d034b50d4d511d89f2a258aabeb",
    "contains": [
-    "762932495990c5c0c933f9a05706125e985376dfa334ae39315b9bb7baaa9511",
-    "8581eadd42228b01e74dc699f093da51e80dc6553fb2df09d22497aeafb71052"
+    "71c10fbe1aa6f46baed783a148d3e012b7d6121b58e1e12af23a9874f7b94872",
+    "cbb7e8e0d83d67cd2f346637bde74a41159adaf4502d00a04d39be84f441f62c"
    ]
   },
   {
-   "id": "acca3ba831243cffff0b0f059859ccea148ba6fd5809404012c705f9a5374fdf",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/acca3ba831243cffff0b0f059859ccea148ba6fd5809404012c705f9a5374fdf.aar",
-   "bytes": 25816,
-   "sha256": "b8c982eeff89e8b06900ab093f7b1b158bd2fe55d103755b9bbf2544d38adaf4",
+   "id": "791429ebd605bbcb51e0ee5fe7a6dc137ac1af4c1496d0b96737c024ea46b527",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/791429ebd605bbcb51e0ee5fe7a6dc137ac1af4c1496d0b96737c024ea46b527.aar",
+   "bytes": 29787,
+   "sha256": "930c0a75c122a1ad18f416b5af28715393a992089775f978ddd2e559f575d6d7",
    "contains": [
-    "789c0c34d71f1d25e143c38e69275943bc33df0e0c01e04b658c57441f2e11df",
-    "d8b6726f04804cfb8cb830bef6f3d16095288ca40b5ce83ea78d8c1d6e4ebcf8"
+    "7481dbf50674c286c605db3f65a7e29924989279378c0f5d193695b80e506d0d",
+    "fdf708b10f4baad0f4fbdebe714ce4f3dcccac5a63037df4bafdadc77a0a49c2"
    ]
   },
   {
@@ -5191,66 +5144,63 @@
    ]
   },
   {
-   "id": "6ae1a8e004837d272f202aac794950ba1a1724d2562559aa083b55e7bf0d71af",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/6ae1a8e004837d272f202aac794950ba1a1724d2562559aa083b55e7bf0d71af.aar",
-   "bytes": 14829,
-   "sha256": "5bb8f4c576e1e00fc5976634c995cbe8de21f2140005d8cd53bcc9f7a11a25a4",
+   "id": "b363772ddc2d4b25d741165a48d60ba03d48a9e2ce0d2dd5c9c15e9e306b962a",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/b363772ddc2d4b25d741165a48d60ba03d48a9e2ce0d2dd5c9c15e9e306b962a.aar",
+   "bytes": 37684,
+   "sha256": "1b981c333b980d98d3823a4368e92af374706e911adc4082cd485ad08bc8bcd9",
+   "contains": [
+    "81cc9f2a09831163b8503cb0d84626f0d5515e187d1001a7fff17173c8cf04af",
+    "8f99199e585e6c1691fb5b77766718f75eb33dc18e85c1d5771bdc2741843237"
+   ]
+  },
+  {
+   "id": "1c600a1de56739d55fdf7e858ccc17ba3527690a237797c7f6846fa7e29d2398",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/1c600a1de56739d55fdf7e858ccc17ba3527690a237797c7f6846fa7e29d2398.aar",
+   "bytes": 39716,
+   "sha256": "b879925bedd551b81f1adc907e1e816658ad9e5b2cec12467c9081fbbd545d7c",
+   "contains": [
+    "8303f58dd922978f2852c63c4df12e911dd77f8ab875f7a537093069e0a7fc85",
+    "c803b29a139b5417bd1bf52d0b1872720052f8c2119843966fecf4a603909efd"
+   ]
+  },
+  {
+   "id": "2ae5bd74511658e6b331100c24c063fa3691e68a3d46f6bf0828984eb6b0a845",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/2ae5bd74511658e6b331100c24c063fa3691e68a3d46f6bf0828984eb6b0a845.aar",
+   "bytes": 14837,
+   "sha256": "ab9b67665f5f2fc67e96a287286053cd27322fedbc529ca5834c8f485508f9cd",
    "contains": [
     "84c9cca7b0ba3b673a767275bfb29610ae1539e7be294719212738f25fa86982",
-    "c6b22f53fffce2ef384870dc10f649d219b1203117bcd300e0c1ff856ab64635"
+    "e9afce003bad72847d6345cc5ed0234a4926331bf3c2ee370011f13bc59e9020"
    ]
   },
   {
-   "id": "1624710521e2d470a9a1e02cf7fb899f6670fa0513c31ca3937274fbfb70821a",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/1624710521e2d470a9a1e02cf7fb899f6670fa0513c31ca3937274fbfb70821a.aar",
-   "bytes": 35824,
-   "sha256": "766b6f22f310014fb96aae30587f8a1bc28cb8cdc7c4dfe008097773c32d4232",
+   "id": "451612904f48bfd29e4391fec3815f36945f9438980da91f19c1e4542f156d41",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/451612904f48bfd29e4391fec3815f36945f9438980da91f19c1e4542f156d41.aar",
+   "bytes": 24479,
+   "sha256": "b8de8d1181be16593642efc82213d9fb4225177c7af8b4aa4162d2273993a682",
    "contains": [
-    "86766fba3ae4040ff32580159dab78a82cf70b2f4a8f2469c255fe7fe5d5bb68",
-    "c51d026dcfbefd9e37a0ae395d0fe0acd3b01fe98f90d7d129e888e2d441559a"
+    "8581eadd42228b01e74dc699f093da51e80dc6553fb2df09d22497aeafb71052",
+    "8910801f6069a8657622731fe363a4ed45de2f871d0c48a3a13d7f8be5d84093"
    ]
   },
   {
-   "id": "13bb5de6bdd71fc2196adc1ccdeb828e6f0eb17efc10fb4398128b940636326f",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/13bb5de6bdd71fc2196adc1ccdeb828e6f0eb17efc10fb4398128b940636326f.aar",
-   "bytes": 47039,
-   "sha256": "afd7887b909b5a6871aa336e1b68a15874afd8b3c6c1db5012b91c9c06894b1b",
+   "id": "1bddbcc9f8d1b628581a319a145555bac4f06708a6a60194ee71a93330e40a12",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/1bddbcc9f8d1b628581a319a145555bac4f06708a6a60194ee71a93330e40a12.aar",
+   "bytes": 47051,
+   "sha256": "0c3cc026ccb187deb1392fab4a9c1be9e140b789b43200dad0232979c7b07d86",
    "contains": [
     "86d7b0a7c0779a0c7d76f538450a821f196ed4be13e3f3d0a2efc3ee4dbb8de9",
-    "fad6ee94208a596b22f95a7f4a506662a5aa8794fcd63479f2f498f8364e8611"
+    "99f7c9f062846b078f7113f222f3d64942ffa710d5ae65338087109fbca1bc7d"
    ]
   },
   {
-   "id": "1ce73fb2013e7723656f59d60b982e491861b1d2c49d5db719434c2ee4bb7fa5",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/1ce73fb2013e7723656f59d60b982e491861b1d2c49d5db719434c2ee4bb7fa5.aar",
-   "bytes": 41138,
-   "sha256": "10f32d484c86da27234847151e1724e5a94cd673f0f4193927f758fb3c6ed95f",
+   "id": "43a9951d9f71d6d206c4c4f8a74efaa1d8d4213cff734bc02e550cc5d0200fde",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/43a9951d9f71d6d206c4c4f8a74efaa1d8d4213cff734bc02e550cc5d0200fde.aar",
+   "bytes": 27122,
+   "sha256": "e74c5333d4c1502eb1f04442c81073b9659d51897fb63276b5f6bb8fc6d184fd",
    "contains": [
-    "8a5cc11170de9ca48d13619401342384b1605f55eaf58427a37eed66e4e0cb9b",
-    "cfa2d495dd17912c8fd601c718569874ded44a3cefd53106e43afc1567c69071"
-   ]
-  },
-  {
-   "id": "8f18f8c0b678544d9cf1e2c59a0fcf37914d60845b425e9e4dc4347a80404e04",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/8f18f8c0b678544d9cf1e2c59a0fcf37914d60845b425e9e4dc4347a80404e04.aar",
-   "bytes": 24131,
-   "sha256": "ccb2d22fcfaed9cc6fdd2826c2c695f6f1d52fb6edeab9ede8f001e33343688e",
-   "contains": [
-    "8ab3671d758d1a40a62d18220c82728e53110346a3829a2753396723073d4bfe",
-    "b203f746163dea71cbb752833286f057d7ded412309f4ed7df4c8696ac0e0e03"
-   ]
-  },
-  {
-   "id": "89f239420d2937f4420e1d9cbfe6d9be6d0bbc99f42b092dfa2b26d453fdc709",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/89f239420d2937f4420e1d9cbfe6d9be6d0bbc99f42b092dfa2b26d453fdc709.aar",
-   "bytes": 3011102,
-   "sha256": "85ff678c5f445991793e1fed2cb35f82e8c8bedc7c453b7a39f7a30d3051b1fa",
-   "contains": [
-    "9141a9cdb5af39d29072d44d384619605a27812302a2477947832359dca6cb76",
-    "a859158e6658598a67f52301838b75bc18476e1cd2b822369d83f58004502928",
-    "f3397274847127660882f7a74b02688d447afbebfe739dd84bb84cbbfb55fdd0",
-    "f4a944020c8e8d04977261903c23dfaf22efa65bad60bb04858c84c7260be2e4",
-    "f76ac5c51cebd2383f38434608f69ecd74d806310d980147f5457a04b2d36529"
+    "8fd1593de92135dc849796847512eb5ef56bc1e0e4aadca5730989a5b6d296d2",
+    "dc68283512db9ad6d2fa8f2d680ccca722be57e2e0958bd1455e7f950012d1f5"
    ]
   },
   {
@@ -5263,13 +5213,23 @@
    ]
   },
   {
-   "id": "9a3a0a268c1e293b99054b490a900cacd59d4a2e495420eed5f5978acc07affd",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/9a3a0a268c1e293b99054b490a900cacd59d4a2e495420eed5f5978acc07affd.aar",
-   "bytes": 39236,
-   "sha256": "6e702ce9c4803b8c2d7375d31d0cb2a3cc0ed2e1cf3013b1e04a734a6a6a0405",
+   "id": "e94dc91d8a50d42476f42ed4eac05fd2873581e98f77465303d1e3c38f6da2ea",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/e94dc91d8a50d42476f42ed4eac05fd2873581e98f77465303d1e3c38f6da2ea.aar",
+   "bytes": 30515,
+   "sha256": "1e8009269f3f5c9712401a1fa4cae0d4e6a4366d4c014e020e460b014f85d794",
    "contains": [
-    "95aef14a7b986f43ef7e8f32a57fa7708250d356cc430a06cffadea0e6d95fbb",
-    "fc38be4366d4433a87f713657ebf5c514a68abb21aedf3cbb7b61f8dc4f41b2a"
+    "990d68282f972664f3b874a7d1c56b2381014a30accac5b5adbb2348c09446eb",
+    "a68ce1d4b8c770c0c9d380b3cbc72e1c716d2027c1577f856380c8361b0c65f9"
+   ]
+  },
+  {
+   "id": "7ea12681425fe0de51167e11c9a1a26ef90ca6e33e28d1c2305dd5f8ea05b09a",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/7ea12681425fe0de51167e11c9a1a26ef90ca6e33e28d1c2305dd5f8ea05b09a.aar",
+   "bytes": 35161,
+   "sha256": "d4a4429a1a41f633d0f2a1f4c8b4c7593e2ad30018a0ccfc22bc1696752014c2",
+   "contains": [
+    "9af325d2b357e565c15da99836f9c9090aa3c3013ffc6313a290241098fdf09f",
+    "eb222c5a8a5759239d9d6293ad5d1d8e611fb1e55105f8778de7ac2916983d43"
    ]
   },
   {
@@ -5282,13 +5242,13 @@
    ]
   },
   {
-   "id": "76bccdf926b97dace53a4d10f830d67d4138a99ebefaa599875d6d99ca51ad32",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/76bccdf926b97dace53a4d10f830d67d4138a99ebefaa599875d6d99ca51ad32.aar",
-   "bytes": 27110,
-   "sha256": "155806cd09662b39179c688ed6ce9013462320a8122fda63ecfe086f941e7156",
+   "id": "eac6523c61d0bcacce8d710c0de1a79787a4b1d9afe02855b468663a1204733a",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/eac6523c61d0bcacce8d710c0de1a79787a4b1d9afe02855b468663a1204733a.aar",
+   "bytes": 24138,
+   "sha256": "e119b804f698992f807883c5d59e24a6974f973a1bf0d03a9d7da5b1db138da2",
    "contains": [
-    "9df31e318b336c4896843f99bae440a5bfbeef98966135252a83e1f571bc07ef",
-    "dc68283512db9ad6d2fa8f2d680ccca722be57e2e0958bd1455e7f950012d1f5"
+    "9dfa872dd97452b1bed57b94efe14c6af5d692c615ee5ca585272d961d41eece",
+    "b203f746163dea71cbb752833286f057d7ded412309f4ed7df4c8696ac0e0e03"
    ]
   },
   {
@@ -5301,23 +5261,23 @@
    ]
   },
   {
-   "id": "6724d07ff7fb17d5623c24dc86ec72557064b491da75061f2ab06aa2ac5f1a2a",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/6724d07ff7fb17d5623c24dc86ec72557064b491da75061f2ab06aa2ac5f1a2a.aar",
-   "bytes": 17659,
-   "sha256": "48edbf9fde0a34de3287849d0a35f7e8270058833e65f8bfa3205516f3f23f6d",
+   "id": "6c5a9966bfac939311057698c85cea6cc9f9ab5e35de1526d2a6dcd520fcf047",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/6c5a9966bfac939311057698c85cea6cc9f9ab5e35de1526d2a6dcd520fcf047.aar",
+   "bytes": 17672,
+   "sha256": "0754f780f1fb1ecdee4d719bd9e04e2b6f14adfe2ddc99b506cae05e57617463",
    "contains": [
     "a23ea2f9b054692a388b6bc811d1fc622a7eb0da9db474aaa90db591802cb23c",
-    "ecbdc36888394a873151746cd71fc4d324506f4624d80ed12e046a357d780c69"
+    "e72a139dc24c15f21ad9ac84311b2a66607d01d2d437d049b053ac7679e05dd5"
    ]
   },
   {
-   "id": "179edff9c907723f68ca24ca4058cfbbc7f4dc24329a949c440c54f79ce0614e",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/179edff9c907723f68ca24ca4058cfbbc7f4dc24329a949c440c54f79ce0614e.aar",
-   "bytes": 25307,
-   "sha256": "ca774778ffc0a173675d8d7df670559ab73de516553c76054938e03d002f2868",
+   "id": "0a212677017a461518d3fc3009048e57ccc09c3f4cefa1fc5b1a0551d9e9135c",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/0a212677017a461518d3fc3009048e57ccc09c3f4cefa1fc5b1a0551d9e9135c.aar",
+   "bytes": 31951,
+   "sha256": "70e6ef940f7cc3c80a4d0eddf11b87bcf02c4b3709aff57cf4803ef41c8f6eb0",
    "contains": [
-    "a5ef26500decc29a7bd63e54bfbc8cc4462bd5c67f4f4df83d62aed711770181",
-    "bc698a72e5525d3991f2e8424cdac18c75200f35fc2ab306b8067c1d24a084fe"
+    "a2aac2c620e5641664d70ada80cc223ba6b14688bd73c10bd33200a4b419de08",
+    "af6b82d07f34ec1e033ea17ce95bee72f0c3aa667e35e6e1ce611de12ced3715"
    ]
   },
   {
@@ -5327,6 +5287,26 @@
    "sha256": "124af93c546173e4c800ce0f67ee50ab88406d6e31af0873392122c7fb2d18a2",
    "contains": [
     "a620c7842cefe01e620892d3d24dcf88f91b1e9c3f27c7a1ecf1a24a7e2aaef9"
+   ]
+  },
+  {
+   "id": "f49240b165b3bcb8ec28d6a4fe25f4a41b2e74ac03fb33d89e5977c4754342c0",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/f49240b165b3bcb8ec28d6a4fe25f4a41b2e74ac03fb33d89e5977c4754342c0.aar",
+   "bytes": 29303,
+   "sha256": "d72857c06cb1c48a3e4f3de80423b4cba3da41a1b76ab54da6600d04fd3ed404",
+   "contains": [
+    "a799f9d83c2fbaa24ead948e41d27b78ada4c41375a9ca243154c95ec9902291",
+    "d063b41f210ba9d9c552e2f087b48c09b983ce4c5961659a55f529567ce20461"
+   ]
+  },
+  {
+   "id": "1d25d16152910ca59c3cae9fa51092b5c3d6683a7834f9815d32479eca8381aa",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/1d25d16152910ca59c3cae9fa51092b5c3d6683a7834f9815d32479eca8381aa.aar",
+   "bytes": 39248,
+   "sha256": "843201a42407c45a5b101db7899611db3a0bfa268c4d4b7995a75159c23a83f0",
+   "contains": [
+    "a8b07f0795eeb426136bea79ce60c67601d25f1a920f2d909627b2c6da0032d9",
+    "fc38be4366d4433a87f713657ebf5c514a68abb21aedf3cbb7b61f8dc4f41b2a"
    ]
   },
   {
@@ -5345,16 +5325,6 @@
    "sha256": "7acf67c07ba9a9a33f49b1a29bede650249d99f62875c32e1ba939d1c477c1ce",
    "contains": [
     "ae45654f79c9f14953334a12c64a5549dd10bdfe084a03b3a747e3abf53fc544"
-   ]
-  },
-  {
-   "id": "58266318699d70bdb7bb01ddd1e136445ce83cdc9d384c81e36e6ff7dc661114",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/58266318699d70bdb7bb01ddd1e136445ce83cdc9d384c81e36e6ff7dc661114.aar",
-   "bytes": 31939,
-   "sha256": "877b8678585149768c2d7e0fb29e70056f7a73d9bfd216528218938c1e96b2c5",
-   "contains": [
-    "af6b82d07f34ec1e033ea17ce95bee72f0c3aa667e35e6e1ce611de12ced3715",
-    "f2bf8a835838ced6b0be866e9bb517fe0531fa1e8278a90ed4e7baa2db93a743"
    ]
   },
   {
@@ -5385,33 +5355,23 @@
    ]
   },
   {
-   "id": "391e0e39e8222357716870bd6e3cd07a84a39b710382acebe15e0d9612083529",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/391e0e39e8222357716870bd6e3cd07a84a39b710382acebe15e0d9612083529.aar",
-   "bytes": 14530,
-   "sha256": "adcd5c25c8ed2c8413a5d829e4c1a9d988e56ccf041c513e72c691397de20b8a",
-   "contains": [
-    "c084f09cac6bd7b5e4ddef4411f67abe400ba60b61b0514bf32e396ed2e05c7f",
-    "cbb7e8e0d83d67cd2f346637bde74a41159adaf4502d00a04d39be84f441f62c"
-   ]
-  },
-  {
-   "id": "90864a02b8d326d860d755e3a5a2846f0e1e7aa6163c08984f68669a0dfa6982",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/90864a02b8d326d860d755e3a5a2846f0e1e7aa6163c08984f68669a0dfa6982.aar",
-   "bytes": 20682,
-   "sha256": "1bf3b8ee458464ba8b04df55f88492405730a563bacb463b04b1ce9096656db4",
+   "id": "ebbbc7ca1627d831fb86cbeac5c2ac22077e49efe8ea694d17e3a13a11272f61",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/ebbbc7ca1627d831fb86cbeac5c2ac22077e49efe8ea694d17e3a13a11272f61.aar",
+   "bytes": 20694,
+   "sha256": "055adf23cddbabc9619589dfb6df163b0eae7797edcd4d657711adf9d34108cd",
    "contains": [
     "c1f58acb3f1b291174c679f405d0b872357dbfadce73e1b015c9d17619615ec7",
-    "e1c9f7147455b543fd366d850e5bb1136413344c4eaba2c301007544b55c4641"
+    "e5f526db2a67ac4a9d9868e3653925a209a02ac13f01d5f3498ee8381b2987d1"
    ]
   },
   {
-   "id": "ec5fa903f44a467cc81f4cffc68bf9491c7e8692133173e5bb706988839efeaa",
-   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.6/ec5fa903f44a467cc81f4cffc68bf9491c7e8692133173e5bb706988839efeaa.aar",
-   "bytes": 35654,
-   "sha256": "3875f5a50b49104fbacf8743f72a5a660410ee074a2b6d3590893608ffa88f02",
+   "id": "663b201ccd6e79cbbb20fee1943f6dc8fa4d3fbbdeebfb796330767be9128d54",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/663b201ccd6e79cbbb20fee1943f6dc8fa4d3fbbdeebfb796330767be9128d54.aar",
+   "bytes": 40372,
+   "sha256": "9536415572e3f30ee422914e41825460b6ada10be21d5b6196b14616c846d576",
    "contains": [
-    "cd8ae742a6faa604e99c4aeda45e650ae9032297a724eb95fdc0520e3161a192",
-    "fef474f72c4d30be70b7fb890b2197f321a1208a37d323cb3572a848200257a5"
+    "c343e97b6fc42a28bec6fd52187950a70cc1abd486793dd93ec5c17d2bcf108b",
+    "d648a959ae5e94c5c21be22289b75e8df24b7dfe26ba12ac13b488ee0281fb08"
    ]
   },
   {
@@ -5424,12 +5384,42 @@
    ]
   },
   {
+   "id": "25009d30cef266fe06a459de314f07cfa624a62c3e580dbd7cb99a0742ebb77f",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/25009d30cef266fe06a459de314f07cfa624a62c3e580dbd7cb99a0742ebb77f.aar",
+   "bytes": 41150,
+   "sha256": "83d5e85b44a2e3f64a19d7bd4017c09834741d1c4e81d727ffa4cd8792a79989",
+   "contains": [
+    "cfa2d495dd17912c8fd601c718569874ded44a3cefd53106e43afc1567c69071",
+    "f30e84e925be1d106787d7aa18401dc65dfdf7415688c774b41e6c08608c95f9"
+   ]
+  },
+  {
    "id": "23519c2f0f8cfb001c536d009f2e354a22af240031f58f76ecdb210c11a00cf0",
    "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.11/23519c2f0f8cfb001c536d009f2e354a22af240031f58f76ecdb210c11a00cf0.aar",
    "bytes": 1229,
    "sha256": "d39b321009050149611eed022a3f82cfcef039d836b2fb3bb55f3ff69f2dcfd5",
    "contains": [
     "d10fb7cf123209ff73fd4e6794cf0ef28cd9623747238a2386908bd3625d21a3"
+   ]
+  },
+  {
+   "id": "f934b052748137d71b70750ee698b08ed73120e3f1dff54599fdc6a726adfbad",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/f934b052748137d71b70750ee698b08ed73120e3f1dff54599fdc6a726adfbad.aar",
+   "bytes": 22715,
+   "sha256": "04f62415d55b74b8f24f927397b7cbb131ec274001c1bc6c5ba480021230c6e7",
+   "contains": [
+    "d2ae7530fb6ed12f069843b5c5476770f4f6c8569f0e047f2998614d2821b9c5",
+    "d7ad3f004be626f0f452dc72379689d6d3e40959fc8ee28082352f3b8c1efc2b"
+   ]
+  },
+  {
+   "id": "e6821a37ab25288e714022bea6f508406e2e5088297e364de339c4dd24329498",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/e6821a37ab25288e714022bea6f508406e2e5088297e364de339c4dd24329498.aar",
+   "bytes": 18200,
+   "sha256": "fe508fe84438fc0723af2896ea932ebe47762b65e065f22839237c95b8517d61",
+   "contains": [
+    "d6df01ddd35783ddb29775c0a1b503466b37d078e91a15886cc20d567f2e7afa",
+    "ed7599d96af31326b5f27b1b9a9c4b0edfe6f8bb9f52da8637ea3ef6b51cbcb2"
    ]
   },
   {
@@ -5451,6 +5441,16 @@
    ]
   },
   {
+   "id": "fce11447d28640f7ababf40e17f1252e50b6ceb0ff25a13698acb2f18afafb2d",
+   "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.33/fce11447d28640f7ababf40e17f1252e50b6ceb0ff25a13698acb2f18afafb2d.aar",
+   "bytes": 38211,
+   "sha256": "209233da18a716cfb523aa3921ff6d931e90e7d4474f9dd65032546c1885b8b3",
+   "contains": [
+    "e8c1fb1bb3e53d4f520694d6e207242dc51aa6de817519394d217b9f3930d537",
+    "f0c524fcd4c3db46647d77184769467a1b5aed75821c7c96bdf662718438b2de"
+   ]
+  },
+  {
    "id": "f867307f0c7fa9f6edebbb1628a0273d73a9b2650c13c16258bd3729e1e6c63d",
    "url": "https://github.com/dylanbeadle/adventures/releases/download/v1.0.11/f867307f0c7fa9f6edebbb1628a0273d73a9b2650c13c16258bd3729e1e6c63d.aar",
    "bytes": 760,
@@ -5461,8 +5461,8 @@
   }
  ],
  "index": {
-  "url": "index/708e97f965a75b13b5f69c60b073a0a072d45a2e553f62ba9225a4b55c0581b8.json",
-  "sha256": "708e97f965a75b13b5f69c60b073a0a072d45a2e553f62ba9225a4b55c0581b8",
-  "bytes": 3051385
+  "url": "index/03a851ab7b73d8b29c9347a62ef1c210eb267c03d3db6bf28e3daa442e751f42.json",
+  "sha256": "03a851ab7b73d8b29c9347a62ef1c210eb267c03d3db6bf28e3daa442e751f42",
+  "bytes": 3051411
  }
 }
