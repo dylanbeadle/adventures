@@ -165,7 +165,8 @@ def group_markdown(group) -> str:
     names = ", ".join(p.name for p in group.pieces)
     count = len(group.pieces)
     return f"""---
-format: 2
+format: 3
+kind: tiles
 name: {group.title}
 id: {group.id}
 author: 3DAssets
@@ -220,7 +221,8 @@ def core_pack(kits, generated: Path, cooked: dict):
     n_props = len(chosen) - n_tiles
     (made / "campaign.md").write_text(
         f"""---
-format: 2
+format: 3
+kind: tiles
 name: {spec['name']}
 id: {pack_id}
 author: {spec.get('author', '3DAssets')}
@@ -244,40 +246,56 @@ Models are procedural reconstructions; see the 3DAssets repository's RIGHTS_PROV
     return pack
 
 
+def complete(pack, folder: Path, generated: Path):
+    """Publishes a pack's campaign.md with the format and id it leaves out; the file in this repository stays as it is."""
+    text = catalogue.completed(folder)
+    if text is None:
+        return
+    name = "hero.md" if folder.suffix == ".spatialhero" else "campaign.md"
+    made = generated / "completed" / pack.id
+    made.mkdir(parents=True, exist_ok=True)
+    (made / name).write_text(text, encoding="utf-8")
+    pack.sources[name] = made / name
+
+
 def collect_packs(generated: Path, cooked: dict):
     packs = []
     for folder in sorted((ROOT / "adventures").glob("*.spatialgm")):
-        meta = catalogue.front_matter(folder / "campaign.md")
+        meta = catalogue.settings(folder)
         pack = Pack(id=meta["id"], kind="campaign", collection="adventures", name=meta.get("name", folder.stem),
                     folder=folder.name, summary=meta.get("summary", ""), author=meta.get("author", ""),
                     template=meta.get("template") == "true", opens_first=meta.get("opens-first") == "true",
                     cover=folder / meta["cover"] if meta.get("cover") else None)
         pack.add_folder(folder)
+        complete(pack, folder, generated)
         packs.append(pack)
     for folder in sorted((ROOT / "sounds").glob("*.spatialgm")):
-        meta = catalogue.front_matter(folder / "campaign.md")
+        meta = catalogue.settings(folder)
         pack = Pack(id=meta["id"], kind="campaign", collection="sounds", name=meta.get("name", folder.stem),
                     folder=folder.name, summary=meta.get("summary", ""), author=meta.get("author", ""),
                     cover=folder / meta["cover"] if meta.get("cover") else None)
         pack.add_folder(folder)
+        complete(pack, folder, generated)
         packs.append(pack)
     for folder in sorted((ROOT / "moods").glob("*.spatialgm")):
-        meta = catalogue.front_matter(folder / "campaign.md")
+        meta = catalogue.settings(folder)
         pack = Pack(id=meta["id"], kind="campaign", collection="moods", name=meta.get("name", folder.stem),
                     folder=folder.name, summary=meta.get("summary", ""), author=meta.get("author", ""),
                     cover=folder / meta["cover"] if meta.get("cover") else None)
         pack.add_folder(folder)
+        complete(pack, folder, generated)
         packs.append(pack)
     all_kits = catalogue.kits()
     if core := core_pack(all_kits, generated, cooked):
         packs.append(core)
     for kit in all_kits:
-        meta = catalogue.front_matter(kit.folder / "campaign.md")
+        meta = catalogue.settings(kit.folder)
         noun, collection = catalogue.KIT_KINDS[kit.name]
         pack = Pack(id=kit.id, kind="campaign", collection="kits", name=kit.name, folder=kit.folder.name,
                     summary=meta.get("summary", ""), author=meta.get("author", ""), tags=[collection],
                     cover=kit.folder / meta["cover"] if meta.get("cover") else None)
         pack.add_folder(kit.folder)
+        complete(pack, kit.folder, generated)
         use_cooked(pack, cooked[kit.folder])
         pack.contents = piece_contents([p for g in kit.groups for p in g.pieces])
         packs.append(pack)
@@ -298,12 +316,13 @@ def collect_packs(generated: Path, cooked: dict):
             pack.contents = piece_contents(group.pieces)
             packs.append(pack)
     for folder in sorted((ROOT / "heroes").glob("*.spatialhero")):
-        meta = catalogue.front_matter(folder / "hero.md")
+        meta = catalogue.settings(folder)
         pack = Pack(id=meta["id"], kind="hero", collection="heroes", name=meta.get("name", folder.stem),
                     folder=folder.name, summary=meta.get("summary", ""), tags=[meta.get("uses-rule-set", "")],
                     cover=folder / meta["cover"] if meta.get("cover") else None)
         pack.tags = [t for t in pack.tags if t]
         pack.add_folder(folder)
+        complete(pack, folder, generated)
         packs.append(pack)
     return packs
 

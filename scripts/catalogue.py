@@ -8,6 +8,7 @@ is the same file, so downloading both, or every group, stores it once.
 
 Used by build-distribution.py (archives, manifest, site) and make-images.py (thumbnails, covers).
 """
+import hashlib
 import re
 import uuid
 from dataclasses import dataclass, field
@@ -66,6 +67,43 @@ def front_matter(path: Path) -> dict:
             key, value = line.split(":", 1)
             meta[key.strip()] = value.strip().strip('"').strip("'")
     return meta
+
+
+def settings(folder: Path) -> dict:
+    """A pack's front matter, with the name and id its campaign.md or hero.md may leave out (Spatial GM D323): the folder's
+    name, and the id the app makes from it (CampaignIDs.campaignUUID)."""
+    path = folder / ("hero.md" if folder.suffix == ".spatialhero" else "campaign.md")
+    meta = front_matter(path)
+    meta["name"] = meta.get("name") or folder.stem
+    if not meta.get("id"):
+        made = bytearray(hashlib.sha1(bytes(16) + f"campaign/{folder.stem}".encode()).digest()[:16])
+        made[6] = made[6] & 0x0F | 0x50
+        made[8] = made[8] & 0x3F | 0x80
+        meta["id"] = str(uuid.UUID(bytes=bytes(made)))
+    return meta
+
+
+def completed(folder: Path):
+    """The text of a pack's campaign.md with the `format:` and `id:` it leaves out, or None when it has both. A published
+    folder is renamed and shares its name most, so its id is written down. A hero's format is never guessed (D298)."""
+    hero = folder.suffix == ".spatialhero"
+    path = folder / ("hero.md" if hero else "campaign.md")
+    text, found = path.read_text(encoding="utf-8"), front_matter(path)
+    missing = []
+    if not found.get("format"):
+        if hero:
+            raise SystemExit(f"{path}: say its format (format: 3).")
+        head = text.split("\n---", 1)[0]
+        linked = re.search(r"^requires:.*(?:\n(?:[ \t-].*)?)*", head, re.M)
+        has_ids = linked and re.search(r"\bid:", linked[0])   # a pack's id needs format 4
+        missing.append("format: 4" if has_ids else "format: 3")
+    if not found.get("id"):
+        missing.append("id: " + settings(folder)["id"])
+    if not missing:
+        return None
+    if not text.startswith("---\n"):
+        return "---\n" + "\n".join(missing) + "\n---\n" + text
+    return "---\n" + "\n".join(missing) + "\n" + text[4:]
 
 
 def tags(meta: dict) -> list:
@@ -148,7 +186,7 @@ class Kit:
 
 
 def read_kit(folder: Path) -> Kit:
-    meta = front_matter(folder / "campaign.md")
+    meta = settings(folder)
     kit = Kit(folder=folder, name=meta["name"], id=meta["id"], groups=[])
     table = re.findall(r"^\| ([^|]+?) \| `([^`]+)` \| \d+ \|$", (folder / "campaign.md").read_text(encoding="utf-8"), re.M)
     kit.groups = [Group(kit=kit, name=name, tag=tag) for name, tag in table]
